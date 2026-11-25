@@ -19,6 +19,7 @@ package com.android.settings.connecteddevice.display
 import android.content.Context
 import android.hardware.display.DisplayManager
 import android.hardware.display.DisplayTopology
+import android.view.Display
 import android.view.Display.DEFAULT_DISPLAY
 import androidx.core.content.getSystemService
 import androidx.test.core.app.ApplicationProvider
@@ -37,6 +38,7 @@ import org.mockito.Spy
 import org.mockito.kotlin.any
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.doThrow
+import org.mockito.kotlin.mock
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 
@@ -66,6 +68,44 @@ class ConnectedDisplayInjectorTest {
                 override val desktopState = fakeDesktopState
             }
         doReturn(mockDisplayManager).whenever(context).getSystemService(DisplayManager::class.java)
+    }
+
+    @Test
+    fun isConnectedDisplay_defaultDisplay_byDefault_returnsFalse() {
+        val display = mockDisplay(DEFAULT_DISPLAY, Display.TYPE_INTERNAL)
+
+        assertFalse(injector.isConnectedDisplay(display))
+    }
+
+    @Test
+    fun isConnectedDisplay_defaultDisplay_whenItIsAMonitor_returnsTrue() {
+        val pcInjector =
+            object : ConnectedDisplayInjector(context) {
+                override val desktopState = fakeDesktopState
+                override val isDefaultDisplayConnected = true
+            }
+        val display = mockDisplay(DEFAULT_DISPLAY, Display.TYPE_INTERNAL)
+
+        assertTrue(pcInjector.isConnectedDisplay(display))
+    }
+
+    @Test
+    fun isConnectedDisplay_otherInternalDisplay_whenDefaultIsAMonitor_returnsFalse() {
+        val pcInjector =
+            object : ConnectedDisplayInjector(context) {
+                override val desktopState = fakeDesktopState
+                override val isDefaultDisplayConnected = true
+            }
+        val display = mockDisplay(DEFAULT_DISPLAY + 1, Display.TYPE_INTERNAL)
+
+        assertFalse(pcInjector.isConnectedDisplay(display))
+    }
+
+    private fun mockDisplay(id: Int, type: Int): Display {
+        val display = mock<Display>()
+        whenever(display.displayId).thenReturn(id)
+        whenever(display.type).thenReturn(type)
+        return display
     }
 
     @Test

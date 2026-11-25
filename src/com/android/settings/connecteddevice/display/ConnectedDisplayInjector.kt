@@ -47,6 +47,7 @@ import android.view.WindowManager
 import android.view.WindowManagerGlobal
 import androidx.annotation.OpenForTesting
 import com.android.server.display.feature.flags.Flags
+import com.android.settings.R
 import com.android.settings.connecteddevice.display.ExternalDisplaySettingsConfiguration.VIRTUAL_DISPLAY_PACKAGE_NAME_SYSTEM_PROPERTY
 import com.android.wm.shell.shared.desktopmode.DesktopState
 import java.util.function.Consumer
@@ -170,7 +171,19 @@ open class ConnectedDisplayInjector(open val context: Context) {
     fun isConnectedDisplay(display: Display): Boolean =
         display.type == Display.TYPE_EXTERNAL ||
             display.type == Display.TYPE_OVERLAY ||
+            isDefaultDisplayAMonitor(display) ||
             isVirtualDisplayAllowed(display)
+
+    /**
+     * Whether the default display is a monitor plugged into the device (a PC), with the settings
+     * of a connected display (resolution, refresh rate, size), rather than a built-in panel.
+     */
+    open val isDefaultDisplayConnected: Boolean by lazy {
+        context.resources.getBoolean(R.bool.config_defaultDisplayIsConnected)
+    }
+
+    private fun isDefaultDisplayAMonitor(display: Display): Boolean =
+        isDefaultDisplayConnected && display.displayId == Display.DEFAULT_DISPLAY
 
     private fun isVirtualDisplayAllowed(display: Display): Boolean {
         if (display.type != Display.TYPE_VIRTUAL) {
