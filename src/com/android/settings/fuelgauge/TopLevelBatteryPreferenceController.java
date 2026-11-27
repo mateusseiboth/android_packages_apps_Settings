@@ -78,6 +78,8 @@ public class TopLevelBatteryPreferenceController extends BasePreferenceControlle
 
     @Override
     public int getAvailabilityStatus() {
+        // A desktop PC has no battery: its page could only say the meter cannot be read.
+        if (!com.android.settings.Utils.isBatteryPresent(mContext)) return UNSUPPORTED_ON_DEVICE;
         return mContext.getResources().getBoolean(R.bool.config_show_top_level_battery)
                 ? AVAILABLE
                 : UNSUPPORTED_ON_DEVICE;
