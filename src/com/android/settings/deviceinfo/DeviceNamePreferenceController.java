@@ -24,6 +24,7 @@ import android.os.Build;
 import android.os.Bundle;
 import android.provider.Settings;
 import android.text.SpannedString;
+import android.util.Log;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.VisibleForTesting;
@@ -51,6 +52,7 @@ public class DeviceNamePreferenceController extends BasePreferenceController
     static final int RES_SHOW_DEVICE_NAME_BOOL = R.bool.config_show_device_name;
     private String mDeviceName;
     protected WifiManager mWifiManager;
+    private static final String TAG = "DeviceNamePrefCtrl";
     private final BluetoothAdapter mBluetoothAdapter;
     private final WifiDeviceNameTextValidator mWifiDeviceNameTextValidator;
     private ValidatedEditTextPreference mPreference;
@@ -143,8 +145,14 @@ public class DeviceNamePreferenceController extends BasePreferenceController
     }
 
     private void setBluetoothDeviceName(String deviceName) {
-        if (mBluetoothAdapter != null) {
+        if (mBluetoothAdapter == null) {
+            return;
+        }
+        // A PC's Bluetooth may be off, missing its firmware or still starting: the name stays saved.
+        try {
             mBluetoothAdapter.setName(getFilteredBluetoothString(deviceName));
+        } catch (RuntimeException e) {
+            Log.w(TAG, "Bluetooth name not set", e);
         }
     }
 
@@ -166,10 +174,19 @@ public class DeviceNamePreferenceController extends BasePreferenceController
     }
 
     private void setTetherSsidName(String deviceName) {
-        final SoftApConfiguration config = mWifiManager.getSoftApConfiguration();
-        // TODO: If tether is running, turn off the AP and restart it after setting config.
-        mWifiManager.setSoftApConfiguration(
-                new SoftApConfiguration.Builder(config).setSsid(deviceName).build());
+        if (mWifiManager == null) {
+            return;
+        }
+        // A PC's Wi-Fi may have no hotspot, or a hotspot configuration the builder rejects: the device
+        // name stays saved without it.
+        try {
+            final SoftApConfiguration config = mWifiManager.getSoftApConfiguration();
+            // TODO: If tether is running, turn off the AP and restart it after setting config.
+            mWifiManager.setSoftApConfiguration(
+                    new SoftApConfiguration.Builder(config).setSsid(deviceName).build());
+        } catch (RuntimeException e) {
+            Log.w(TAG, "Hotspot name not set", e);
+        }
     }
 
     @Override
