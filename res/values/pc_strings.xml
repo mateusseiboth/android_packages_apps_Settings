@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs -->
+<resources>
+    <!-- System: remote access to this PC (packages/apps/PcRemote) -->
+    <string name="remote_desktop_title">Remote desktop</string>
+    <string name="remote_desktop_summary">Let another computer connect to this one</string>
+    <string name="remote_desktop_package" translatable="false">org.lineageos.pcremote</string>
+    <string name="remote_desktop_action" translatable="false">org.lineageos.pcremote.action.REMOTE_DESKTOP_SETTINGS</string>
+</resources>

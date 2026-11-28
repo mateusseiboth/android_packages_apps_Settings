@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs -->
+<resources>
+    <string name="remote_desktop_title">Área de trabalho remota</string>
+    <string name="remote_desktop_summary">Deixe outro computador se conectar a este</string>
+</resources>
