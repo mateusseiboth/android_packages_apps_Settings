@@ -90,6 +90,14 @@
             android:title="@*lineageos.platform:string/charging_speed"
             settings:controller="com.android.settings.fuelgauge.ChargingSpeedPreferenceController"
             settings:requiresService="lineagehealth" />
+
+        <!-- LineageOS for PCs: charge limit, also in System > Power -->
+        <SwitchPreferenceCompat
+            android:key="battery_pc_charge_limit"
+            android:title="@string/pc_power_charge_limit_title"
+            android:persistent="false"
+            settings:searchable="false"
+            settings:controller="com.android.settings.system.power.ChargeLimitPreferenceController" />
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 
     <com.android.settingslib.widget.UntitledPreferenceCategory

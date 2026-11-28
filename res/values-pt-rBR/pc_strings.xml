@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- LineageOS for PCs -->
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="remote_desktop_title">Área de trabalho remota</string>
     <string name="remote_desktop_summary">Deixe outro computador se conectar a este</string>
+
+    <string name="pc_power_title">Energia</string>
+    <string name="pc_power_summary">Botão liga/desliga e desempenho</string>
+    <string name="pc_power_sleep">Suspender</string>
+    <string name="pc_power_do_nothing">Não fazer nada</string>
+    <string name="pc_power_profile_title">Desempenho</string>
+    <string name="pc_power_profile_balanced">Equilibrado</string>
+    <string name="pc_power_profile_saving">Economia de energia</string>
+    <string name="pc_power_profile_performance">Desempenho máximo</string>
+    <string name="pc_power_button_title">Botão liga/desliga</string>
+    <string name="pc_power_button_menu">Mostrar opções de energia</string>
+    <string name="pc_power_button_shut_down">Desligar</string>
+    <string name="pc_power_lid_title">Ao fechar a tampa</string>
+    <string name="pc_power_lid_lock">Bloquear a tela</string>
+    <string name="pc_power_charge_limit_title">Proteger a bateria</string>
+    <string name="pc_power_charge_limit_summary">Para de carregar em <xliff:g id="percentage" example="80%">%1$s</xliff:g></string>
 </resources>

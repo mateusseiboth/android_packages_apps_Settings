@@ -115,6 +115,13 @@
             settings:controller="com.android.settings.users.MultiUserPreferenceController"/>
 
         <Preference
+            android:key="pc_power_settings"
+            android:title="@string/pc_power_title"
+            android:summary="@string/pc_power_summary"
+            android:icon="@drawable/ic_settings_power"
+            android:fragment="com.android.settings.system.power.PowerSettingsFragment"/>
+
+        <Preference
             android:key="remote_desktop"
             android:title="@string/remote_desktop_title"
             android:summary="@string/remote_desktop_summary"

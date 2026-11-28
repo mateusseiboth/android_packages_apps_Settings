@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- LineageOS for PCs -->
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- System: remote access to this PC (packages/apps/PcRemote) -->
     <string name="remote_desktop_title">Remote desktop</string>
     <string name="remote_desktop_summary">Let another computer connect to this one</string>
     <string name="remote_desktop_package" translatable="false">org.lineageos.pcremote</string>
     <string name="remote_desktop_action" translatable="false">org.lineageos.pcremote.action.REMOTE_DESKTOP_SETTINGS</string>
+
+    <!-- System > Power: power button, lid, performance and battery charge limit -->
+    <string name="pc_power_title">Power</string>
+    <string name="pc_power_summary">Power button and performance</string>
+    <string name="pc_power_sleep">Sleep</string>
+    <string name="pc_power_do_nothing">Do nothing</string>
+    <string name="pc_power_profile_title">Performance</string>
+    <string name="pc_power_profile_balanced">Balanced</string>
+    <string name="pc_power_profile_saving">Battery saving</string>
+    <string name="pc_power_profile_performance">Performance</string>
+    <string name="pc_power_button_title">Power button</string>
+    <string name="pc_power_button_menu">Show power options</string>
+    <string name="pc_power_button_shut_down">Shut down</string>
+    <string name="pc_power_lid_title">When the lid closes</string>
+    <string name="pc_power_lid_lock">Lock the screen</string>
+    <string name="pc_power_charge_limit_title">Protect the battery</string>
+    <!-- %1$s: the charge limit, as a percentage (80%) -->
+    <string name="pc_power_charge_limit_summary">Stop charging at <xliff:g id="percentage" example="80%">%1$s</xliff:g></string>
 </resources>
