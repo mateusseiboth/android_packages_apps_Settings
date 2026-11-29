@@ -4,6 +4,9 @@
     <string name="remote_desktop_title">Área de trabalho remota</string>
     <string name="remote_desktop_summary">Deixe outro computador se conectar a este</string>
 
+    <string name="pc_single_bar_title">Barra única</string>
+    <string name="pc_single_bar_summary">Leva o relógio, as notificações e os ícones de status para a barra de baixo. A interface é reiniciada ao mudar esta opção.</string>
+
     <string name="pc_power_title">Energia</string>
     <string name="pc_power_summary">Botão liga/desliga e desempenho</string>
     <string name="pc_power_sleep">Suspender</string>

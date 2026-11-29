@@ -7,6 +7,10 @@
     <string name="remote_desktop_package" translatable="false">org.lineageos.pcremote</string>
     <string name="remote_desktop_action" translatable="false">org.lineageos.pcremote.action.REMOTE_DESKTOP_SETTINGS</string>
 
+    <!-- System: the single bar layout, the status bar's contents move to the taskbar -->
+    <string name="pc_single_bar_title">Single bar</string>
+    <string name="pc_single_bar_summary">Move the clock, notifications and status icons to the bottom bar. The system restarts its interface when you change this.</string>
+
     <!-- System > Power: power button, lid, performance and battery charge limit -->
     <string name="pc_power_title">Power</string>
     <string name="pc_power_summary">Power button and performance</string>
