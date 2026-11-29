@@ -24,4 +24,24 @@
     <string name="pc_power_charge_limit_title">Protect the battery</string>
     <!-- %1$s: the charge limit, as a percentage (80%) -->
     <string name="pc_power_charge_limit_summary">Stop charging at <xliff:g id="percentage" example="80%">%1$s</xliff:g></string>
+    <!-- Settings > System > Power: processor and cooling (Power HAL) -->
+    <string name="pc_power_cpu_category">Processor</string>
+    <string name="pc_power_cooling_category">Cooling</string>
+    <string name="pc_power_turbo_title">Turbo</string>
+    <string name="pc_power_turbo_summary">Runs the processor faster under load. Turn it off for a cooler, quieter PC.</string>
+    <string name="pc_power_cstates_title">Idle states</string>
+    <string name="pc_power_cstates_all">Deepest (saves the most power)</string>
+    <string name="pc_power_cstates_light">Light</string>
+    <string name="pc_power_cstates_shallow">Shallow (fastest response)</string>
+    <string name="pc_power_pl1_ac_title">Sustained power on AC</string>
+    <string name="pc_power_pl1_battery_title">Sustained power on battery</string>
+    <string name="pc_power_pl2_ac_title">Boost power on AC</string>
+    <string name="pc_power_pl2_battery_title">Boost power on battery</string>
+    <string name="pc_power_limit_firmware">Default</string>
+    <string name="pc_power_limit_firmware_watts">Default (<xliff:g id="watts" example="45">%1$d</xliff:g> W)</string>
+    <string name="pc_power_limit_watts"><xliff:g id="watts" example="45">%1$d</xliff:g> W</string>
+    <string name="pc_power_fan_title">Fans</string>
+    <string name="pc_power_fan_auto">Automatic</string>
+    <string name="pc_power_fan_quiet">Quiet</string>
+    <string name="pc_power_fan_cool">Cool</string>
 </resources>

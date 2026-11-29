@@ -18,12 +18,17 @@ package com.android.settings.system.power
 
 import android.app.settings.SettingsEnums
 
+import androidx.preference.PreferenceCategory
+
 import com.android.settings.R
 import com.android.settings.dashboard.DashboardFragment
 import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settingslib.search.SearchIndexable
 
-/** Settings > System > Power: power button, lid, performance and battery charge limit. */
+/**
+ * Settings > System > Power: power button, lid, performance, battery charge limit, and the processor
+ * and cooling controls this PC has.
+ */
 @SearchIndexable
 class PowerSettingsFragment : DashboardFragment() {
 
@@ -33,6 +38,16 @@ class PowerSettingsFragment : DashboardFragment() {
     override fun getPreferenceScreenResId(): Int = R.xml.pc_power_settings
 
     override fun getLogTag(): String = TAG
+
+    /** A category whose items this PC has none of goes too, instead of a title alone. */
+    override fun updatePreferenceStates() {
+        super.updatePreferenceStates()
+        val screen = preferenceScreen ?: return
+        for (i in 0 until screen.preferenceCount) {
+            val category = screen.getPreference(i) as? PreferenceCategory ?: continue
+            category.isVisible = (0 until category.preferenceCount).any { category.getPreference(it).isVisible }
+        }
+    }
 
     companion object {
         private const val TAG = "PowerSettingsFragment"

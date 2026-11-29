@@ -19,4 +19,24 @@
     <string name="pc_power_lid_lock">Bloquear a tela</string>
     <string name="pc_power_charge_limit_title">Proteger a bateria</string>
     <string name="pc_power_charge_limit_summary">Para de carregar em <xliff:g id="percentage" example="80%">%1$s</xliff:g></string>
+    <!-- Configurações > Sistema > Energia: processador e refrigeração (Power HAL) -->
+    <string name="pc_power_cpu_category">Processador</string>
+    <string name="pc_power_cooling_category">Refrigeração</string>
+    <string name="pc_power_turbo_title">Turbo</string>
+    <string name="pc_power_turbo_summary">Deixa o processador mais rápido sob carga. Desligue para um PC mais frio e silencioso.</string>
+    <string name="pc_power_cstates_title">Estados de repouso</string>
+    <string name="pc_power_cstates_all">Mais profundos (economiza mais energia)</string>
+    <string name="pc_power_cstates_light">Leves</string>
+    <string name="pc_power_cstates_shallow">Rasos (resposta mais rápida)</string>
+    <string name="pc_power_pl1_ac_title">Potência contínua na tomada</string>
+    <string name="pc_power_pl1_battery_title">Potência contínua na bateria</string>
+    <string name="pc_power_pl2_ac_title">Potência de pico na tomada</string>
+    <string name="pc_power_pl2_battery_title">Potência de pico na bateria</string>
+    <string name="pc_power_limit_firmware">Padrão</string>
+    <string name="pc_power_limit_firmware_watts">Padrão (<xliff:g id="watts" example="45">%1$d</xliff:g> W)</string>
+    <string name="pc_power_limit_watts"><xliff:g id="watts" example="45">%1$d</xliff:g> W</string>
+    <string name="pc_power_fan_title">Ventoinhas</string>
+    <string name="pc_power_fan_auto">Automática</string>
+    <string name="pc_power_fan_quiet">Silenciosa</string>
+    <string name="pc_power_fan_cool">Fria</string>
 </resources>

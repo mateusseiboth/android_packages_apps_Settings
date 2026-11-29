@@ -46,4 +46,56 @@
         android:persistent="false"
         settings:controller="com.android.settings.system.power.ChargeLimitPreferenceController" />
 
+    <PreferenceCategory
+        android:key="pc_power_cpu_category"
+        android:title="@string/pc_power_cpu_category">
+
+        <SwitchPreferenceCompat
+            android:key="pc_power_turbo"
+            android:title="@string/pc_power_turbo_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.power.TurboPreferenceController" />
+
+        <ListPreference
+            android:key="pc_power_cstates"
+            android:title="@string/pc_power_cstates_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.power.CStatesPreferenceController" />
+
+        <ListPreference
+            android:key="pc_power_pl1_ac"
+            android:title="@string/pc_power_pl1_ac_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.power.PowerLimitPreferenceController" />
+
+        <ListPreference
+            android:key="pc_power_pl1_battery"
+            android:title="@string/pc_power_pl1_battery_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.power.PowerLimitPreferenceController" />
+
+        <ListPreference
+            android:key="pc_power_pl2_ac"
+            android:title="@string/pc_power_pl2_ac_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.power.PowerLimitPreferenceController" />
+
+        <ListPreference
+            android:key="pc_power_pl2_battery"
+            android:title="@string/pc_power_pl2_battery_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.power.PowerLimitPreferenceController" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="pc_power_cooling_category"
+        android:title="@string/pc_power_cooling_category">
+
+        <ListPreference
+            android:key="pc_power_fan_curve"
+            android:title="@string/pc_power_fan_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.power.FanCurvePreferenceController" />
+    </PreferenceCategory>
+
 </PreferenceScreen>
