@@ -42,4 +42,7 @@
     <string name="pc_power_fan_auto">Automática</string>
     <string name="pc_power_fan_quiet">Silenciosa</string>
     <string name="pc_power_fan_cool">Fria</string>
+    <!-- Settings > System > Keyboard -->
+    <string name="pc_show_ime_title">Mostrar teclado na tela</string>
+    <string name="pc_show_ime_summary">Abre nos campos de texto mesmo com um teclado físico conectado</string>
 </resources>

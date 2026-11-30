@@ -33,6 +33,13 @@
             android:summary="@string/summary_placeholder"/>
 
         <SwitchPreferenceCompat
+            android:key="pc_show_ime_with_hard_keyboard"
+            android:title="@string/pc_show_ime_title"
+            android:summary="@string/pc_show_ime_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.inputmethod.ShowImeWithHardKeyboardPreferenceController"/>
+
+        <SwitchPreferenceCompat
             android:key="ime_switcher_button_in_navbar_enabled"
             android:title="@string/ime_switcher_button_in_navbar_title"
             android:summary="@string/ime_switcher_button_in_navbar_summary"

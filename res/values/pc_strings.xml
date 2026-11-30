@@ -48,4 +48,7 @@
     <string name="pc_power_fan_auto">Automatic</string>
     <string name="pc_power_fan_quiet">Quiet</string>
     <string name="pc_power_fan_cool">Cool</string>
+    <!-- Settings > System > Keyboard -->
+    <string name="pc_show_ime_title">Show on-screen keyboard</string>
+    <string name="pc_show_ime_summary">Open it in text fields even when a physical keyboard is connected</string>
 </resources>
