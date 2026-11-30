@@ -45,4 +45,7 @@
     <!-- Settings > System > Keyboard -->
     <string name="pc_show_ime_title">Mostrar teclado na tela</string>
     <string name="pc_show_ime_summary">Abre nos campos de texto mesmo com um teclado físico conectado</string>
+    <!-- Settings > System -->
+    <string name="pc_bootlog_title">Log de inicialização</string>
+    <string name="pc_bootlog_summary">Mostra o log do sistema enquanto o computador inicia. Desligado, aparece a animação do LineageOS.</string>
 </resources>

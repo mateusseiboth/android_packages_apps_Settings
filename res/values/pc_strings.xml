@@ -51,4 +51,7 @@
     <!-- Settings > System > Keyboard -->
     <string name="pc_show_ime_title">Show on-screen keyboard</string>
     <string name="pc_show_ime_summary">Open it in text fields even when a physical keyboard is connected</string>
+    <!-- Settings > System -->
+    <string name="pc_bootlog_title">Boot log</string>
+    <string name="pc_bootlog_summary">Show the system log while the computer starts. Off, the LineageOS animation shows instead.</string>
 </resources>

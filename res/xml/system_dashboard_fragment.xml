@@ -161,6 +161,13 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.SingleBarPreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_bootlog"
+            android:title="@string/pc_bootlog_title"
+            android:summary="@string/pc_bootlog_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.BootLogPreferenceController" />
+
         <Preference
             android:key="remote_desktop"
             android:title="@string/remote_desktop_title"
