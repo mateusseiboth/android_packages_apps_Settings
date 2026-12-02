@@ -169,6 +169,14 @@
             settings:controller="com.android.settings.system.BootLogPreferenceController" />
 
         <Preference
+            android:key="pc_root_access"
+            android:title="@string/pc_root_title"
+            android:summary="@string/pc_root_summary"
+            android:icon="@drawable/ic_settings_root"
+            android:fragment="com.android.settings.system.root.RootAccessFragment"
+            settings:controller="com.android.settings.system.root.RootAccessPreferenceController"/>
+
+        <Preference
             android:key="remote_desktop"
             android:title="@string/remote_desktop_title"
             android:summary="@string/remote_desktop_summary"

@@ -148,6 +148,7 @@ import com.android.settings.location.LocationServices;
 import com.android.settings.location.LocationSettings;
 import com.android.settings.location.WifiScanningFragment;
 import com.android.settings.network.MobileNetworkListFragment;
+import com.android.settings.network.adblock.PcAdBlockFragment;
 import com.android.settings.network.NetworkDashboardFragment;
 import com.android.settings.network.NetworkProviderSettings;
 import com.android.settings.network.apn.ApnEditor;
@@ -207,6 +208,7 @@ import com.android.settings.system.ResetDashboardFragment;
 import com.android.settings.system.ShadePanelsFragment;
 import com.android.settings.system.SystemDashboardFragment;
 import com.android.settings.system.power.PowerSettingsFragment;
+import com.android.settings.system.root.RootAccessFragment;
 import com.android.settings.tts.TextToSpeechSettings;
 import com.android.settings.users.UserSettings;
 import com.android.settings.vpn2.VpnSettings;
@@ -311,6 +313,8 @@ public class SettingsGateway {
             SystemNavigationGestureSettings.class.getName(),
             ShadePanelsFragment.class.getName(),
             PowerSettingsFragment.class.getName(),
+            RootAccessFragment.class.getName(),
+            PcAdBlockFragment.class.getName(),
             DataUsageSummary.class.getName(),
             DreamSettings.class.getName(),
             CommunalDashboardFragment.class.getName(),
