@@ -105,6 +105,16 @@
         android:positiveButtonText="@string/save"
         android:negativeButtonText="@android:string/cancel" />
 
+    <!-- Ad blocking (packages/apps/PcAdBlock) -->
+    <Preference
+        android:fragment="com.android.settings.network.adblock.PcAdBlockFragment"
+        android:key="pc_adblock"
+        android:title="@string/pc_adblock_title"
+        android:summary="@string/pc_adblock_summary"
+        android:icon="@drawable/ic_settings_adblock"
+        android:order="22"
+        settings:controller="com.android.settings.network.adblock.PcAdBlockPreferenceController"/>
+
     <Preference
         android:fragment="com.android.settings.network.AdaptiveConnectivitySettings"
         android:key="adaptive_connectivity"

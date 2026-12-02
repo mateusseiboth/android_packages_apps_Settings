@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Ad blocking (packages/apps/PcAdBlock) and Root access (packages/apps/PcRoot) -->
+<resources>
+    <string name="pc_adblock_title">Ad blocking</string>
+    <string name="pc_adblock_summary">Block ads and trackers in every app</string>
+    <string name="pc_adblock_switch_title">Block ads and trackers</string>
+    <string name="pc_adblock_switch_summary">Names on your block lists do not load, in every app.</string>
+    <string name="pc_adblock_status_title">Blocked domains</string>
+    <string name="pc_adblock_status">%1$s domains. Updated: %2$s</string>
+    <string name="pc_adblock_never">never</string>
+    <string name="pc_adblock_update">Update now</string>
+    <string name="pc_adblock_updating">Updating…</string>
+    <string name="pc_adblock_lists_title">Block lists</string>
+    <string name="pc_adblock_add_list">Add a block list</string>
+    <string name="pc_adblock_list_hint">https://example.com/hosts</string>
+    <string name="pc_adblock_list_on">On</string>
+    <string name="pc_adblock_list_off">Off</string>
+    <string name="pc_adblock_list_count">%1$s domains</string>
+    <string name="pc_adblock_turn_on">Turn on</string>
+    <string name="pc_adblock_turn_off">Turn off</string>
+    <string name="pc_adblock_remove">Remove</string>
+    <string name="pc_adblock_add">Add</string>
+    <string name="pc_adblock_allow_title">Allowed domains</string>
+    <string name="pc_adblock_add_allow">Allow a domain</string>
+    <string name="pc_adblock_remove_allow">Stop allowing this domain?</string>
+    <string name="pc_adblock_block_title">Your blocked domains</string>
+    <string name="pc_adblock_add_block">Block a domain</string>
+    <string name="pc_adblock_remove_block">Stop blocking this domain?</string>
+    <string name="pc_adblock_domain_hint">example.com</string>
+    <string name="pc_adblock_unavailable">Ad blocking is not responding. Try again.</string>
+
+    <string name="pc_root_title">Root access</string>
+    <string name="pc_root_summary">Let apps you allow run commands as root</string>
+    <string name="pc_root_switch_title">Allow root access</string>
+    <string name="pc_root_switch_summary">Off by default. Apps still need your approval one by one.</string>
+    <string name="pc_root_confirm_title">Turn on root access?</string>
+    <string name="pc_root_confirm_message">An app you allow can change anything on this device. Allow only apps you trust.</string>
+    <string name="pc_root_confirm_on">Turn on</string>
+    <string name="pc_root_manager_title">Root manager</string>
+    <string name="pc_root_manager_summary">Apps that asked for root, decisions and log</string>
+    <string name="pc_root_unavailable">Root access is not responding. Try again.</string>
+    <string name="pc_root_package" translatable="false">org.lineageos.pcroot</string>
+</resources>

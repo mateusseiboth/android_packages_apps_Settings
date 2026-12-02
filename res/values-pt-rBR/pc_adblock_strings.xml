@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Bloqueio de anúncios (packages/apps/PcAdBlock) e Acesso root (packages/apps/PcRoot) -->
+<resources>
+    <string name="pc_adblock_title">Bloqueio de anúncios</string>
+    <string name="pc_adblock_summary">Bloqueie anúncios e rastreadores em todos os apps</string>
+    <string name="pc_adblock_switch_title">Bloquear anúncios e rastreadores</string>
+    <string name="pc_adblock_switch_summary">Os endereços das suas listas de bloqueio não carregam, em todos os apps.</string>
+    <string name="pc_adblock_status_title">Domínios bloqueados</string>
+    <string name="pc_adblock_status">%1$s domínios. Atualizado: %2$s</string>
+    <string name="pc_adblock_never">nunca</string>
+    <string name="pc_adblock_update">Atualizar agora</string>
+    <string name="pc_adblock_updating">Atualizando…</string>
+    <string name="pc_adblock_lists_title">Listas de bloqueio</string>
+    <string name="pc_adblock_add_list">Adicionar uma lista de bloqueio</string>
+    <string name="pc_adblock_list_hint">https://exemplo.com/hosts</string>
+    <string name="pc_adblock_list_on">Ativada</string>
+    <string name="pc_adblock_list_off">Desativada</string>
+    <string name="pc_adblock_list_count">%1$s domínios</string>
+    <string name="pc_adblock_turn_on">Ativar</string>
+    <string name="pc_adblock_turn_off">Desativar</string>
+    <string name="pc_adblock_remove">Remover</string>
+    <string name="pc_adblock_add">Adicionar</string>
+    <string name="pc_adblock_allow_title">Domínios permitidos</string>
+    <string name="pc_adblock_add_allow">Permitir um domínio</string>
+    <string name="pc_adblock_remove_allow">Deixar de permitir este domínio?</string>
+    <string name="pc_adblock_block_title">Seus domínios bloqueados</string>
+    <string name="pc_adblock_add_block">Bloquear um domínio</string>
+    <string name="pc_adblock_remove_block">Deixar de bloquear este domínio?</string>
+    <string name="pc_adblock_domain_hint">exemplo.com</string>
+    <string name="pc_adblock_unavailable">O bloqueio de anúncios não respondeu. Tente de novo.</string>
+
+    <string name="pc_root_title">Acesso root</string>
+    <string name="pc_root_summary">Deixe os apps que você permitir executar comandos como root</string>
+    <string name="pc_root_switch_title">Permitir acesso root</string>
+    <string name="pc_root_switch_summary">Desativado por padrão. Cada app ainda precisa da sua aprovação.</string>
+    <string name="pc_root_confirm_title">Ativar o acesso root?</string>
+    <string name="pc_root_confirm_message">Um app que você permitir pode alterar qualquer coisa neste dispositivo. Permita só apps em que você confia.</string>
+    <string name="pc_root_confirm_on">Ativar</string>
+    <string name="pc_root_manager_title">Gerenciador de root</string>
+    <string name="pc_root_manager_summary">Apps que pediram root, decisões e registro</string>
+    <string name="pc_root_unavailable">O acesso root não respondeu. Tente de novo.</string>
+</resources>
