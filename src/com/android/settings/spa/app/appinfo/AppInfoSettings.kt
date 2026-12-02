@@ -166,6 +166,7 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
             AppStoragePreference(app)
             InstantAppDomainsPreference(app)
             AppDataUsagePreference(app)
+            AppNetworkManagerPreference(app)
             AppTimeSpentPreference(app)
             AppBatteryPreference(app)
             AppLocalePreference(app)
