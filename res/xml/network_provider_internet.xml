@@ -119,4 +119,11 @@
         android:summary="@string/cellular_security_summary"
         android:order="30"
         settings:controller="com.android.settings.network.CellularSecurityPreferenceController"/>
+    <Preference
+        android:key="network_manager"
+        android:title="@string/network_manager_title"
+        android:summary="@string/network_manager_summary"
+        android:icon="@drawable/ic_settings_network_manager"
+        android:order="35"
+        settings:controller="com.android.settings.network.NetworkManagerPreferenceController"/>
 </PreferenceScreen>

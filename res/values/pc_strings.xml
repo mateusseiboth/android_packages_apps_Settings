@@ -54,4 +54,10 @@
     <!-- Settings > System -->
     <string name="pc_bootlog_title">Boot log</string>
     <string name="pc_bootlog_summary">Show the system log while the computer starts. Off, the LineageOS animation shows instead.</string>
+    <!-- Settings > Network & internet and App info: per-app network manager (packages/apps/PcNetwork) -->
+    <string name="network_manager_title">Network manager</string>
+    <string name="network_manager_summary">Block apps and limit their bandwidth</string>
+    <string name="network_manager_package" translatable="false">org.lineageos.pcnetwork</string>
+    <string name="network_manager_action" translatable="false">org.lineageos.pcnetwork.action.NETWORK_MANAGER</string>
+    <string name="network_manager_app_action" translatable="false">org.lineageos.pcnetwork.action.APP_RULES</string>
 </resources>
