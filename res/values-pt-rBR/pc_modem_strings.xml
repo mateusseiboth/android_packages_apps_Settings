@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Dados móveis do modem embutido do PC (device/pc/pc_x86_64/modem) -->
+<resources>
+    <string name="pc_modem_title">Dados móveis</string>
+    <string name="pc_modem_summary">Modem LTE e GPS embutidos neste PC</string>
+    <string name="pc_modem_switch_title">Dados móveis</string>
+    <string name="pc_modem_switch_summary">Use o modem quando o Wi-Fi e a Ethernet não estiverem disponíveis.</string>
+    <string name="pc_modem_apn_title">Nome do ponto de acesso (APN)</string>
+    <string name="pc_modem_apn_automatic">Automático</string>
+    <string name="pc_modem_apn_hint">Vazio para automático</string>
+    <string name="pc_modem_apn_save">Salvar</string>
+    <string name="pc_modem_status_title">Situação</string>
+    <string name="pc_modem_state_absent">Nenhum modem encontrado.</string>
+    <string name="pc_modem_state_starting">Iniciando o modem.</string>
+    <string name="pc_modem_state_no_sim">Sem chip. Insira um chip.</string>
+    <string name="pc_modem_state_sim_locked">O chip está bloqueado por PIN. Remova o PIN em um celular e insira o chip de novo.</string>
+    <string name="pc_modem_state_sim_error">O chip não foi aceito. Verifique ou troque o chip.</string>
+    <string name="pc_modem_state_radio_off">A chave sem fio está desligada. Ligue-a.</string>
+    <string name="pc_modem_state_disabled">Os dados móveis estão desativados.</string>
+    <string name="pc_modem_state_searching">Procurando uma rede.</string>
+    <string name="pc_modem_state_denied">A rede recusou este chip. Fale com a operadora.</string>
+    <string name="pc_modem_state_connecting">Conectando.</string>
+    <string name="pc_modem_state_connected">Conectado a %1$s.</string>
+    <string name="pc_modem_state_connected_plain">Conectado.</string>
+    <string name="pc_modem_state_failed">Não foi possível conectar. Verifique o APN.</string>
+    <string name="pc_modem_state_gps_only">Os dados móveis não estão disponíveis neste modem. O GPS ainda pode funcionar.</string>
+    <string name="pc_modem_gps_title">GPS</string>
+    <string name="pc_modem_gps_off">Parado</string>
+    <string name="pc_modem_gps_starting">Iniciando</string>
+    <string name="pc_modem_gps_streaming">Recebendo dados do modem</string>
+    <string name="pc_modem_gps_failed">O modem não enviou dados.</string>
+</resources>

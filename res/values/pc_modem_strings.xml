@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Mobile data of the PC's built-in modem (device/pc/pc_x86_64/modem) -->
+<resources>
+    <string name="pc_modem_title">Mobile data</string>
+    <string name="pc_modem_summary">LTE modem and GPS built into this PC</string>
+    <string name="pc_modem_switch_title">Mobile data</string>
+    <string name="pc_modem_switch_summary">Use the modem when Wi-Fi and Ethernet are not available.</string>
+    <string name="pc_modem_apn_title">Access point name (APN)</string>
+    <string name="pc_modem_apn_automatic">Automatic</string>
+    <string name="pc_modem_apn_hint">Empty for automatic</string>
+    <string name="pc_modem_apn_save">Save</string>
+    <string name="pc_modem_status_title">Status</string>
+    <string name="pc_modem_state_absent">No modem found.</string>
+    <string name="pc_modem_state_starting">Starting the modem.</string>
+    <string name="pc_modem_state_no_sim">No SIM card. Insert a SIM card.</string>
+    <string name="pc_modem_state_sim_locked">The SIM card is locked with a PIN. Remove the PIN in a phone, then insert the card again.</string>
+    <string name="pc_modem_state_sim_error">The SIM card was not accepted. Check or replace the SIM card.</string>
+    <string name="pc_modem_state_radio_off">The wireless switch is off. Turn it on.</string>
+    <string name="pc_modem_state_disabled">Mobile data is off.</string>
+    <string name="pc_modem_state_searching">Looking for a network.</string>
+    <string name="pc_modem_state_denied">The network refused this SIM card. Contact your carrier.</string>
+    <string name="pc_modem_state_connecting">Connecting.</string>
+    <string name="pc_modem_state_connected">Connected to %1$s.</string>
+    <string name="pc_modem_state_connected_plain">Connected.</string>
+    <string name="pc_modem_state_failed">Could not connect. Check the APN.</string>
+    <string name="pc_modem_state_gps_only">Mobile data is not available on this modem. GPS may still work.</string>
+    <string name="pc_modem_gps_title">GPS</string>
+    <string name="pc_modem_gps_off">Idle</string>
+    <string name="pc_modem_gps_starting">Starting</string>
+    <string name="pc_modem_gps_streaming">Receiving from the modem</string>
+    <string name="pc_modem_gps_failed">No data from the modem.</string>
+</resources>

@@ -115,6 +115,16 @@
         android:order="22"
         settings:controller="com.android.settings.network.adblock.PcAdBlockPreferenceController"/>
 
+    <!-- Mobile data of the PC's built-in modem (device/pc/pc_x86_64/modem) -->
+    <Preference
+        android:fragment="com.android.settings.network.pcmodem.PcModemFragment"
+        android:key="pc_modem"
+        android:title="@string/pc_modem_title"
+        android:summary="@string/pc_modem_summary"
+        android:icon="@drawable/ic_settings_pc_modem"
+        android:order="23"
+        settings:controller="com.android.settings.network.pcmodem.PcModemPreferenceController"/>
+
     <Preference
         android:fragment="com.android.settings.network.AdaptiveConnectivitySettings"
         android:key="adaptive_connectivity"
