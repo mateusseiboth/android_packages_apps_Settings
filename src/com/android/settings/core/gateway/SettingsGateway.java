@@ -149,6 +149,7 @@ import com.android.settings.location.LocationSettings;
 import com.android.settings.location.WifiScanningFragment;
 import com.android.settings.network.MobileNetworkListFragment;
 import com.android.settings.network.adblock.PcAdBlockFragment;
+import com.android.settings.network.pcmodem.PcModemFragment;
 import com.android.settings.network.NetworkDashboardFragment;
 import com.android.settings.network.NetworkProviderSettings;
 import com.android.settings.network.apn.ApnEditor;
@@ -315,6 +316,7 @@ public class SettingsGateway {
             PowerSettingsFragment.class.getName(),
             RootAccessFragment.class.getName(),
             PcAdBlockFragment.class.getName(),
+            PcModemFragment.class.getName(),
             DataUsageSummary.class.getName(),
             DreamSettings.class.getName(),
             CommunalDashboardFragment.class.getName(),
