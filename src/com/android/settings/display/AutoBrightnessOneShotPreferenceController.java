@@ -45,8 +45,7 @@ public class AutoBrightnessOneShotPreferenceController extends TogglePreferenceC
     @Override
     @AvailabilityStatus
     public int getAvailabilityStatus() {
-        return mContext.getResources().getBoolean(
-                com.android.internal.R.bool.config_automatic_brightness_available)
+        return AutoBrightnessExtensionsKt.isAutoBrightnessSupported(mContext)
                 ? AVAILABLE_UNSEARCHABLE
                 : UNSUPPORTED_ON_DEVICE;
     }

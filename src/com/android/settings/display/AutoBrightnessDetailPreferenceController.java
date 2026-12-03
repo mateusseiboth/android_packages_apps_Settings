@@ -37,8 +37,7 @@ public class AutoBrightnessDetailPreferenceController extends
     @Override
     @AvailabilityStatus
     public int getAvailabilityStatus() {
-        return mContext.getResources().getBoolean(
-                com.android.internal.R.bool.config_automatic_brightness_available)
+        return AutoBrightnessExtensionsKt.isAutoBrightnessSupported(mContext)
                 ? AVAILABLE : UNSUPPORTED_ON_DEVICE;
     }
 

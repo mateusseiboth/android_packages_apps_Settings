@@ -17,16 +17,26 @@
 package com.android.settings.display
 
 import android.content.Context
+import android.hardware.Sensor
+import android.hardware.SensorManager
 import com.android.internal.R
 import com.android.settings.core.BasePreferenceController.AVAILABLE
 import com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE
 import com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE
 
+/**
+ * Adaptive brightness is on for every PC (config_automatic_brightness_available), but only one with a
+ * light sensor can follow the ambient light: a desktop without one shows no setting that does nothing
+ * (issue #93 of android_device_pc_x86_64).
+ */
+val Context.isAutoBrightnessSupported: Boolean
+    get() =
+        resources.getBoolean(R.bool.config_automatic_brightness_available) &&
+            getSystemService(SensorManager::class.java)?.getDefaultSensor(Sensor.TYPE_LIGHT) != null
+
 val Context.autoBrightnessAvailabilityStatus: Int
     get() {
-        val autoBrightnessAvailable: Boolean =
-            resources.getBoolean(R.bool.config_automatic_brightness_available)
-        return if (autoBrightnessAvailable) {
+        return if (isAutoBrightnessSupported) {
             try {
                 // These settings are not available if shown on an external display.
                 if (display.isInternal) AVAILABLE else CONDITIONALLY_UNAVAILABLE
