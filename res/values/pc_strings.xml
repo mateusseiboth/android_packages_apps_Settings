@@ -60,4 +60,8 @@
     <string name="network_manager_package" translatable="false">org.lineageos.pcnetwork</string>
     <string name="network_manager_action" translatable="false">org.lineageos.pcnetwork.action.NETWORK_MANAGER</string>
     <string name="network_manager_app_action" translatable="false">org.lineageos.pcnetwork.action.APP_RULES</string>
+
+    <!-- System: tablet mode of a PC with a touchscreen, the built-in keyboard and touchpad turn off -->
+    <string name="pc_tablet_mode_title">Tablet mode</string>
+    <string name="pc_tablet_mode_summary">Turn off the built-in keyboard and touchpad, so games show their touch controls. On a 2-in-1, it turns on when you fold the screen back.</string>
 </resources>

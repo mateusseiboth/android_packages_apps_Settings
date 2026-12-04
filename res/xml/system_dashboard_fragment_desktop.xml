@@ -66,6 +66,13 @@
         android:title="@string/interaction_category_title"
         android:order="-380">
 
+        <SwitchPreferenceCompat
+            android:key="pc_tablet_mode"
+            android:title="@string/pc_tablet_mode_title"
+            android:summary="@string/pc_tablet_mode_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.TabletModePreferenceController" />
+
         <Preference
             android:key="game_controller_settings"
             android:title="@string/game_controller_settings_title"

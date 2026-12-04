@@ -50,4 +50,7 @@
     <string name="pc_bootlog_summary">Mostra o log do sistema enquanto o computador inicia. Desligado, aparece a animação do LineageOS.</string>
     <string name="network_manager_title">Gerenciador de rede</string>
     <string name="network_manager_summary">Bloqueie apps e limite a banda deles</string>
+
+    <string name="pc_tablet_mode_title">Modo tablet</string>
+    <string name="pc_tablet_mode_summary">Desliga o teclado e o touchpad embutidos para os jogos mostrarem os controles de toque. Em um 2 em 1, liga sozinho quando você dobra a tela para trás.</string>
 </resources>
