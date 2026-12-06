@@ -10,6 +10,10 @@
     <!-- System: the single bar layout, the status bar's contents move to the taskbar -->
     <string name="pc_single_bar_title">Single bar</string>
     <string name="pc_single_bar_summary">Move the clock, notifications and status icons to the bottom bar. The system restarts its interface when you change this.</string>
+    <string name="pc_classic_bar_title">Classic layout</string>
+    <string name="pc_classic_bar_summary">Single bar only. Start the apps button and the app icons at the left edge, and put Back, Home and Overview at the right end.</string>
+    <string name="pc_media_chip_title">Media player on the bar</string>
+    <string name="pc_media_chip_summary">Show what is playing on the bar, with its controls.</string>
 
     <!-- System > Power: power button, lid, performance and battery charge limit -->
     <string name="pc_power_title">Power</string>

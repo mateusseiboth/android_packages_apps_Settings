@@ -6,6 +6,10 @@
 
     <string name="pc_single_bar_title">Barra única</string>
     <string name="pc_single_bar_summary">Leva o relógio, as notificações e os ícones de status para a barra de baixo. A interface é reiniciada ao mudar esta opção.</string>
+    <string name="pc_classic_bar_title">Layout clássico</string>
+    <string name="pc_classic_bar_summary">Somente com a barra única. Começa o botão de apps e os ícones dos apps na borda esquerda, e leva Voltar, Início e Visão geral para o canto direito.</string>
+    <string name="pc_media_chip_title">Player de mídia na barra</string>
+    <string name="pc_media_chip_summary">Mostra na barra o que está tocando, com os controles.</string>
 
     <string name="pc_power_title">Energia</string>
     <string name="pc_power_summary">Botão liga/desliga e desempenho</string>
