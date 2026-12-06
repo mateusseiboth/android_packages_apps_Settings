@@ -82,7 +82,7 @@ class PcBarLayoutPreference(context: Context, attrs: AttributeSet?) : Preference
 
     override fun onBindViewHolder(holder: PreferenceViewHolder) {
         super.onBindViewHolder(holder)
-        PcBarLayout.entries.forEach { bind(holder.findViewById(it.cardId), it) }
+        PcBarLayout.entries.forEach { bind(requireNotNull(holder.findViewById(it.cardId)), it) }
     }
 
     private fun bind(card: View, layout: PcBarLayout) {
