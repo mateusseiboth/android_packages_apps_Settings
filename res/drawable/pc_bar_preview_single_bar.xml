@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Preview of the single bar layout: one bar at the bottom, icons centered, merged notifications and status button at the right. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="100dp"
+    android:viewportWidth="160"
+    android:viewportHeight="100">
+  <group>
+    <clip-path
+        android:pathData="M8,0H152A8,8 0,0 1 160,8V92A8,8 0,0 1 152,100H8A8,8 0,0 1 0,92V8A8,8 0,0 1 8,0z"/>
+    <path
+        android:pathData="M0,0h160v100h-160z"
+        android:fillColor="@color/materialColorSecondaryContainer"/>
+    <path
+        android:pathData="M40,8H120A4,4 0,0 1 124,12V74A4,4 0,0 1 120,78H40A4,4 0,0 1 36,74V12A4,4 0,0 1 40,8z"
+        android:fillColor="@color/materialColorSurface"/>
+    <path
+        android:pathData="M40,8H120A4,4 0,0 1 124,12V13A4,4 0,0 1 120,17H40A4,4 0,0 1 36,13V12A4,4 0,0 1 40,8z"
+        android:fillColor="@color/materialColorSurfaceContainerHigh"/>
+    <path
+        android:pathData="M43.5,22H90.5A1.5,1.5 0,0 1 92,23.5V23.5A1.5,1.5 0,0 1 90.5,25H43.5A1.5,1.5 0,0 1 42,23.5V23.5A1.5,1.5 0,0 1 43.5,22z"
+        android:fillColor="@color/materialColorOutlineVariant"/>
+    <path
+        android:pathData="M43.5,29H110.5A1.5,1.5 0,0 1 112,30.5V30.5A1.5,1.5 0,0 1 110.5,32H43.5A1.5,1.5 0,0 1 42,30.5V30.5A1.5,1.5 0,0 1 43.5,29z"
+        android:fillColor="@color/materialColorOutlineVariant"/>
+    <path
+        android:pathData="M43.5,36H80.5A1.5,1.5 0,0 1 82,37.5V37.5A1.5,1.5 0,0 1 80.5,39H43.5A1.5,1.5 0,0 1 42,37.5V37.5A1.5,1.5 0,0 1 43.5,36z"
+        android:fillColor="@color/materialColorOutlineVariant"/>
+    <path
+        android:pathData="M0,88h160v12h-160z"
+        android:fillColor="@color/materialColorSurfaceContainer"/>
+    <path
+        android:pathData="M58.5,90H61.5A2.5,2.5 0,0 1 64,92.5V95.5A2.5,2.5 0,0 1 61.5,98H58.5A2.5,2.5 0,0 1 56,95.5V92.5A2.5,2.5 0,0 1 58.5,90z"
+        android:fillColor="@color/materialColorPrimary"/>
+    <path
+        android:pathData="M69.5,90H72.5A2.5,2.5 0,0 1 75,92.5V95.5A2.5,2.5 0,0 1 72.5,98H69.5A2.5,2.5 0,0 1 67,95.5V92.5A2.5,2.5 0,0 1 69.5,90z"
+        android:fillColor="@color/materialColorOnSurfaceVariant"/>
+    <path
+        android:pathData="M80.5,90H83.5A2.5,2.5 0,0 1 86,92.5V95.5A2.5,2.5 0,0 1 83.5,98H80.5A2.5,2.5 0,0 1 78,95.5V92.5A2.5,2.5 0,0 1 80.5,90z"
+        android:fillColor="@color/materialColorOnSurfaceVariant"/>
+    <path
+        android:pathData="M91.5,90H94.5A2.5,2.5 0,0 1 97,92.5V95.5A2.5,2.5 0,0 1 94.5,98H91.5A2.5,2.5 0,0 1 89,95.5V92.5A2.5,2.5 0,0 1 91.5,90z"
+        android:fillColor="@color/materialColorOnSurfaceVariant"/>
+    <path
+        android:pathData="M102.5,90H105.5A2.5,2.5 0,0 1 108,92.5V95.5A2.5,2.5 0,0 1 105.5,98H102.5A2.5,2.5 0,0 1 100,95.5V92.5A2.5,2.5 0,0 1 102.5,90z"
+        android:fillColor="@color/materialColorOnSurfaceVariant"/>
+    <path
+        android:pathData="M129,91H151A3,3 0,0 1 154,94V94A3,3 0,0 1 151,97H129A3,3 0,0 1 126,94V94A3,3 0,0 1 129,91z"
+        android:fillColor="@color/materialColorPrimaryContainer"/>
+    <path
+        android:pathData="M128.9,94A1.6,1.6 0,1 0 132.1,94A1.6,1.6 0,1 0 128.9,94z"
+        android:fillColor="@color/materialColorOnPrimaryContainer"/>
+    <path
+        android:pathData="M135.4,94A1.6,1.6 0,1 0 138.6,94A1.6,1.6 0,1 0 135.4,94z"
+        android:fillColor="@color/materialColorOnPrimaryContainer"/>
+    <path
+        android:pathData="M141.4,94A1.6,1.6 0,1 0 144.6,94A1.6,1.6 0,1 0 141.4,94z"
+        android:fillColor="@color/materialColorOnPrimaryContainer"/>
+    <path
+        android:pathData="M147.4,94A1.6,1.6 0,1 0 150.6,94A1.6,1.6 0,1 0 147.4,94z"
+        android:fillColor="@color/materialColorOnPrimaryContainer"/>
+  </group>
+</vector>

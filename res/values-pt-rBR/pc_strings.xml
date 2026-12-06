@@ -4,10 +4,16 @@
     <string name="remote_desktop_title">Área de trabalho remota</string>
     <string name="remote_desktop_summary">Deixe outro computador se conectar a este</string>
 
-    <string name="pc_single_bar_title">Barra única</string>
-    <string name="pc_single_bar_summary">Leva o relógio, as notificações e os ícones de status para a barra de baixo. A interface é reiniciada ao mudar esta opção.</string>
-    <string name="pc_classic_bar_title">Layout clássico</string>
-    <string name="pc_classic_bar_summary">Somente com a barra única. Começa o botão de apps e os ícones dos apps na borda esquerda, e leva Voltar, Início e Visão geral para o canto direito.</string>
+    <string name="pc_taskbar_title">Barra de tarefas</string>
+    <string name="pc_taskbar_summary">Layout e área de status</string>
+    <string name="pc_bar_layout_category">Layout</string>
+    <string name="pc_bar_layout_two_bars">Duas barras</string>
+    <string name="pc_bar_layout_single_bar">Barra única</string>
+    <string name="pc_bar_layout_classic">Clássico</string>
+    <string name="pc_bar_layout_note">A interface é reiniciada ao mudar o layout.</string>
+    <string name="pc_bar_status_category">Área de status</string>
+    <string name="pc_bar_status_bar_title">Relógio, bateria e rede</string>
+    <string name="pc_bar_status_bar_summary">Abre as opções da barra de status</string>
     <string name="pc_media_chip_title">Player de mídia na barra</string>
     <string name="pc_media_chip_summary">Mostra na barra o que está tocando, com os controles.</string>
 
