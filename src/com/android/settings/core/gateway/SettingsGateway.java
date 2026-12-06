@@ -208,6 +208,7 @@ import com.android.settings.support.SupportDashboardActivity;
 import com.android.settings.system.ResetDashboardFragment;
 import com.android.settings.system.ShadePanelsFragment;
 import com.android.settings.system.SystemDashboardFragment;
+import com.android.settings.system.PcTaskbarFragment;
 import com.android.settings.system.power.PowerSettingsFragment;
 import com.android.settings.system.root.RootAccessFragment;
 import com.android.settings.tts.TextToSpeechSettings;
@@ -314,6 +315,7 @@ public class SettingsGateway {
             SystemNavigationGestureSettings.class.getName(),
             ShadePanelsFragment.class.getName(),
             PowerSettingsFragment.class.getName(),
+            PcTaskbarFragment.class.getName(),
             RootAccessFragment.class.getName(),
             PcAdBlockFragment.class.getName(),
             PcModemFragment.class.getName(),

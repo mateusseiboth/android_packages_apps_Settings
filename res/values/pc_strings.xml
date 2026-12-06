@@ -7,11 +7,18 @@
     <string name="remote_desktop_package" translatable="false">org.lineageos.pcremote</string>
     <string name="remote_desktop_action" translatable="false">org.lineageos.pcremote.action.REMOTE_DESKTOP_SETTINGS</string>
 
-    <!-- System: the single bar layout, the status bar's contents move to the taskbar -->
-    <string name="pc_single_bar_title">Single bar</string>
-    <string name="pc_single_bar_summary">Move the clock, notifications and status icons to the bottom bar. The system restarts its interface when you change this.</string>
-    <string name="pc_classic_bar_title">Classic layout</string>
-    <string name="pc_classic_bar_summary">Single bar only. Start the apps button and the app icons at the left edge, and put Back, Home and Overview at the right end.</string>
+    <!-- System > Taskbar: layout of the bar and what it shows -->
+    <string name="pc_taskbar_title">Taskbar</string>
+    <string name="pc_taskbar_summary">Layout and status area</string>
+    <string name="pc_bar_layout_category">Layout</string>
+    <string name="pc_bar_layout_two_bars">Two bars</string>
+    <string name="pc_bar_layout_single_bar">Single bar</string>
+    <string name="pc_bar_layout_classic">Classic</string>
+    <string name="pc_bar_layout_note">The interface restarts when you change the layout.</string>
+    <string name="pc_bar_status_category">Status area</string>
+    <string name="pc_bar_status_bar_title">Clock, battery and network</string>
+    <string name="pc_bar_status_bar_summary">Open the status bar options</string>
+    <string name="pc_bar_status_bar_action" translatable="false">org.lineageos.lineageparts.STATUS_BAR_SETTINGS</string>
     <string name="pc_media_chip_title">Media player on the bar</string>
     <string name="pc_media_chip_summary">Show what is playing on the bar, with its controls.</string>
 
