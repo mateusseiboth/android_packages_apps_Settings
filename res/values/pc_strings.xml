@@ -77,4 +77,11 @@
     <!-- System: tablet mode of a PC with a touchscreen, the built-in keyboard and touchpad turn off -->
     <string name="pc_tablet_mode_title">Tablet mode</string>
     <string name="pc_tablet_mode_summary">Turn off the built-in keyboard and touchpad, so games show their touch controls. On a 2-in-1, it turns on when you fold the screen back.</string>
+
+    <!-- System: look of the mouse pointer -->
+    <string name="pc_pointer_style_title">Pointer style</string>
+    <string name="pc_pointer_style_default">Default</string>
+    <string name="pc_pointer_style_default_white">Default, white</string>
+    <string name="pc_pointer_style_tailed">With tail</string>
+    <string name="pc_pointer_style_tailed_white">With tail, white</string>
 </resources>

@@ -65,4 +65,10 @@
 
     <string name="pc_tablet_mode_title">Modo tablet</string>
     <string name="pc_tablet_mode_summary">Desliga o teclado e o touchpad embutidos para os jogos mostrarem os controles de toque. Em um 2 em 1, liga sozinho quando você dobra a tela para trás.</string>
+
+    <string name="pc_pointer_style_title">Estilo do ponteiro</string>
+    <string name="pc_pointer_style_default">Padrão</string>
+    <string name="pc_pointer_style_default_white">Padrão, branco</string>
+    <string name="pc_pointer_style_tailed">Com cauda</string>
+    <string name="pc_pointer_style_tailed_white">Com cauda, branco</string>
 </resources>

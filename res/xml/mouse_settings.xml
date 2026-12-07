@@ -46,6 +46,13 @@
         android:order="30"
         settings:controller="com.android.settings.inputmethod.MouseSwapPrimaryButtonPreferenceController" />
 
+    <ListPreference
+        android:key="pc_pointer_style"
+        android:title="@string/pc_pointer_style_title"
+        android:persistent="false"
+        android:order="45"
+        settings:controller="com.android.settings.system.PcPointerStylePreferenceController" />
+
     <Preference
         android:fragment="com.android.settings.inputmethod.PointerTouchpadFragment"
         android:key="accessibility_pointer_and_touchpad"
