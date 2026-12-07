@@ -31,6 +31,13 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcBarLayoutPreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_bar_autohide"
+            android:title="@string/pc_bar_autohide_title"
+            android:summary="@string/pc_bar_autohide_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcBarAutoHidePreferenceController" />
+
         <Preference
             android:key="pc_bar_layout_note"
             android:summary="@string/pc_bar_layout_note"

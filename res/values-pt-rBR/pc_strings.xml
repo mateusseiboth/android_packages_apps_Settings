@@ -10,6 +10,8 @@
     <string name="pc_bar_layout_two_bars">Duas barras</string>
     <string name="pc_bar_layout_single_bar">Barra única</string>
     <string name="pc_bar_layout_classic">Clássico</string>
+    <string name="pc_bar_autohide_title">Ocultar as barras automaticamente</string>
+    <string name="pc_bar_autohide_summary">Esconde a barra de tarefas e a barra superior até o ponteiro chegar à borda da tela. Os apps usam a tela inteira.</string>
     <string name="pc_bar_layout_note">A interface é reiniciada ao mudar o layout.</string>
     <string name="pc_bar_status_category">Área de status</string>
     <string name="pc_bar_status_bar_title">Relógio, bateria e rede</string>

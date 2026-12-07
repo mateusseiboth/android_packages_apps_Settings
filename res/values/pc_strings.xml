@@ -14,6 +14,8 @@
     <string name="pc_bar_layout_two_bars">Two bars</string>
     <string name="pc_bar_layout_single_bar">Single bar</string>
     <string name="pc_bar_layout_classic">Classic</string>
+    <string name="pc_bar_autohide_title">Auto hide the bars</string>
+    <string name="pc_bar_autohide_summary">Hide the taskbar and the top bar until the pointer reaches the edge of the screen. Apps use the whole screen.</string>
     <string name="pc_bar_layout_note">The interface restarts when you change the layout.</string>
     <string name="pc_bar_status_category">Status area</string>
     <string name="pc_bar_status_bar_title">Clock, battery and network</string>
