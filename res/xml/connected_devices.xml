@@ -95,6 +95,15 @@
             settings:searchable="false" />
     </PreferenceCategory>
 
+    <!-- The phone link of LineageOS for PCs: its own settings, with the main switch. -->
+    <com.android.settingslib.widget.UntitledPreferenceCategory>
+      <Preference
+          android:key="capiva_connect"
+          android:title="@string/capiva_connect_title"
+          android:icon="@drawable/ic_phone"
+          settings:controller="com.android.settings.connecteddevice.CapivaConnectPreferenceController" />
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+
     <com.android.settingslib.widget.UntitledPreferenceCategory>
       <Preference
           android:fragment="com.android.settings.connecteddevice.AdvancedConnectedDeviceDashboardFragment"

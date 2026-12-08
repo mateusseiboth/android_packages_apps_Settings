@@ -86,4 +86,9 @@
     <string name="pc_pointer_style_default_white">Default, white</string>
     <string name="pc_pointer_style_tailed">With tail</string>
     <string name="pc_pointer_style_tailed_white">With tail, white</string>
+
+    <!-- Connected devices: the phone link (packages/apps/CapivaConnect) -->
+    <string name="capiva_connect_title" translatable="false">CapivaConnect</string>
+    <string name="capiva_connect_package" translatable="false">org.lineageos.capivaconnect</string>
+    <string name="capiva_connect_action" translatable="false">org.lineageos.capivaconnect.action.SETTINGS</string>
 </resources>
