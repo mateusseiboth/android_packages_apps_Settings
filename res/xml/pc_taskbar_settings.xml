@@ -32,6 +32,13 @@
             settings:controller="com.android.settings.system.PcBarLayoutPreferenceController" />
 
         <SwitchPreferenceCompat
+            android:key="pc_bar_dock"
+            android:title="@string/pc_bar_dock_title"
+            android:summary="@string/pc_bar_dock_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcBarDockPreferenceController" />
+
+        <SwitchPreferenceCompat
             android:key="pc_bar_autohide"
             android:title="@string/pc_bar_autohide_title"
             android:summary="@string/pc_bar_autohide_summary"
