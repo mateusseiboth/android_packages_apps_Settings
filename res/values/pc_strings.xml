@@ -25,6 +25,8 @@
     <string name="pc_bar_status_bar_action" translatable="false">org.lineageos.lineageparts.STATUS_BAR_SETTINGS</string>
     <string name="pc_media_chip_title">Media player on the bar</string>
     <string name="pc_media_chip_summary">Show what is playing on the bar, with its controls.</string>
+    <string name="pc_media_chip_centered_title">Center the media player</string>
+    <string name="pc_media_chip_centered_summary">Show it in the middle of the top bar when there is room. Two bars layout only.</string>
 
     <!-- System > Power: power button, lid, performance and battery charge limit -->
     <string name="pc_power_title">Power</string>
@@ -70,7 +72,7 @@
     <string name="pc_bootlog_title">Boot log</string>
     <string name="pc_bootlog_summary">Show the system log while the computer starts. Off, the LineageOS animation shows instead.</string>
     <string name="pc_allow_old_apps_title">Install old apps</string>
-    <string name="pc_allow_old_apps_summary">Lets apps made for old Android versions install. They may be less safe.</string>
+    <string name="pc_allow_old_apps_summary">Lets apps made for old Android versions install and run. They may be less safe.</string>
     <!-- Settings > Network & internet and App info: per-app network manager (packages/apps/PcNetwork) -->
     <string name="network_manager_title">Network manager</string>
     <string name="network_manager_summary">Block apps and limit their bandwidth</string>
@@ -93,4 +95,15 @@
     <string name="capiva_connect_title" translatable="false">CapivaConnect</string>
     <string name="capiva_connect_package" translatable="false">org.lineageos.capivaconnect</string>
     <string name="capiva_connect_action" translatable="false">org.lineageos.capivaconnect.action.SETTINGS</string>
+
+    <!-- Display: the font of the system UI and the apps (PcFontSettings) -->
+    <string name="pc_font_title">Font</string>
+    <string name="pc_font_default">Default</string>
+    <string name="pc_font_add">Add font</string>
+    <string name="pc_font_add_summary">TTF or OTF file</string>
+    <string name="pc_font_footer">Apps that are open change when you open them again.</string>
+    <string name="pc_font_error_file">This file is not a font. Choose a TTF or OTF file.</string>
+    <string name="pc_font_error_disk">This disk does not take new fonts. Choose one from the list.</string>
+    <string name="pc_font_error_older">A newer version of this font is already installed.</string>
+    <string name="pc_font_error">Could not change the font. Try again.</string>
 </resources>

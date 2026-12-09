@@ -116,6 +116,14 @@
             android:persistent="false"
             android:title="@string/accessibility_text_reading_options_title"
             settings:controller="com.android.settings.accessibility.TextReadingFragmentForDisplaySettingsController"/>
+
+        <!-- LineageOS for PCs: the font of the system UI and the apps -->
+        <Preference
+            android:fragment="com.android.settings.display.PcFontSettings"
+            android:key="pc_system_font"
+            android:persistent="false"
+            android:title="@string/pc_font_title"
+            settings:controller="com.android.settings.display.PcFontPreferenceController"/>
     </PreferenceCategory>
 
     <PreferenceCategory

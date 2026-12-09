@@ -20,6 +20,8 @@
     <string name="pc_bar_status_bar_summary">Abre as opções da barra de status</string>
     <string name="pc_media_chip_title">Player de mídia na barra</string>
     <string name="pc_media_chip_summary">Mostra na barra o que está tocando, com os controles.</string>
+    <string name="pc_media_chip_centered_title">Centralizar o player de mídia</string>
+    <string name="pc_media_chip_centered_summary">Mostra no meio da barra superior quando houver espaço. Só no layout de duas barras.</string>
 
     <string name="pc_power_title">Energia</string>
     <string name="pc_power_summary">Botão liga/desliga e desempenho</string>
@@ -63,7 +65,7 @@
     <string name="pc_bootlog_title">Log de inicialização</string>
     <string name="pc_bootlog_summary">Mostra o log do sistema enquanto o computador inicia. Desligado, aparece a animação do LineageOS.</string>
     <string name="pc_allow_old_apps_title">Instalar apps antigos</string>
-    <string name="pc_allow_old_apps_summary">Permite instalar apps feitos para versões antigas do Android. Eles podem ser menos seguros.</string>
+    <string name="pc_allow_old_apps_summary">Permite instalar e abrir apps feitos para versões antigas do Android. Eles podem ser menos seguros.</string>
     <string name="network_manager_title">Gerenciador de rede</string>
     <string name="network_manager_summary">Bloqueie apps e limite a banda deles</string>
 
@@ -75,4 +77,15 @@
     <string name="pc_pointer_style_default_white">Padrão, branco</string>
     <string name="pc_pointer_style_tailed">Com cauda</string>
     <string name="pc_pointer_style_tailed_white">Com cauda, branco</string>
+
+    <!-- Tela: a fonte da interface e dos apps (PcFontSettings) -->
+    <string name="pc_font_title">Fonte</string>
+    <string name="pc_font_default">Padrão</string>
+    <string name="pc_font_add">Adicionar fonte</string>
+    <string name="pc_font_add_summary">Arquivo TTF ou OTF</string>
+    <string name="pc_font_footer">Os apps abertos mudam quando forem abertos de novo.</string>
+    <string name="pc_font_error_file">Este arquivo não é uma fonte. Escolha um arquivo TTF ou OTF.</string>
+    <string name="pc_font_error_disk">Este disco não aceita fontes novas. Escolha uma da lista.</string>
+    <string name="pc_font_error_older">Uma versão mais nova desta fonte já está instalada.</string>
+    <string name="pc_font_error">Não foi possível trocar a fonte. Tente de novo.</string>
 </resources>
