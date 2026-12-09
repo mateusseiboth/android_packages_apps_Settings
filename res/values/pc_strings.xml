@@ -69,6 +69,8 @@
     <!-- Settings > System -->
     <string name="pc_bootlog_title">Boot log</string>
     <string name="pc_bootlog_summary">Show the system log while the computer starts. Off, the LineageOS animation shows instead.</string>
+    <string name="pc_allow_old_apps_title">Install old apps</string>
+    <string name="pc_allow_old_apps_summary">Lets apps made for old Android versions install. They may be less safe.</string>
     <!-- Settings > Network & internet and App info: per-app network manager (packages/apps/PcNetwork) -->
     <string name="network_manager_title">Network manager</string>
     <string name="network_manager_summary">Block apps and limit their bandwidth</string>

@@ -18,6 +18,7 @@ package com.android.settings.system
 
 import android.content.Context
 import android.os.SystemProperties
+import android.provider.Settings
 
 import com.android.settings.R
 import com.android.settings.core.TogglePreferenceController
@@ -41,5 +42,30 @@ class BootLogPreferenceController(context: Context, preferenceKey: String) :
 
     companion object {
         private const val PROPERTY = "persist.sys.pc.bootlog"
+    }
+}
+
+/**
+ * Install old apps (Settings.Global pc_allow_old_apps, off when unset): the package manager
+ * (InstallPackageHelper, frameworks/base pc) then installs apps that target an SDK below the minimum,
+ * as adb install --bypass-low-target-sdk-block does. It is read at each install, no restart needed.
+ */
+class PcAllowOldAppsPreferenceController(context: Context, preferenceKey: String) :
+    TogglePreferenceController(context, preferenceKey) {
+
+    override fun getAvailabilityStatus(): Int = AVAILABLE
+
+    override fun isChecked(): Boolean =
+        Settings.Global.getInt(mContext.contentResolver, SETTING, 0) != 0
+
+    override fun setChecked(isChecked: Boolean): Boolean =
+        Settings.Global.putInt(mContext.contentResolver, SETTING, if (isChecked) 1 else 0)
+
+    override fun isSliceable(): Boolean = false
+
+    override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_system
+
+    companion object {
+        private const val SETTING = "pc_allow_old_apps"
     }
 }

@@ -62,6 +62,8 @@
     <!-- Settings > System -->
     <string name="pc_bootlog_title">Log de inicialização</string>
     <string name="pc_bootlog_summary">Mostra o log do sistema enquanto o computador inicia. Desligado, aparece a animação do LineageOS.</string>
+    <string name="pc_allow_old_apps_title">Instalar apps antigos</string>
+    <string name="pc_allow_old_apps_summary">Permite instalar apps feitos para versões antigas do Android. Eles podem ser menos seguros.</string>
     <string name="network_manager_title">Gerenciador de rede</string>
     <string name="network_manager_summary">Bloqueie apps e limite a banda deles</string>
 
