@@ -21,7 +21,8 @@ import com.android.settings.R
 
 /**
  * The modem daemon's side (device/pc/pc_x86_64/modem, pc-modemd) as properties: what it publishes under
- * vendor.pc.modem.*, and the two choices Settings hands it under persist.sys.pc.modem.*.
+ * vendor.pc.modem.*, and the switch Settings hands it under persist.sys.pc.modem.* (the access point is
+ * [PcModemAccessPoint]).
  */
 object PcModemState {
     private const val PRESENT = "vendor.pc.modem.present"
@@ -29,10 +30,6 @@ object PcModemState {
     private const val OPERATOR = "vendor.pc.modem.operator"
     private const val GPS = "vendor.pc.modem.gps"
     private const val ENABLED = "persist.sys.pc.modem.enabled"
-    private const val APN = "persist.sys.pc.modem.apn"
-
-    /** A property holds 91 characters. */
-    const val APN_MAX_LENGTH = 90
 
     private val STATE_TEXTS = mapOf(
         "absent" to R.string.pc_modem_state_absent,
@@ -62,10 +59,6 @@ object PcModemState {
     fun isEnabled(): Boolean = SystemProperties.getBoolean(ENABLED, true)
 
     fun setEnabled(isOn: Boolean) = SystemProperties.set(ENABLED, isOn.toString())
-
-    fun readApn(): String = SystemProperties.get(APN, "")
-
-    fun saveApn(apn: String) = SystemProperties.set(APN, apn.trim().take(APN_MAX_LENGTH))
 
     fun findStateText(): Int = STATE_TEXTS[SystemProperties.get(STATE, "")] ?: R.string.pc_modem_state_starting
 

@@ -9,6 +9,33 @@
     <string name="pc_modem_apn_automatic">Automatic</string>
     <string name="pc_modem_apn_hint">Empty for automatic</string>
     <string name="pc_modem_apn_save">Save</string>
+    <string name="pc_modem_apn_reset">Reset</string>
+    <string name="pc_modem_apn_field" translatable="false">APN</string>
+    <string name="pc_modem_apn_user">User name</string>
+    <string name="pc_modem_apn_password">Password</string>
+    <string name="pc_modem_apn_auth">Authentication type</string>
+    <string name="pc_modem_apn_mcc" translatable="false">MCC</string>
+    <string name="pc_modem_apn_mcc_hint">Empty for any SIM card</string>
+    <string name="pc_modem_apn_mnc" translatable="false">MNC</string>
+    <string name="pc_modem_apn_type">APN type</string>
+    <string name="pc_modem_apn_type_hint">Empty or default for mobile data</string>
+    <string name="pc_modem_apn_protocol">APN protocol</string>
+    <string name="pc_modem_apn_roaming_protocol">APN roaming protocol</string>
+    <!-- In the order of PcModemAccessPoint.AUTH_VALUES. -->
+    <string-array name="pc_modem_apn_auth_entries">
+        <item>Automatic</item>
+        <item>None</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP or CHAP</item>
+    </string-array>
+    <!-- In the order of PcModemAccessPoint.PROTOCOL_VALUES. -->
+    <string-array name="pc_modem_apn_protocol_entries">
+        <item>Automatic</item>
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
     <string name="pc_modem_status_title">Status</string>
     <string name="pc_modem_state_absent">No modem found.</string>
     <string name="pc_modem_state_starting">Starting the modem.</string>

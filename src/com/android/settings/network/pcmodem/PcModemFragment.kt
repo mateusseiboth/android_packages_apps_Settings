@@ -19,8 +19,6 @@ package com.android.settings.network.pcmodem
 import android.app.settings.SettingsEnums
 import android.os.Bundle
 import android.view.View
-import android.widget.EditText
-import androidx.appcompat.app.AlertDialog
 import androidx.preference.Preference
 import androidx.preference.SwitchPreferenceCompat
 import com.android.settings.R
@@ -29,8 +27,8 @@ import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settingslib.search.SearchIndexable
 
 /**
- * Settings > Network & internet > Mobile data: the switch and the APN of the PC's built-in modem, and what the
- * modem daemon (pc-modemd) says it is doing. The daemon reads the two choices from system properties.
+ * Settings > Network & internet > Mobile data: the switch and the access point of the PC's built-in modem, and
+ * what the modem daemon (pc-modemd) says it is doing. The daemon reads the choices from system properties.
  */
 @SearchIndexable
 class PcModemFragment : DashboardFragment() {
@@ -50,7 +48,7 @@ class PcModemFragment : DashboardFragment() {
             true
         }
         findPreference<Preference>(KEY_APN)?.setOnPreferenceClickListener {
-            askApn()
+            PcModemApnDialog(requireContext()) { showApnSummary() }.show()
             true
         }
     }
@@ -69,34 +67,22 @@ class PcModemFragment : DashboardFragment() {
     private fun refresh() {
         if (!isOnScreen) return
         findPreference<SwitchPreferenceCompat>(KEY_SWITCH)?.isChecked = PcModemState.isEnabled()
-        findPreference<Preference>(KEY_APN)?.summary =
-            PcModemState.readApn().ifEmpty { getString(R.string.pc_modem_apn_automatic) }
+        showApnSummary()
         findPreference<Preference>(KEY_STATUS)?.summary = describeState()
         findPreference<Preference>(KEY_GPS)?.summary = getString(PcModemState.findGpsText())
         view?.postDelayed({ refresh() }, REFRESH_MS)
+    }
+
+    // Not refresh(): that would start a second refresh loop.
+    private fun showApnSummary() {
+        findPreference<Preference>(KEY_APN)?.summary =
+            PcModemAccessPoint.read().apn.ifEmpty { getString(R.string.pc_modem_apn_automatic) }
     }
 
     private fun describeState(): String {
         val operator = PcModemState.readOperator()
         val text = getString(PcModemState.findStateText(), operator)
         return if (PcModemState.isConnected() && operator.isEmpty()) getString(R.string.pc_modem_state_connected_plain) else text
-    }
-
-    private fun askApn() {
-        val input = EditText(requireContext()).apply {
-            setHint(R.string.pc_modem_apn_hint)
-            setSingleLine()
-            setText(PcModemState.readApn())
-        }
-        AlertDialog.Builder(requireContext())
-            .setTitle(R.string.pc_modem_apn_title)
-            .setView(input)
-            .setPositiveButton(R.string.pc_modem_apn_save) { _, _ ->
-                PcModemState.saveApn(input.text.toString())
-                refresh()
-            }
-            .setNegativeButton(android.R.string.cancel, null)
-            .show()
     }
 
     companion object {

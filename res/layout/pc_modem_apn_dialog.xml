@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<!-- LineageOS for PCs: the access point of the PC's built-in modem (PcModemFragment), with the fields of
+     Android's APN editor that pc-modemd uses. The VPN dialog's styles. -->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.Network"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="16dp"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp">
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/vpn_input_label"
+            android:hint="@string/pc_modem_apn_field"
+            app:endIconMode="clear_text"
+            app:helperTextEnabled="true"
+            app:helperText="@string/pc_modem_apn_hint">
+            <com.google.android.material.textfield.TextInputEditText
+                style="@style/vpn_value"
+                android:id="@+id/pc_modem_apn"
+                android:inputType="textUri" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/vpn_input_label"
+            android:hint="@string/pc_modem_apn_user">
+            <com.google.android.material.textfield.TextInputEditText
+                style="@style/vpn_value"
+                android:id="@+id/pc_modem_apn_user"
+                android:inputType="text" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/vpn_input_label"
+            android:hint="@string/pc_modem_apn_password"
+            app:endIconMode="password_toggle">
+            <com.google.android.material.textfield.TextInputEditText
+                style="@style/vpn_value"
+                android:id="@+id/pc_modem_apn_password"
+                android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            style="@style/vpn_label"
+            android:text="@string/pc_modem_apn_auth"
+            android:labelFor="@+id/pc_modem_apn_auth" />
+        <Spinner
+            style="@style/vpn_spinner"
+            android:id="@+id/pc_modem_apn_auth"
+            android:prompt="@string/pc_modem_apn_auth"
+            android:entries="@array/pc_modem_apn_auth_entries" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/vpn_input_label"
+            android:hint="@string/pc_modem_apn_mcc"
+            app:helperTextEnabled="true"
+            app:helperText="@string/pc_modem_apn_mcc_hint">
+            <com.google.android.material.textfield.TextInputEditText
+                style="@style/vpn_value"
+                android:id="@+id/pc_modem_apn_mcc"
+                android:inputType="number"
+                android:maxLength="3" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/vpn_input_label"
+            android:hint="@string/pc_modem_apn_mnc">
+            <com.google.android.material.textfield.TextInputEditText
+                style="@style/vpn_value"
+                android:id="@+id/pc_modem_apn_mnc"
+                android:inputType="number"
+                android:maxLength="3" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/vpn_input_label"
+            android:hint="@string/pc_modem_apn_type"
+            app:helperTextEnabled="true"
+            app:helperText="@string/pc_modem_apn_type_hint">
+            <com.google.android.material.textfield.TextInputEditText
+                style="@style/vpn_value"
+                android:id="@+id/pc_modem_apn_type"
+                android:inputType="text" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            style="@style/vpn_label"
+            android:text="@string/pc_modem_apn_protocol"
+            android:labelFor="@+id/pc_modem_apn_protocol" />
+        <Spinner
+            style="@style/vpn_spinner"
+            android:id="@+id/pc_modem_apn_protocol"
+            android:prompt="@string/pc_modem_apn_protocol"
+            android:entries="@array/pc_modem_apn_protocol_entries" />
+
+        <TextView
+            style="@style/vpn_label"
+            android:text="@string/pc_modem_apn_roaming_protocol"
+            android:labelFor="@+id/pc_modem_apn_roaming_protocol" />
+        <Spinner
+            style="@style/vpn_spinner"
+            android:id="@+id/pc_modem_apn_roaming_protocol"
+            android:prompt="@string/pc_modem_apn_roaming_protocol"
+            android:entries="@array/pc_modem_apn_protocol_entries" />
+
+    </LinearLayout>
+
+</ScrollView>

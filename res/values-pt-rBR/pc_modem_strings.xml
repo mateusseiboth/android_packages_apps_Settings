@@ -9,6 +9,28 @@
     <string name="pc_modem_apn_automatic">Automático</string>
     <string name="pc_modem_apn_hint">Vazio para automático</string>
     <string name="pc_modem_apn_save">Salvar</string>
+    <string name="pc_modem_apn_reset">Redefinir</string>
+    <string name="pc_modem_apn_user">Nome de usuário</string>
+    <string name="pc_modem_apn_password">Senha</string>
+    <string name="pc_modem_apn_auth">Tipo de autenticação</string>
+    <string name="pc_modem_apn_mcc_hint">Vazio para qualquer chip</string>
+    <string name="pc_modem_apn_type">Tipo de APN</string>
+    <string name="pc_modem_apn_type_hint">Vazio ou default para dados móveis</string>
+    <string name="pc_modem_apn_protocol">Protocolo do APN</string>
+    <string name="pc_modem_apn_roaming_protocol">Protocolo do APN em roaming</string>
+    <string-array name="pc_modem_apn_auth_entries">
+        <item>Automático</item>
+        <item>Nenhuma</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ou CHAP</item>
+    </string-array>
+    <string-array name="pc_modem_apn_protocol_entries">
+        <item>Automático</item>
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
     <string name="pc_modem_status_title">Situação</string>
     <string name="pc_modem_state_absent">Nenhum modem encontrado.</string>
     <string name="pc_modem_state_starting">Iniciando o modem.</string>
