@@ -62,6 +62,14 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcMediaChipPreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_media_chip_centered"
+            android:title="@string/pc_media_chip_centered_title"
+            android:summary="@string/pc_media_chip_centered_summary"
+            android:dependency="pc_media_chip"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcMediaChipCenteredPreferenceController" />
+
         <Preference
             android:key="pc_bar_status_bar"
             settings:controller="com.android.settings.system.PcStatusBarLinkPreferenceController"

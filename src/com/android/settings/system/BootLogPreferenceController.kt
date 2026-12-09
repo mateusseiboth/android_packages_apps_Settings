@@ -49,6 +49,8 @@ class BootLogPreferenceController(context: Context, preferenceKey: String) :
  * Install old apps (Settings.Global pc_allow_old_apps, off when unset): the package manager
  * (InstallPackageHelper, frameworks/base pc) then installs apps that target an SDK below the minimum,
  * as adb install --bypass-low-target-sdk-block does. It is read at each install, no restart needed.
+ * ProcessList (frameworks/base pc) also reads it when a 32-bit ARM app starts, to let its libraries
+ * with text relocations load: a running app picks it up at its next start.
  */
 class PcAllowOldAppsPreferenceController(context: Context, preferenceKey: String) :
     TogglePreferenceController(context, preferenceKey) {

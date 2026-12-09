@@ -43,3 +43,28 @@ class PcMediaChipPreferenceController(context: Context, preferenceKey: String) :
         private const val SETTING = "pc_media_chip"
     }
 }
+
+/**
+ * The media chip in the middle of the top bar of the two bars layout, centered on the display,
+ * instead of next to the date (Settings.Secure pc_media_chip_centered, off when unset). SystemUI
+ * follows it live.
+ */
+class PcMediaChipCenteredPreferenceController(context: Context, preferenceKey: String) :
+    TogglePreferenceController(context, preferenceKey) {
+
+    override fun getAvailabilityStatus(): Int = AVAILABLE
+
+    override fun isChecked(): Boolean =
+        Settings.Secure.getInt(mContext.contentResolver, SETTING, 0) != 0
+
+    override fun setChecked(isChecked: Boolean): Boolean =
+        Settings.Secure.putInt(mContext.contentResolver, SETTING, if (isChecked) 1 else 0)
+
+    override fun isSliceable(): Boolean = false
+
+    override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_system
+
+    companion object {
+        private const val SETTING = "pc_media_chip_centered"
+    }
+}
