@@ -38,12 +38,25 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcBarDockPreferenceController" />
 
+        <ListPreference
+            android:key="pc_nav_buttons_side"
+            android:title="@string/pc_nav_buttons_side_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcNavButtonsSidePreferenceController" />
+
         <SwitchPreferenceCompat
             android:key="pc_bar_autohide"
             android:title="@string/pc_bar_autohide_title"
             android:summary="@string/pc_bar_autohide_summary"
             android:persistent="false"
             settings:controller="com.android.settings.system.PcBarAutoHidePreferenceController" />
+
+        <SwitchPreferenceCompat
+            android:key="pc_ui_blur"
+            android:title="@string/pc_ui_blur_title"
+            android:summary="@string/pc_ui_blur_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcUiBlurPreferenceController" />
 
         <Preference
             android:key="pc_bar_layout_note"

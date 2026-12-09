@@ -12,8 +12,14 @@
     <string name="pc_bar_layout_classic">Clássico</string>
     <string name="pc_bar_dock_title">Modo dock</string>
     <string name="pc_bar_dock_summary">Centraliza a barra e ajusta a largura aos ícones. Não vale para o layout clássico.</string>
+    <string name="pc_nav_buttons_side_title">Botões de navegação</string>
+    <string name="pc_nav_buttons_right">Direita</string>
+    <string name="pc_nav_buttons_left">Esquerda</string>
     <string name="pc_bar_autohide_title">Ocultar as barras automaticamente</string>
     <string name="pc_bar_autohide_summary">Esconde a barra de tarefas e a barra superior até o ponteiro chegar à borda da tela. Os apps usam a tela inteira.</string>
+    <string name="pc_ui_blur_title">Transparência e desfoque</string>
+    <string name="pc_ui_blur_summary">Barra de tarefas, barra superior, painéis e biblioteca de apps translúcidos, com o fundo desfocado</string>
+    <string name="pc_ui_blur_summary_paused">Pausado pela Economia de bateria ou por Reduzir efeitos de desfoque</string>
     <string name="pc_bar_layout_note">A interface é reiniciada ao mudar o layout.</string>
     <string name="pc_bar_status_category">Área de status</string>
     <string name="pc_bar_status_bar_title">Relógio, bateria e rede</string>
@@ -88,4 +94,7 @@
     <string name="pc_font_error_disk">Este disco não aceita fontes novas. Escolha uma da lista.</string>
     <string name="pc_font_error_older">Uma versão mais nova desta fonte já está instalada.</string>
     <string name="pc_font_error">Não foi possível trocar a fonte. Tente de novo.</string>
+    <!-- Settings > System > Date & time: hardware clock in local time (persist.sys.pc.rtc_local, #252) -->
+    <string name="pc_rtc_local_title">Relógio do hardware na hora local</string>
+    <string name="pc_rtc_local_summary">Para dual boot com Windows. Ative se o relógio ficar errado depois de usar o Windows.</string>
 </resources>
