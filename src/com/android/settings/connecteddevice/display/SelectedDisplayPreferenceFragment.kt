@@ -214,15 +214,18 @@ open class SelectedDisplayPreferenceFragment(
         val displayType =
             if (display.isConnectedDisplay) DisplayType.EXTERNAL_DISPLAY
             else DisplayType.BUILTIN_DISPLAY
-        prefComponents.forEach { it.preference.setVisible(it.prefInfo.displayType == displayType) }
+        prefComponents.forEach { it.preference.setVisible(it.prefInfo.isShownOn(displayType)) }
+
+        // The mirroring switch is global (Settings.Secure.MIRROR_BUILT_IN_DISPLAY), so every tab
+        // shows the same state: the built-in one and each external display (issue #242).
+        selectedDisplayPreference
+            .findPreference<MirrorPreference>(PrefInfo.DISPLAY_MIRRORING.key)
+            ?.let { updateMirroringPreference(it, isMirroring, state.lockTaskPolicyInfo) }
 
         if (displayType == DisplayType.BUILTIN_DISPLAY) {
             selectedDisplayPreference
                 .findPreference<SwitchPreferenceCompat>(PrefInfo.INCLUDE_DEFAULT_DISPLAY.key)
                 ?.let { updateIncludeDefaultDisplayInTopologyPreference(it, state) }
-            selectedDisplayPreference
-                .findPreference<MirrorPreference>(PrefInfo.DISPLAY_MIRRORING.key)
-                ?.let { updateMirroringPreference(it, isMirroring, state.lockTaskPolicyInfo) }
         } else {
             selectedDisplayPreference
                 .findPreference<ExternalDisplaySizePreference>(
@@ -567,6 +570,8 @@ open class SelectedDisplayPreferenceFragment(
     internal enum class DisplayType {
         BUILTIN_DISPLAY,
         EXTERNAL_DISPLAY,
+        // A preference that every display tab shows, such as the global mirroring switch.
+        ANY_DISPLAY,
     }
 
     @VisibleForTesting
@@ -579,7 +584,7 @@ open class SelectedDisplayPreferenceFragment(
         DISPLAY_MIRRORING(
             R.string.external_display_mirroring_title,
             "pref_key_builtin_display_mirroring",
-            DisplayType.BUILTIN_DISPLAY,
+            DisplayType.ANY_DISPLAY,
             ParentPrefCategory.ROOT,
         ),
         INCLUDE_DEFAULT_DISPLAY(
@@ -633,7 +638,10 @@ open class SelectedDisplayPreferenceFragment(
             "pref_key_external_display_connection_preference",
             DisplayType.EXTERNAL_DISPLAY,
             ParentPrefCategory.ROOT,
-        ),
+        );
+
+        fun isShownOn(selectedType: DisplayType) =
+            displayType == DisplayType.ANY_DISPLAY || displayType == selectedType
     }
 
     private data class PrefComponent(val preference: Preference, val prefInfo: PrefInfo)

@@ -235,7 +235,7 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
         viewModel.updateSelectedDisplay(display.id)
 
         val category = mPreferenceScreen.getPreference(0) as PreferenceCategory
-        assertVisible(category, PrefInfo.DISPLAY_MIRRORING.key, false)
+        assertVisible(category, PrefInfo.DISPLAY_MIRRORING.key, true)
         assertVisible(category, PrefInfo.INCLUDE_DEFAULT_DISPLAY.key, false)
         assertVisible(category, PrefInfo.BUILTIN_DISPLAY_SUB_CATEGORY.key, false)
         assertVisible(category, PrefInfo.EXTERNAL_DISPLAY_DENSITY.key, true)
@@ -254,7 +254,7 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
         viewModel.updateSelectedDisplay(display.id)
 
         val category = mPreferenceScreen.getPreference(0) as PreferenceCategory
-        assertVisible(category, PrefInfo.DISPLAY_MIRRORING.key, false)
+        assertVisible(category, PrefInfo.DISPLAY_MIRRORING.key, true)
         assertVisible(category, PrefInfo.INCLUDE_DEFAULT_DISPLAY.key, false)
         assertVisible(category, PrefInfo.BUILTIN_DISPLAY_SUB_CATEGORY.key, false)
         assertVisible(category, PrefInfo.EXTERNAL_DISPLAY_DENSITY.key, false)
