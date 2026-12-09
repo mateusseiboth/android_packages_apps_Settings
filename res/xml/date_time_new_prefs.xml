@@ -41,6 +41,14 @@
         settings:userRestriction="no_config_date_time"
         settings:controller="com.android.settings.datetime.TimePreferenceController" />
 
+    <!-- pc (#252): the hardware clock in local time, for a dual boot with Windows -->
+    <SwitchPreferenceCompat
+        android:key="pc_rtc_local"
+        android:title="@string/pc_rtc_local_title"
+        android:summary="@string/pc_rtc_local_summary"
+        android:persistent="false"
+        settings:controller="com.android.settings.datetime.PcRtcLocalPreferenceController" />
+
     <PreferenceCategory
         android:key="timezone_preference_category"
         android:title="@string/date_time_set_timezone_title">
