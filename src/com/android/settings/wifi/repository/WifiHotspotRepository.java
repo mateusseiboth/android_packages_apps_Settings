@@ -187,6 +187,27 @@ public class WifiHotspotRepository {
         restartTetheringIfNeeded();
     }
 
+    // A configuration saved with WPA3 (restored, or from an image that supported it) makes the hotspot
+    // refuse to start on a device without WPA3 for the access point: back to WPA2 with a valid password.
+    private void resetUnsupportedSecurity(@NonNull SoftApCapability softApCapability) {
+        if (softApCapability.areFeaturesSupported(SoftApCapability.SOFTAP_FEATURE_WPA3_SAE)) {
+            return;
+        }
+        SoftApConfiguration config = mWifiManager.getSoftApConfiguration();
+        int securityType = config.getSecurityType();
+        if (securityType != SECURITY_TYPE_WPA3_SAE
+                && securityType != SECURITY_TYPE_WPA3_SAE_TRANSITION) {
+            return;
+        }
+        String password = generatePassword(config);
+        if (password.length() < 8) {
+            password = generateRandomPassword();
+        }
+        log("resetUnsupportedSecurity(), setPassphrase(SECURITY_TYPE_WPA2_PSK)");
+        mWifiManager.setSoftApConfiguration(new SoftApConfiguration.Builder(config)
+                .setPassphrase(password, SoftApConfiguration.SECURITY_TYPE_WPA2_PSK).build());
+    }
+
     /**
      * Refresh data from the SoftApConfiguration.
      */
@@ -734,6 +755,7 @@ public class WifiHotspotRepository {
             log("onCapabilityChanged(), softApCapability:" + softApCapability);
             mBand5g.hasCapability = softApCapability.getSupportedChannelList(BAND_5GHZ).length > 0;
             mBand6g.hasCapability = softApCapability.getSupportedChannelList(BAND_6GHZ).length > 0;
+            resetUnsupportedSecurity(softApCapability);
             updateCapabilityChanged();
         }
     }
