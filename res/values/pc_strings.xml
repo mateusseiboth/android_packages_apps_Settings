@@ -33,6 +33,8 @@
     <string name="pc_media_chip_summary">Show what is playing on the bar, with its controls.</string>
     <string name="pc_media_chip_centered_title">Center the media player</string>
     <string name="pc_media_chip_centered_summary">Show it in the middle of the top bar when there is room. Two bars layout only.</string>
+    <string name="pc_clock_before_status_title">Clock before the network icon</string>
+    <string name="pc_clock_before_status_summary">Single bar and Classic layout. The clock moves to the left of the status icons.</string>
 
     <!-- System > Power: power button, lid, performance and battery charge limit -->
     <string name="pc_power_title">Power</string>

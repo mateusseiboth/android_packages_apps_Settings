@@ -28,6 +28,8 @@
     <string name="pc_media_chip_summary">Mostra na barra o que está tocando, com os controles.</string>
     <string name="pc_media_chip_centered_title">Centralizar o player de mídia</string>
     <string name="pc_media_chip_centered_summary">Mostra no meio da barra superior quando houver espaço. Só no layout de duas barras.</string>
+    <string name="pc_clock_before_status_title">Relógio antes do ícone de rede</string>
+    <string name="pc_clock_before_status_summary">Barra única e layout Clássico. O relógio vai para a esquerda dos ícones de status.</string>
 
     <string name="pc_power_title">Energia</string>
     <string name="pc_power_summary">Botão liga/desliga e desempenho</string>
