@@ -158,6 +158,14 @@
             settings:controller="com.android.settings.system.root.RootAccessPreferenceController"/>
 
         <Preference
+            android:key="pc_mobile_mode"
+            android:title="@string/pc_mobile_mode_title"
+            android:summary="@string/pc_mobile_mode_summary"
+            android:icon="@drawable/ic_phone"
+            android:fragment="com.android.settings.system.mobile.MobileModeFragment"
+            settings:controller="com.android.settings.system.mobile.MobileModePreferenceController"/>
+
+        <Preference
             android:key="remote_desktop"
             android:title="@string/remote_desktop_title"
             android:summary="@string/remote_desktop_summary"

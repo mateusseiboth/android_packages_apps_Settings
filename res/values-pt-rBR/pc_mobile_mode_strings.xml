@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Configurações > Sistema > Modo celular (frameworks/base com.android.internal.pc) -->
+<resources>
+    <string name="pc_mobile_mode_title">Aparelho para a Play Store</string>
+    <string name="pc_mobile_mode_summary">Mostra um celular para a Play Store e apps escolhidos</string>
+    <string name="pc_mobile_mode_switch_title">Fingir outro aparelho</string>
+    <string name="pc_mobile_mode_switch_summary">Só os apps da lista abaixo veem o celular. Todo o resto continua vendo este PC.</string>
+    <string name="pc_mobile_mode_profile_title">Aparelho</string>
+    <string name="pc_mobile_mode_profile_this_pc">Este PC</string>
+    <string name="pc_mobile_mode_apps_title">Apps que recebem o aparelho</string>
+    <string name="pc_mobile_mode_fixed_summary">Sempre incluído</string>
+    <string name="pc_mobile_mode_add_app">Adicionar app</string>
+    <string name="pc_mobile_mode_add_app_title">Escolha um app</string>
+    <string name="pc_mobile_mode_remove_title">Remover %1$s?</string>
+    <string name="pc_mobile_mode_remove">Remover</string>
+    <string name="pc_mobile_mode_extra_summary">Toque para remover</string>
+    <string name="pc_mobile_mode_apps_restart">A mudança vale quando os apps reiniciarem. Eles foram fechados agora.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Settings > System > Phone mode (frameworks/base com.android.internal.pc) -->
+<resources>
+    <string name="pc_mobile_mode_title">Device for Play Store</string>
+    <string name="pc_mobile_mode_summary">Show a phone to Play Store and chosen apps</string>
+    <string name="pc_mobile_mode_switch_title">Pretend to be another device</string>
+    <string name="pc_mobile_mode_switch_summary">Only the apps listed below see the phone. Everything else keeps seeing this PC.</string>
+    <string name="pc_mobile_mode_profile_title">Device</string>
+    <string name="pc_mobile_mode_profile_this_pc">This PC</string>
+    <string name="pc_mobile_mode_apps_title">Apps that get the device</string>
+    <string name="pc_mobile_mode_fixed_summary">Always included</string>
+    <string name="pc_mobile_mode_add_app">Add app</string>
+    <string name="pc_mobile_mode_add_app_title">Choose an app</string>
+    <string name="pc_mobile_mode_remove_title">Remove %1$s?</string>
+    <string name="pc_mobile_mode_remove">Remove</string>
+    <string name="pc_mobile_mode_extra_summary">Tap to remove</string>
+    <string name="pc_mobile_mode_apps_restart">Changes apply when the apps restart. They are closed now.</string>
+</resources>
