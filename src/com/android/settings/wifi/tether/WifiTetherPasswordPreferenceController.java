@@ -81,6 +81,8 @@ public class WifiTetherPasswordPreferenceController extends WifiTetherBasePrefer
         }
         mSecurityType = config.getSecurityType();
         ((ValidatedEditTextPreference) mPreference).setValidator(this);
+        ((ValidatedEditTextPreference) mPreference).setInvalidText(
+                mContext.getString(R.string.pc_hotspot_password_invalid));
         ((ValidatedEditTextPreference) mPreference).setIsPassword(true);
         ((ValidatedEditTextPreference) mPreference).setIsSummaryPassword(true);
         ((EditTextPreference) mPreference).setOnBindEditTextListener(this);

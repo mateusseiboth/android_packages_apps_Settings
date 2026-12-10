@@ -99,4 +99,5 @@
     <!-- Settings > System > Date & time: hardware clock in local time (persist.sys.pc.rtc_local, #252) -->
     <string name="pc_rtc_local_title">Relógio do hardware na hora local</string>
     <string name="pc_rtc_local_summary">Para dual boot com Windows. Ative se o relógio ficar errado depois de usar o Windows.</string>
+    <string name="pc_hotspot_password_invalid">Use de 8 a 63 caracteres.</string>
 </resources>

@@ -47,6 +47,7 @@ public class ValidatedEditTextPreference extends CustomEditTextPreferenceCompat 
     private Validator mValidator;
     private boolean mIsPassword;
     private boolean mIsSummaryPassword;
+    private CharSequence mInvalidText;
 
     public ValidatedEditTextPreference(Context context, AttributeSet attrs,
             int defStyleAttr, int defStyleRes) {
@@ -117,6 +118,11 @@ public class ValidatedEditTextPreference extends CustomEditTextPreferenceCompat 
         return mIsPassword;
     }
 
+    /** Text shown on the field while the validator refuses the value (the OK button stays off). */
+    public void setInvalidText(CharSequence invalidText) {
+        mInvalidText = invalidText;
+    }
+
     public void setValidator(Validator validator) {
         mValidator = validator;
     }
@@ -137,6 +143,7 @@ public class ValidatedEditTextPreference extends CustomEditTextPreferenceCompat 
                 final AlertDialog dialog = (AlertDialog) getDialog();
                 final boolean valid = mValidator.isTextValid(editText.getText().toString());
                 dialog.getButton(AlertDialog.BUTTON_POSITIVE).setEnabled(valid);
+                editText.setError(valid ? null : mInvalidText);
             }
         }
     }
