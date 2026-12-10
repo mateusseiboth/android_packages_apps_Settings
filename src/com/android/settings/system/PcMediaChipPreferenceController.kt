@@ -55,7 +55,7 @@ class PcMediaChipCenteredPreferenceController(context: Context, preferenceKey: S
     override fun getAvailabilityStatus(): Int = AVAILABLE
 
     override fun isChecked(): Boolean =
-        Settings.Secure.getInt(mContext.contentResolver, SETTING, 0) != 0
+        Settings.Secure.getInt(mContext.contentResolver, SETTING, 1) != 0
 
     override fun setChecked(isChecked: Boolean): Boolean =
         Settings.Secure.putInt(mContext.contentResolver, SETTING, if (isChecked) 1 else 0)
@@ -71,7 +71,7 @@ class PcMediaChipCenteredPreferenceController(context: Context, preferenceKey: S
 
 /**
  * The clock before the status icons in the single bar's status area, with the clipboard first and
- * the notifications bell last (Settings.Secure pc_clock_before_status, off when unset). SystemUI
+ * the notifications bell last (Settings.Secure pc_clock_before_status, on when unset). SystemUI
  * follows it live.
  */
 class PcClockBeforeStatusPreferenceController(context: Context, preferenceKey: String) :
@@ -80,7 +80,7 @@ class PcClockBeforeStatusPreferenceController(context: Context, preferenceKey: S
     override fun getAvailabilityStatus(): Int = AVAILABLE
 
     override fun isChecked(): Boolean =
-        Settings.Secure.getInt(mContext.contentResolver, SETTING, 0) != 0
+        Settings.Secure.getInt(mContext.contentResolver, SETTING, 1) != 0
 
     override fun setChecked(isChecked: Boolean): Boolean =
         Settings.Secure.putInt(mContext.contentResolver, SETTING, if (isChecked) 1 else 0)
