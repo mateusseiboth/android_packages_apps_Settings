@@ -83,6 +83,13 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcMediaChipCenteredPreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_clock_before_status"
+            android:title="@string/pc_clock_before_status_title"
+            android:summary="@string/pc_clock_before_status_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcClockBeforeStatusPreferenceController" />
+
         <Preference
             android:key="pc_bar_status_bar"
             settings:controller="com.android.settings.system.PcStatusBarLinkPreferenceController"

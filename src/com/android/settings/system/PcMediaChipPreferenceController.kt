@@ -68,3 +68,28 @@ class PcMediaChipCenteredPreferenceController(context: Context, preferenceKey: S
         private const val SETTING = "pc_media_chip_centered"
     }
 }
+
+/**
+ * The clock before the status icons in the single bar's status area, with the clipboard first and
+ * the notifications bell last (Settings.Secure pc_clock_before_status, off when unset). SystemUI
+ * follows it live.
+ */
+class PcClockBeforeStatusPreferenceController(context: Context, preferenceKey: String) :
+    TogglePreferenceController(context, preferenceKey) {
+
+    override fun getAvailabilityStatus(): Int = AVAILABLE
+
+    override fun isChecked(): Boolean =
+        Settings.Secure.getInt(mContext.contentResolver, SETTING, 0) != 0
+
+    override fun setChecked(isChecked: Boolean): Boolean =
+        Settings.Secure.putInt(mContext.contentResolver, SETTING, if (isChecked) 1 else 0)
+
+    override fun isSliceable(): Boolean = false
+
+    override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_system
+
+    companion object {
+        private const val SETTING = "pc_clock_before_status"
+    }
+}
