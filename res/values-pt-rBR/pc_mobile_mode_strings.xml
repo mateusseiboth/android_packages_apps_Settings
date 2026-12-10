@@ -5,6 +5,8 @@
     <string name="pc_mobile_mode_summary">Mostra um celular para a Play Store e apps escolhidos</string>
     <string name="pc_mobile_mode_switch_title">Fingir outro aparelho</string>
     <string name="pc_mobile_mode_switch_summary">Só os apps da lista abaixo veem o celular. Todo o resto continua vendo este PC.</string>
+    <string name="pc_mobile_mode_all_apps_title">Todos os apps</string>
+    <string name="pc_mobile_mode_all_apps_summary">Todo app que você instalou vê o aparelho, não só a lista abaixo. Apps do sistema continuam vendo este PC. Apps já abertos mudam ao reiniciar.</string>
     <string name="pc_mobile_mode_profile_title">Aparelho</string>
     <string name="pc_mobile_mode_profile_this_pc">Este PC</string>
     <string name="pc_mobile_mode_apps_title">Apps que recebem o aparelho</string>

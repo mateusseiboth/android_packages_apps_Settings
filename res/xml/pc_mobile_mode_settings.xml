@@ -35,6 +35,12 @@
         android:persistent="false"
         settings:useSimpleSummaryProvider="true" />
 
+    <SwitchPreferenceCompat
+        android:key="pc_mobile_mode_all_apps"
+        android:title="@string/pc_mobile_mode_all_apps_title"
+        android:summary="@string/pc_mobile_mode_all_apps_summary"
+        android:persistent="false" />
+
     <PreferenceCategory
         android:key="pc_mobile_mode_apps"
         android:title="@string/pc_mobile_mode_apps_title" />

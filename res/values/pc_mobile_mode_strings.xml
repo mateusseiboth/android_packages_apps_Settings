@@ -5,6 +5,8 @@
     <string name="pc_mobile_mode_summary">Show a phone to Play Store and chosen apps</string>
     <string name="pc_mobile_mode_switch_title">Pretend to be another device</string>
     <string name="pc_mobile_mode_switch_summary">Only the apps listed below see the phone. Everything else keeps seeing this PC.</string>
+    <string name="pc_mobile_mode_all_apps_title">All apps</string>
+    <string name="pc_mobile_mode_all_apps_summary">Every app you installed sees the device, not only the list below. System apps keep seeing this PC. Apps already open change when they restart.</string>
     <string name="pc_mobile_mode_profile_title">Device</string>
     <string name="pc_mobile_mode_profile_this_pc">This PC</string>
     <string name="pc_mobile_mode_apps_title">Apps that get the device</string>

@@ -56,6 +56,10 @@ class MobileModeFragment : DashboardFragment() {
             controller.setEnabled(value as Boolean)
             true
         }
+        findPreference<SwitchPreferenceCompat>(KEY_ALL_APPS)?.setOnPreferenceChangeListener { _, value ->
+            controller.setAllApps(value as Boolean)
+            true
+        }
         findPreference<ListPreference>(KEY_PROFILE)?.setOnPreferenceChangeListener { _, value ->
             controller.setProfile(value as String)
             true
@@ -71,6 +75,7 @@ class MobileModeFragment : DashboardFragment() {
 
     private fun drawSwitch() {
         findPreference<SwitchPreferenceCompat>(KEY_SWITCH)?.isChecked = controller.isEnabled
+        findPreference<SwitchPreferenceCompat>(KEY_ALL_APPS)?.isChecked = controller.isAllApps
     }
 
     // "This PC" is the empty id: no device, only the locked phone state.
@@ -161,6 +166,7 @@ class MobileModeFragment : DashboardFragment() {
     companion object {
         private const val TAG = "MobileModeFragment"
         private const val KEY_SWITCH = "pc_mobile_mode_switch"
+        private const val KEY_ALL_APPS = "pc_mobile_mode_all_apps"
         private const val KEY_PROFILE = "pc_mobile_mode_profile"
         private const val KEY_APPS = "pc_mobile_mode_apps"
 
