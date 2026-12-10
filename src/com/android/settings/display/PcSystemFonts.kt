@@ -47,7 +47,7 @@ import java.nio.channels.FileChannel
  * Our FontManagerService (frameworks/base) takes font files without a signature from the system
  * uid, lets a named family point at a preinstalled font, and drops a family's update for
  * [RESET_POSTSCRIPT_NAME]. A font file not in the system's font map is copied to /data/fonts by
- * FontManager, which needs fs-verity on /data (the installer's data.img has it).
+ * FontManager, sealed with fs-verity when /data has it (a userdata folder on ext4 does not).
  */
 object PcSystemFonts {
 
@@ -110,6 +110,11 @@ object PcSystemFonts {
             Bundled("noto_serif", "Noto Serif", styles("/system/fonts/NotoSerif", null)),
             Bundled("lato", "Lato", styles("/product/fonts/Lato", "Medium")),
             Bundled("rubik", "Rubik", styles("/product/fonts/Rubik", "Medium")),
+            Bundled(
+                "comfortaa",
+                "Comfortaa",
+                listOf("/product/fonts/Comfortaa-VariableFont_wght.ttf"),
+            ),
         )
 
     /** The static files of a family: regular, italic, an optional middle weight, bold. */
