@@ -16,6 +16,10 @@
     <string name="pc_bar_layout_classic">Classic</string>
     <string name="pc_bar_dock_title">Dock mode</string>
     <string name="pc_bar_dock_summary">Center the bar and fit it to its icons. Not used by the classic layout.</string>
+    <string name="pc_taskbar_size_title">Taskbar size</string>
+    <string name="pc_taskbar_size_normal">Normal</string>
+    <string name="pc_taskbar_size_large">Large</string>
+    <string name="pc_taskbar_size_larger">Larger</string>
     <string name="pc_nav_buttons_side_title">Navigation buttons</string>
     <string name="pc_nav_buttons_right">Right</string>
     <string name="pc_nav_buttons_left">Left</string>

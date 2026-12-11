@@ -12,6 +12,10 @@
     <string name="pc_bar_layout_classic">Clássico</string>
     <string name="pc_bar_dock_title">Modo dock</string>
     <string name="pc_bar_dock_summary">Centraliza a barra e ajusta a largura aos ícones. Não vale para o layout clássico.</string>
+    <string name="pc_taskbar_size_title">Tamanho da barra de tarefas</string>
+    <string name="pc_taskbar_size_normal">Normal</string>
+    <string name="pc_taskbar_size_large">Grande</string>
+    <string name="pc_taskbar_size_larger">Maior</string>
     <string name="pc_nav_buttons_side_title">Botões de navegação</string>
     <string name="pc_nav_buttons_right">Direita</string>
     <string name="pc_nav_buttons_left">Esquerda</string>

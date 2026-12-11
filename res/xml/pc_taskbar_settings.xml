@@ -39,6 +39,12 @@
             settings:controller="com.android.settings.system.PcBarDockPreferenceController" />
 
         <ListPreference
+            android:key="pc_taskbar_size"
+            android:title="@string/pc_taskbar_size_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcTaskbarSizePreferenceController" />
+
+        <ListPreference
             android:key="pc_nav_buttons_side"
             android:title="@string/pc_nav_buttons_side_title"
             android:persistent="false"
