@@ -105,4 +105,9 @@
     <string name="pc_rtc_local_title">Relógio do hardware na hora local</string>
     <string name="pc_rtc_local_summary">Para dual boot com Windows. Ative se o relógio ficar errado depois de usar o Windows.</string>
     <string name="pc_hotspot_password_invalid">Use de 8 a 63 caracteres.</string>
+    <!-- Tela: escala (PcScaleSettings) e resolução (PcResolutionSettings) -->
+    <string name="pc_scale_title">Escala</string>
+    <string name="pc_scale_auto">Automática</string>
+    <string name="pc_scale_percent">%s%%</string>
+    <string name="pc_resolution_title">Resolução</string>
 </resources>

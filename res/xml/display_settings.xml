@@ -110,6 +110,14 @@
             settings:controller="com.android.settings.display.DarkUIPreferenceController"
             settings:keywords="@string/keywords_dark_ui_mode"/>
 
+        <!-- LineageOS for PCs: the scale of the screen, in percent -->
+        <Preference
+            android:fragment="com.android.settings.display.PcScaleSettings"
+            android:key="pc_display_scale"
+            android:persistent="false"
+            android:title="@string/pc_scale_title"
+            settings:controller="com.android.settings.display.PcScalePreferenceController"/>
+
         <Preference
             android:fragment="com.android.settings.accessibility.TextReadingPreferenceFragment"
             android:key="text_reading_options"
@@ -194,10 +202,10 @@
 
         <Preference
             android:key="screen_resolution"
-            android:title="@string/screen_resolution_title"
-            android:fragment="com.android.settings.display.ScreenResolutionFragment"
+            android:title="@string/pc_resolution_title"
+            android:fragment="com.android.settings.display.PcResolutionSettings"
             settings:keywords="@string/keywords_screen_resolution"
-            settings:controller="com.android.settings.display.ScreenResolutionController"/>
+            settings:controller="com.android.settings.display.PcResolutionPreferenceController"/>
 
         <SwitchPreferenceCompat
             android:key="display_white_balance"

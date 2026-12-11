@@ -124,4 +124,9 @@
     <string name="pc_rtc_local_summary">For dual boot with Windows. Turn on if the clock is wrong after using Windows.</string>
     <!-- Hotspot password dialog: shown while the text is too short or too long, the OK button stays off (#268) -->
     <string name="pc_hotspot_password_invalid">Use 8 to 63 characters.</string>
+    <!-- Display: scale (PcScaleSettings) and resolution (PcResolutionSettings) -->
+    <string name="pc_scale_title">Scale</string>
+    <string name="pc_scale_auto">Automatic</string>
+    <string name="pc_scale_percent">%s%%</string>
+    <string name="pc_resolution_title">Resolution</string>
 </resources>
