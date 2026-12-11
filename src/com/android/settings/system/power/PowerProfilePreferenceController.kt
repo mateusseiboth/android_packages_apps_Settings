@@ -17,9 +17,6 @@
 package com.android.settings.system.power
 
 import android.content.Context
-import android.os.SystemProperties
-
-import com.android.settings.R
 
 /**
  * Performance mode, read by the Power HAL. Shows only the modes the HAL offers in
@@ -31,25 +28,9 @@ class PowerProfilePreferenceController(context: Context, preferenceKey: String) 
     override fun getAvailabilityStatus(): Int =
         if (choices().isEmpty()) UNSUPPORTED_ON_DEVICE else AVAILABLE
 
-    override fun choices(): Map<String, Int> {
-        val offered = SystemProperties.get(PROP_OFFERED).split(',').map { it.trim() }
-        return PROFILES.filterKeys { it in offered }
-    }
+    override fun choices(): Map<String, Int> = PowerProfiles.offered()
 
-    override fun readValue(): String = SystemProperties.get(PROP_PROFILE, BALANCED)
+    override fun readValue(): String = PowerProfiles.current()
 
-    override fun writeValue(value: String): Boolean =
-        runCatching { SystemProperties.set(PROP_PROFILE, value) }.isSuccess
-
-    companion object {
-        private const val PROP_OFFERED = "vendor.pc.power.profiles"
-        private const val PROP_PROFILE = "persist.sys.pc.power.profile"
-        private const val BALANCED = "balanced"
-
-        private val PROFILES = linkedMapOf(
-            BALANCED to R.string.pc_power_profile_balanced,
-            "saving" to R.string.pc_power_profile_saving,
-            "performance" to R.string.pc_power_profile_performance,
-        )
-    }
+    override fun writeValue(value: String): Boolean = PowerProfiles.write(value)
 }

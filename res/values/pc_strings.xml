@@ -45,6 +45,7 @@
     <string name="pc_power_profile_balanced">Balanced</string>
     <string name="pc_power_profile_saving">Battery saving</string>
     <string name="pc_power_profile_performance">Performance</string>
+    <string name="pc_power_profile_tile_label">Power mode</string>
     <string name="pc_power_button_title">Power button</string>
     <string name="pc_power_button_menu">Show power options</string>
     <string name="pc_power_button_shut_down">Shut down</string>

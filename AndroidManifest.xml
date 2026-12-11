@@ -6251,6 +6251,20 @@
             </intent-filter>
         </receiver>
 
+        <!-- Quick Settings tile of the performance mode (Settings > System > Power). -->
+        <service
+            android:name="com.android.settings.system.power.PowerProfileTileService"
+            android:label="@string/pc_power_profile_tile_label"
+            android:icon="@drawable/ic_pc_power_profile_tile"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.TILE_CATEGORY"
+                android:value="android.service.quicksettings.CATEGORY_UTILITIES" />
+        </service>
+
         <service
             android:name="com.android.settings.network.telephony.satellite.quicksettings.SatelliteEligibilityJobService"
             android:permission="android.permission.BIND_JOB_SERVICE"

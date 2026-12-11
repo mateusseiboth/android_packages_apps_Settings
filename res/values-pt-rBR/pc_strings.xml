@@ -39,6 +39,7 @@
     <string name="pc_power_profile_balanced">Equilibrado</string>
     <string name="pc_power_profile_saving">Economia de energia</string>
     <string name="pc_power_profile_performance">Desempenho máximo</string>
+<string name="pc_power_profile_tile_label">Modo de energia</string>
     <string name="pc_power_button_title">Botão liga/desliga</string>
     <string name="pc_power_button_menu">Mostrar opções de energia</string>
     <string name="pc_power_button_shut_down">Desligar</string>
