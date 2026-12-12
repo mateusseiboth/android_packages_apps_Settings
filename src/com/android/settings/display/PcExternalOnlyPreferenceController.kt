@@ -18,6 +18,7 @@ package com.android.settings.display
 
 import android.content.Context
 import android.hardware.display.DisplayManager
+import android.view.Display
 import android.os.SystemProperties
 import com.android.settings.R
 import com.android.settings.core.TogglePreferenceController
@@ -46,7 +47,8 @@ class PcExternalOnlyPreferenceController(context: Context, preferenceKey: String
     override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_display
 
     private fun hasSecondDisplay(): Boolean =
-        mContext.getSystemService(DisplayManager::class.java).displays.size > 1
+        // A monitor, not a cast or a remote session's virtual display.
+        mContext.getSystemService(DisplayManager::class.java).displays.any { it.type == Display.TYPE_EXTERNAL }
 
     companion object {
         const val PROPERTY = "persist.sys.pc.display.external_only"
