@@ -5308,6 +5308,19 @@
                        android:value="@string/menu_key_system"/>
         </activity>
 
+        <!-- The taskbar's page (Settings > System > Taskbar), opened by the launcher's right click
+             menu: the search trampoline only takes calls from Settings Intelligence. -->
+        <activity
+            android:name=".Settings$PcTaskbarSettingsActivity"
+            android:label="@string/pc_taskbar_title"
+            android:exported="true"
+            android:icon="@drawable/ic_homepage_system_dashboard">
+            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
+                       android:value="com.android.settings.system.PcTaskbarFragment"/>
+            <meta-data android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                       android:value="@string/menu_key_system"/>
+        </activity>
+
         <activity
             android:name=".Settings$ResetDashboardActivity"
             android:label="@string/reset_dashboard_title"
