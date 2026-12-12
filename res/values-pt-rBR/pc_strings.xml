@@ -110,4 +110,6 @@
     <string name="pc_scale_auto">Automática</string>
     <string name="pc_scale_percent">%s%%</string>
     <string name="pc_resolution_title">Resolução</string>
+    <string name="pc_external_only_title">Usar somente a tela externa</string>
+    <string name="pc_external_only_summary">Desliga a tela integrada. Reinicie com o monitor conectado para aplicar.</string>
 </resources>
