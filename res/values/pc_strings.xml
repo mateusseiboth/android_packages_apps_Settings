@@ -129,4 +129,6 @@
     <string name="pc_scale_auto">Automatic</string>
     <string name="pc_scale_percent">%s%%</string>
     <string name="pc_resolution_title">Resolution</string>
+    <string name="pc_external_only_title">Use only the external display</string>
+    <string name="pc_external_only_summary">Turns the built-in screen off. Restart with the monitor connected to apply.</string>
 </resources>
