@@ -101,7 +101,7 @@ object PcResolutions {
 
     /** Kept across restarts and reconnections. */
     fun apply(context: Context, choice: Choice) {
-        val windowManager = WindowManagerGlobal.getWindowManagerService()
+        val windowManager = WindowManagerGlobal.getWindowManagerService() ?: return
         val displayManager = context.getSystemService(DisplayManager::class.java)
         if (!choice.isScaled) windowManager.clearForcedDisplaySize(Display.DEFAULT_DISPLAY)
         if (choice.mode != display(context).mode) {
@@ -120,7 +120,7 @@ object PcResolutions {
     /** The size the window manager draws at: the forced one, else the one of the mode in use. */
     private fun baseSize(): Point =
         Point().also {
-            WindowManagerGlobal.getWindowManagerService().getBaseDisplaySize(Display.DEFAULT_DISPLAY, it)
+            WindowManagerGlobal.getWindowManagerService()?.getBaseDisplaySize(Display.DEFAULT_DISPLAY, it)
         }
 
     private fun display(context: Context): Display =
