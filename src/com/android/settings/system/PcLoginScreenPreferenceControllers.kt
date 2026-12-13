@@ -43,13 +43,28 @@ internal object PcLoginKeys {
     const val DEFAULT_USER = "pc_login_default_user"
     const val STRAIGHT = "pc_login_straight"
     const val NO_USER = -1
+
+    /** Only an admin who is not a guest changes what everyone sees at login. */
+    fun availabilityFor(context: Context): Int {
+        val userManager = context.getSystemService(UserManager::class.java)
+        val isAllowed = userManager.isAdminUser && !userManager.isGuestUser
+        return if (isAllowed) BasePreferenceController.AVAILABLE
+        else BasePreferenceController.DISABLED_FOR_USER
+    }
+}
+
+/** The System page's entry for the Login screen page: only for an admin. */
+class PcLoginScreenEntryPreferenceController(context: Context, preferenceKey: String) :
+    BasePreferenceController(context, preferenceKey) {
+
+    override fun getAvailabilityStatus(): Int = PcLoginKeys.availabilityFor(mContext)
 }
 
 /** Hides "Use as guest" on the login screen (off when unset). */
 class PcLoginHideGuestPreferenceController(context: Context, preferenceKey: String) :
     TogglePreferenceController(context, preferenceKey) {
 
-    override fun getAvailabilityStatus(): Int = AVAILABLE
+    override fun getAvailabilityStatus(): Int = PcLoginKeys.availabilityFor(mContext)
 
     override fun isChecked(): Boolean =
         Settings.Global.getInt(mContext.contentResolver, PcLoginKeys.HIDE_GUEST, 0) != 0
@@ -67,7 +82,7 @@ class PcLoginHideGuestPreferenceController(context: Context, preferenceKey: Stri
 class PcLoginHideAddUserPreferenceController(context: Context, preferenceKey: String) :
     TogglePreferenceController(context, preferenceKey) {
 
-    override fun getAvailabilityStatus(): Int = AVAILABLE
+    override fun getAvailabilityStatus(): Int = PcLoginKeys.availabilityFor(mContext)
 
     override fun isChecked(): Boolean =
         Settings.Global.getInt(mContext.contentResolver, PcLoginKeys.HIDE_ADD_USER, 0) != 0
@@ -90,7 +105,7 @@ class PcLoginDefaultUserPreferenceController(context: Context, preferenceKey: St
 
     private val userManager = context.getSystemService(UserManager::class.java)
 
-    override fun getAvailabilityStatus(): Int = AVAILABLE
+    override fun getAvailabilityStatus(): Int = PcLoginKeys.availabilityFor(mContext)
 
     override fun displayPreference(screen: PreferenceScreen) {
         super.displayPreference(screen)
@@ -164,7 +179,7 @@ class PcLoginStraightPreferenceController(context: Context, preferenceKey: Strin
             }
         }
 
-    override fun getAvailabilityStatus(): Int = AVAILABLE
+    override fun getAvailabilityStatus(): Int = PcLoginKeys.availabilityFor(mContext)
 
     override fun displayPreference(screen: PreferenceScreen) {
         super.displayPreference(screen)

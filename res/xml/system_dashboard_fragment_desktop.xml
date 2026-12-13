@@ -140,7 +140,8 @@
             android:title="@string/pc_login_screen_title"
             android:summary="@string/pc_login_screen_summary"
             android:icon="@drawable/ic_settings_multiuser"
-            android:fragment="com.android.settings.system.PcLoginScreenFragment"/>
+            android:fragment="com.android.settings.system.PcLoginScreenFragment"
+            settings:controller="com.android.settings.system.PcLoginScreenEntryPreferenceController"/>
 
         <SwitchPreferenceCompat
             android:key="pc_bootlog"
