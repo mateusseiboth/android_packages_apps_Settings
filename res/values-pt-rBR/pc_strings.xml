@@ -121,4 +121,16 @@
     <!-- Som: saída bit-perfect para um DAC USB (persist.sys.pc.audio.usb_bitperfect, #317) -->
     <string name="pc_usb_bit_perfect_title">Áudio USB bit-perfect</string>
     <string name="pc_usb_bit_perfect_summary">Envia a música ao DAC USB sem alterar, na taxa de cada faixa. Vale a partir da próxima faixa.</string>
+
+    <string name="pc_login_screen_title">Tela de login</string>
+    <string name="pc_login_screen_summary">Convidado, novos usuários e usuário padrão</string>
+    <string name="pc_login_buttons_category">Botões</string>
+    <string name="pc_login_hide_guest_title">Ocultar \"Usar como convidado\"</string>
+    <string name="pc_login_hide_add_user_title">Ocultar \"Adicionar usuário\"</string>
+    <string name="pc_login_start_category">Início</string>
+    <string name="pc_login_default_user_title">Usuário padrão</string>
+    <string name="pc_login_default_user_none">Nenhum</string>
+    <string name="pc_login_unnamed_user">Usuário</string>
+    <string name="pc_login_straight_title">Ir direto ao usuário</string>
+    <string name="pc_login_straight_summary">Abre o login do usuário padrão. \"Outros usuários\" mostra todos.</string>
 </resources>

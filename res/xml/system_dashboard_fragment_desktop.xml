@@ -135,6 +135,13 @@
             android:icon="@drawable/ic_settings_taskbar"
             android:fragment="com.android.settings.system.PcTaskbarFragment"/>
 
+        <Preference
+            android:key="pc_login_screen_settings"
+            android:title="@string/pc_login_screen_title"
+            android:summary="@string/pc_login_screen_summary"
+            android:icon="@drawable/ic_settings_multiuser"
+            android:fragment="com.android.settings.system.PcLoginScreenFragment"/>
+
         <SwitchPreferenceCompat
             android:key="pc_bootlog"
             android:title="@string/pc_bootlog_title"

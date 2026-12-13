@@ -140,4 +140,16 @@
     <!-- Sound: bit-perfect output to a USB DAC (persist.sys.pc.audio.usb_bitperfect, #317) -->
     <string name="pc_usb_bit_perfect_title">Bit-perfect USB audio</string>
     <string name="pc_usb_bit_perfect_summary">Sends music to a USB DAC unchanged, at the rate of each track. Applies from the next track.</string>
+
+    <string name="pc_login_screen_title">Login screen</string>
+    <string name="pc_login_screen_summary">Guest, new users and default user</string>
+    <string name="pc_login_buttons_category">Buttons</string>
+    <string name="pc_login_hide_guest_title">Hide \"Use as guest\"</string>
+    <string name="pc_login_hide_add_user_title">Hide \"Add user\"</string>
+    <string name="pc_login_start_category">Start</string>
+    <string name="pc_login_default_user_title">Default user</string>
+    <string name="pc_login_default_user_none">None</string>
+    <string name="pc_login_unnamed_user">User</string>
+    <string name="pc_login_straight_title">Go straight to the user</string>
+    <string name="pc_login_straight_summary">Opens the default user\'s sign in. \"Other users\" shows everyone.</string>
 </resources>
