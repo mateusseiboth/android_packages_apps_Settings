@@ -114,4 +114,16 @@
     <string name="pc_resolution_title">Resolução</string>
     <string name="pc_external_only_title">Usar somente a tela externa</string>
     <string name="pc_external_only_summary">Desliga a tela integrada. Reinicie com o monitor conectado para aplicar.</string>
+
+    <string name="pc_login_screen_title">Tela de login</string>
+    <string name="pc_login_screen_summary">Convidado, novos usuários e usuário padrão</string>
+    <string name="pc_login_buttons_category">Botões</string>
+    <string name="pc_login_hide_guest_title">Ocultar \"Usar como convidado\"</string>
+    <string name="pc_login_hide_add_user_title">Ocultar \"Adicionar usuário\"</string>
+    <string name="pc_login_start_category">Início</string>
+    <string name="pc_login_default_user_title">Usuário padrão</string>
+    <string name="pc_login_default_user_none">Nenhum</string>
+    <string name="pc_login_unnamed_user">Usuário</string>
+    <string name="pc_login_straight_title">Ir direto ao usuário</string>
+    <string name="pc_login_straight_summary">Abre o login do usuário padrão. \"Outros usuários\" mostra todos.</string>
 </resources>
