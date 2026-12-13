@@ -179,7 +179,13 @@ open class ConnectedDisplayInjector(open val context: Context) {
      * of a connected display (resolution, refresh rate, size), rather than a built-in panel.
      */
     open val isDefaultDisplayConnected: Boolean by lazy {
-        context.resources.getBoolean(R.bool.config_defaultDisplayIsConnected)
+        // The display HAL knows the connector of the primary display, which is reported as internal
+        // either way. The overlay only answers when the HAL did not (older builds).
+        when (SystemProperties.get(PRIMARY_IS_MONITOR_PROPERTY, "")) {
+            "1" -> true
+            "0" -> false
+            else -> context.resources.getBoolean(R.bool.config_defaultDisplayIsConnected)
+        }
     }
 
     private fun isDefaultDisplayAMonitor(display: Display): Boolean =
@@ -415,6 +421,7 @@ open class ConnectedDisplayInjector(open val context: Context) {
     companion object {
         const val SYSPROP_ENABLE_HDR_MODE_SPLITTING =
             "persist.sys.display.enable_hdr_mode_splitting"
+        private const val PRIMARY_IS_MONITOR_PROPERTY = "vendor.pc.display.primary_is_monitor"
         private const val TAG = "ConnectedDisplayInjector"
 
         fun isRefreshRateFlagsEnabled() =
