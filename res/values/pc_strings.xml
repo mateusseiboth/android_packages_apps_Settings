@@ -23,6 +23,8 @@
     <string name="pc_nav_buttons_side_title">Navigation buttons</string>
     <string name="pc_nav_buttons_right">Right</string>
     <string name="pc_nav_buttons_left">Left</string>
+    <string name="pc_separate_shade_title">Separate panels</string>
+    <string name="pc_separate_shade_summary">Open notifications and quick settings in their own panels, each from its own button. For the single bar and the classic layout.</string>
     <string name="pc_bar_autohide_title">Auto hide the bars</string>
     <string name="pc_bar_autohide_summary">Hide the taskbar and the top bar until the pointer reaches the edge of the screen. Apps use the whole screen.</string>
     <string name="pc_ui_blur_title">Transparency and blur</string>

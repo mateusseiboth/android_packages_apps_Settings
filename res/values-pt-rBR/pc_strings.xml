@@ -19,6 +19,8 @@
     <string name="pc_nav_buttons_side_title">Botões de navegação</string>
     <string name="pc_nav_buttons_right">Direita</string>
     <string name="pc_nav_buttons_left">Esquerda</string>
+    <string name="pc_separate_shade_title">Painéis separados</string>
+    <string name="pc_separate_shade_summary">Abre as notificações e os ajustes rápidos em painéis próprios, cada um no seu botão. Vale para a barra única e o layout clássico.</string>
     <string name="pc_bar_autohide_title">Ocultar as barras automaticamente</string>
     <string name="pc_bar_autohide_summary">Esconde a barra de tarefas e a barra superior até o ponteiro chegar à borda da tela. Os apps usam a tela inteira.</string>
     <string name="pc_ui_blur_title">Transparência e desfoque</string>
