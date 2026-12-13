@@ -12,6 +12,10 @@
     <string name="pc_bar_layout_classic">Clássico</string>
     <string name="pc_bar_dock_title">Modo dock</string>
     <string name="pc_bar_dock_summary">Centraliza a barra e ajusta a largura aos ícones. Não vale para o layout clássico.</string>
+    <string name="pc_bar_floating_title">Barra flutuante</string>
+    <string name="pc_bar_floating_summary">Mantém a barra única e o dock acima da borda da tela. Desligado, ficam na borda.</string>
+    <string name="pc_bar_attach_title">Encostar na borda com janela maximizada</string>
+    <string name="pc_bar_attach_summary">A barra flutuante encosta na borda enquanto a janela em foco está maximizada.</string>
     <string name="pc_taskbar_size_title">Tamanho da barra de tarefas</string>
     <string name="pc_taskbar_size_normal">Normal</string>
     <string name="pc_taskbar_size_large">Grande</string>
