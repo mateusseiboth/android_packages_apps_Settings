@@ -180,6 +180,15 @@
             settings:controller="com.android.settings.sound.MediaControlsParentPreferenceController"
             settings:keywords="@string/keywords_media_controls"/>
 
+        <!-- pc (#317): bit-perfect output to a USB DAC -->
+        <SwitchPreferenceCompat
+            android:key="pc_usb_bit_perfect"
+            android:title="@string/pc_usb_bit_perfect_title"
+            android:summary="@string/pc_usb_bit_perfect_summary"
+            android:order="-90"
+            android:persistent="false"
+            settings:controller="com.android.settings.sound.PcUsbBitPerfectPreferenceController"/>
+
         <com.android.settingslib.PrimarySwitchPreference
             android:key="gesture_prevent_ringing_sound"
             android:title="@string/gesture_prevent_ringing_sound_title"

@@ -118,4 +118,7 @@
     <string name="pc_resolution_title">Resolução</string>
     <string name="pc_external_only_title">Usar somente a tela externa</string>
     <string name="pc_external_only_summary">Desliga a tela integrada. Reinicie com o monitor conectado para aplicar.</string>
+    <!-- Som: saída bit-perfect para um DAC USB (persist.sys.pc.audio.usb_bitperfect, #317) -->
+    <string name="pc_usb_bit_perfect_title">Áudio USB bit-perfect</string>
+    <string name="pc_usb_bit_perfect_summary">Envia a música ao DAC USB sem alterar, na taxa de cada faixa. Vale a partir da próxima faixa.</string>
 </resources>
