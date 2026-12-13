@@ -51,6 +51,13 @@
             settings:controller="com.android.settings.system.PcNavButtonsSidePreferenceController" />
 
         <SwitchPreferenceCompat
+            android:key="pc_separate_shade"
+            android:title="@string/pc_separate_shade_title"
+            android:summary="@string/pc_separate_shade_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcSeparateShadePreferenceController" />
+
+        <SwitchPreferenceCompat
             android:key="pc_bar_autohide"
             android:title="@string/pc_bar_autohide_title"
             android:summary="@string/pc_bar_autohide_summary"
