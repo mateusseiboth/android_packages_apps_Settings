@@ -38,6 +38,21 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcBarDockPreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_bar_floating"
+            android:title="@string/pc_bar_floating_title"
+            android:summary="@string/pc_bar_floating_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcBarFloatingPreferenceController" />
+
+        <SwitchPreferenceCompat
+            android:key="pc_bar_attach_maximized"
+            android:title="@string/pc_bar_attach_title"
+            android:summary="@string/pc_bar_attach_summary"
+            android:dependency="pc_bar_floating"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcBarAttachPreferenceController" />
+
         <ListPreference
             android:key="pc_taskbar_size"
             android:title="@string/pc_taskbar_size_title"
