@@ -221,6 +221,10 @@ open class SelectedDisplayPreferenceFragment(
         selectedDisplayPreference
             .findPreference<MirrorPreference>(PrefInfo.DISPLAY_MIRRORING.key)
             ?.let { updateMirroringPreference(it, isMirroring, state.lockTaskPolicyInfo) }
+        // Every display tab has the manual rotation row, the built-in panel too (issue #341).
+        selectedDisplayPreference
+            .findPreference<ListPreference>(PrefInfo.DISPLAY_ROTATION.key)
+            ?.let { updateRotationPreference(it, display) }
 
         if (displayType == DisplayType.BUILTIN_DISPLAY) {
             selectedDisplayPreference
@@ -235,9 +239,6 @@ open class SelectedDisplayPreferenceFragment(
             selectedDisplayPreference
                 .findPreference<Preference>(PrefInfo.DISPLAY_RESOLUTION.key)
                 ?.let { updateResolutionPreference(it, display) }
-            selectedDisplayPreference
-                .findPreference<ListPreference>(PrefInfo.DISPLAY_ROTATION.key)
-                ?.let { updateRotationPreference(it, display) }
             if (com.android.window.flags.Flags.enableUserPreferredHdrMode()) {
                 selectedDisplayPreference
                     .findPreference<SwitchPreferenceCompat>(PrefInfo.DISPLAY_HDR_PREFERENCE.key)
@@ -624,7 +625,7 @@ open class SelectedDisplayPreferenceFragment(
         DISPLAY_ROTATION(
             R.string.external_display_rotation,
             "pref_key_external_display_rotation",
-            DisplayType.EXTERNAL_DISPLAY,
+            DisplayType.ANY_DISPLAY,
             ParentPrefCategory.ROOT,
         ),
         DISPLAY_HDR_PREFERENCE(

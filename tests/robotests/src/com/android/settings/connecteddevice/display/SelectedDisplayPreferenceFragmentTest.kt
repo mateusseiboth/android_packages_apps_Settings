@@ -127,7 +127,7 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
         assertVisible(builtinDisplaySubPrefCategory, PrefInfo.BUILTIN_DISPLAY_DENSITY.key, true)
         assertVisible(category, PrefInfo.EXTERNAL_DISPLAY_DENSITY.key, false)
         assertVisible(category, PrefInfo.DISPLAY_RESOLUTION.key, false)
-        assertVisible(category, PrefInfo.DISPLAY_ROTATION.key, false)
+        assertVisible(category, PrefInfo.DISPLAY_ROTATION.key, true)
         assertVisible(category, PrefInfo.DISPLAY_CONNECTION_PREFERENCE.key, false)
     }
 
