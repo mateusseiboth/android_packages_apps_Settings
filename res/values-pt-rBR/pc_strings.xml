@@ -17,9 +17,9 @@
     <string name="pc_bar_attach_title">Encostar na borda com janela maximizada</string>
     <string name="pc_bar_attach_summary">A barra flutuante encosta na borda enquanto a janela em foco está maximizada.</string>
     <string name="pc_taskbar_size_title">Tamanho da barra de tarefas</string>
-    <string name="pc_taskbar_size_normal">Normal</string>
-    <string name="pc_taskbar_size_large">Grande</string>
-    <string name="pc_taskbar_size_larger">Maior</string>
+    <string name="pc_taskbar_size_normal">Pequeno</string>
+    <string name="pc_taskbar_size_large">Médio</string>
+    <string name="pc_taskbar_size_larger">Grande</string>
     <string name="pc_nav_buttons_side_title">Botões de navegação</string>
     <string name="pc_nav_buttons_right">Direita</string>
     <string name="pc_nav_buttons_left">Esquerda</string>
