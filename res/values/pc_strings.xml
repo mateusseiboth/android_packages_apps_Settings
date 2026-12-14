@@ -31,8 +31,10 @@
     <string name="pc_separate_shade_summary">Open notifications and quick settings in their own panels, each from its own button. For the single bar and the classic layout.</string>
     <string name="pc_bar_hide_button_title">Hide button</string>
     <string name="pc_bar_hide_button_summary">Add a button next to Back, Home and Overview that hides the taskbar.</string>
-    <string name="pc_bar_autohide_title">Auto hide the bars</string>
-    <string name="pc_bar_autohide_summary">Hide the taskbar and the top bar until the pointer reaches the edge of the screen. Apps use the whole screen.</string>
+    <string name="pc_taskbar_autohide_title">Auto hide the taskbar</string>
+    <string name="pc_taskbar_autohide_summary">Hide the taskbar until the pointer reaches the bottom edge of the screen. In the single bar and classic layouts, the whole bar hides.</string>
+    <string name="pc_top_bar_autohide_title">Auto hide the top bar</string>
+    <string name="pc_top_bar_autohide_summary">Hide the top bar until the pointer reaches the top edge of the screen.</string>
     <string name="pc_ui_blur_title">Transparency and blur</string>
     <string name="pc_ui_blur_summary">Translucent taskbar, top bar, panels and app library, with the background blurred</string>
     <string name="pc_ui_blur_summary_paused">Paused by Battery Saver or Reduce blur effects</string>
