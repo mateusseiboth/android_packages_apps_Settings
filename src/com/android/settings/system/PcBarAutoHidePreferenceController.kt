@@ -17,31 +17,95 @@
 package com.android.settings.system
 
 import android.content.Context
+import android.database.ContentObserver
+import android.os.Handler
+import android.os.Looper
 import android.provider.Settings
+import androidx.lifecycle.DefaultLifecycleObserver
+import androidx.lifecycle.LifecycleOwner
+import androidx.preference.Preference
+import androidx.preference.PreferenceScreen
 import com.android.settings.R
 import com.android.settings.core.TogglePreferenceController
 
 /**
- * Auto hide of the PC's bars (Settings.Secure pc_bar_autohide, off when unset): the taskbar, and the
- * top bar of the two bars layout, hide until the pointer reaches the screen edge and reserve no
- * space. SystemUI and the launcher's taskbar watch it and restart their interface on a change.
+ * Auto hide of one of the PC's bars, a Settings.Secure integer that is off when unset: the bar
+ * hides until the pointer reaches its screen edge and reserves no space. SystemUI and the
+ * launcher's taskbar watch it and restart their interface on a change. Both settings replace
+ * pc_bar_autohide, which hid the two bars together; the settings database copied its value to
+ * each of them once (SettingsProvider, version 239).
  */
-class PcBarAutoHidePreferenceController(context: Context, preferenceKey: String) :
-    TogglePreferenceController(context, preferenceKey) {
-
-    override fun getAvailabilityStatus(): Int = AVAILABLE
+abstract class PcBarAutoHidePreferenceController(
+    context: Context,
+    preferenceKey: String,
+    private val setting: String,
+) : TogglePreferenceController(context, preferenceKey) {
 
     override fun isChecked(): Boolean =
-        Settings.Secure.getInt(mContext.contentResolver, SETTING, 0) != 0
+        Settings.Secure.getInt(mContext.contentResolver, setting, 0) != 0
 
     override fun setChecked(isChecked: Boolean): Boolean =
-        Settings.Secure.putInt(mContext.contentResolver, SETTING, if (isChecked) 1 else 0)
+        Settings.Secure.putInt(mContext.contentResolver, setting, if (isChecked) 1 else 0)
 
     override fun isSliceable(): Boolean = false
 
     override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_system
+}
+
+/**
+ * The taskbar's auto hide (Settings.Secure pc_taskbar_autohide). In the single bar and its classic
+ * layout the taskbar holds the status contents too, and the whole bar hides. The taskbar's hide
+ * button writes the same setting.
+ */
+class PcTaskbarAutoHidePreferenceController(context: Context, preferenceKey: String) :
+    PcBarAutoHidePreferenceController(context, preferenceKey, "pc_taskbar_autohide") {
+
+    override fun getAvailabilityStatus(): Int = AVAILABLE
+}
+
+/**
+ * The top bar's auto hide (Settings.Secure pc_top_bar_autohide), in the two bars layout. Hidden
+ * with the single bar, which has no top bar.
+ */
+class PcTopBarAutoHidePreferenceController(context: Context, preferenceKey: String) :
+    PcBarAutoHidePreferenceController(context, preferenceKey, "pc_top_bar_autohide"),
+    DefaultLifecycleObserver {
+
+    private var screen: PreferenceScreen? = null
+
+    // The layout picker above switches between the bars while this page is open.
+    private val observer =
+        object : ContentObserver(Handler(Looper.getMainLooper())) {
+            override fun onChange(selfChange: Boolean) {
+                val screen = screen ?: return
+                displayPreference(screen)
+                if (!isAvailable) return
+                screen.findPreference<Preference>(preferenceKey)?.let { updateState(it) }
+            }
+        }
+
+    override fun getAvailabilityStatus(): Int =
+        if (Settings.Secure.getInt(mContext.contentResolver, SINGLE_BAR, 0) != 0) {
+            CONDITIONALLY_UNAVAILABLE
+        } else {
+            AVAILABLE
+        }
+
+    override fun displayPreference(screen: PreferenceScreen) {
+        super.displayPreference(screen)
+        this.screen = screen
+    }
+
+    override fun onStart(owner: LifecycleOwner) {
+        mContext.contentResolver.registerContentObserver(
+            Settings.Secure.getUriFor(SINGLE_BAR), false, observer)
+    }
+
+    override fun onStop(owner: LifecycleOwner) {
+        mContext.contentResolver.unregisterContentObserver(observer)
+    }
 
     companion object {
-        private const val SETTING = "pc_bar_autohide"
+        private const val SINGLE_BAR = PcBarLayoutPreferenceController.SINGLE_BAR
     }
 }

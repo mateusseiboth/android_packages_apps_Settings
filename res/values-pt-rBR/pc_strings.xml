@@ -27,8 +27,10 @@
     <string name="pc_separate_shade_summary">Abre as notificações e os ajustes rápidos em painéis próprios, cada um no seu botão. Vale para a barra única e o layout clássico.</string>
     <string name="pc_bar_hide_button_title">Botão de ocultar</string>
     <string name="pc_bar_hide_button_summary">Adiciona um botão ao lado de Voltar, Início e Visão geral que oculta a barra de tarefas.</string>
-    <string name="pc_bar_autohide_title">Ocultar as barras automaticamente</string>
-    <string name="pc_bar_autohide_summary">Esconde a barra de tarefas e a barra superior até o ponteiro chegar à borda da tela. Os apps usam a tela inteira.</string>
+    <string name="pc_taskbar_autohide_title">Ocultar a barra de tarefas automaticamente</string>
+    <string name="pc_taskbar_autohide_summary">Esconde a barra de tarefas até o ponteiro chegar à borda de baixo da tela. Na barra única e no layout clássico, a barra inteira some.</string>
+    <string name="pc_top_bar_autohide_title">Ocultar a barra superior automaticamente</string>
+    <string name="pc_top_bar_autohide_summary">Esconde a barra superior até o ponteiro chegar à borda de cima da tela.</string>
     <string name="pc_ui_blur_title">Transparência e desfoque</string>
     <string name="pc_ui_blur_summary">Barra de tarefas, barra superior, painéis e biblioteca de apps translúcidos, com o fundo desfocado</string>
     <string name="pc_ui_blur_summary_paused">Pausado pela Economia de bateria ou por Reduzir efeitos de desfoque</string>

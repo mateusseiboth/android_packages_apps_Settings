@@ -80,11 +80,18 @@
             settings:controller="com.android.settings.system.PcSeparateShadePreferenceController" />
 
         <SwitchPreferenceCompat
-            android:key="pc_bar_autohide"
-            android:title="@string/pc_bar_autohide_title"
-            android:summary="@string/pc_bar_autohide_summary"
+            android:key="pc_taskbar_autohide"
+            android:title="@string/pc_taskbar_autohide_title"
+            android:summary="@string/pc_taskbar_autohide_summary"
             android:persistent="false"
-            settings:controller="com.android.settings.system.PcBarAutoHidePreferenceController" />
+            settings:controller="com.android.settings.system.PcTaskbarAutoHidePreferenceController" />
+
+        <SwitchPreferenceCompat
+            android:key="pc_top_bar_autohide"
+            android:title="@string/pc_top_bar_autohide_title"
+            android:summary="@string/pc_top_bar_autohide_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcTopBarAutoHidePreferenceController" />
 
         <SwitchPreferenceCompat
             android:key="pc_ui_blur"
