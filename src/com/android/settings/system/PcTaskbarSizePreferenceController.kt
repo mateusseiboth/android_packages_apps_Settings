@@ -22,10 +22,10 @@ import com.android.settings.R
 import com.android.settings.system.power.PowerListPreferenceController
 
 /**
- * The size of the PC's taskbar (Settings.Secure pc_taskbar_size, 0 when unset): normal, large
- * (1.25x) or larger (1.5x). The bar, its buttons, its icons and the status area grow together, and
- * the space apps leave for it follows. The launcher's taskbar follows it live, SystemUI restarts
- * its interface (#248).
+ * The size of the PC's taskbar (Settings.Secure pc_taskbar_size, 0 when unset): small (1x), medium
+ * (1.25x) or large (1.5x) (#346). The bar, its buttons, its icons and the status area grow
+ * together, and the space apps leave for it follows. The launcher's taskbar follows it live,
+ * SystemUI restarts its interface (#248).
  */
 class PcTaskbarSizePreferenceController(context: Context, preferenceKey: String) :
     PowerListPreferenceController(context, preferenceKey) {

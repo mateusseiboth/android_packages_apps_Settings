@@ -21,9 +21,10 @@
     <string name="pc_bar_attach_title">Attach to the edge when a window is maximized</string>
     <string name="pc_bar_attach_summary">The floating bar sits on the edge while the focused window is maximized.</string>
     <string name="pc_taskbar_size_title">Taskbar size</string>
-    <string name="pc_taskbar_size_normal">Normal</string>
-    <string name="pc_taskbar_size_large">Large</string>
-    <string name="pc_taskbar_size_larger">Larger</string>
+    <!-- The ids keep the stored levels: normal is 0 (1x), large is 1 (1.25x), larger is 2 (1.5x). -->
+    <string name="pc_taskbar_size_normal">Small</string>
+    <string name="pc_taskbar_size_large">Medium</string>
+    <string name="pc_taskbar_size_larger">Large</string>
     <string name="pc_nav_buttons_side_title">Navigation buttons</string>
     <string name="pc_nav_buttons_right">Right</string>
     <string name="pc_nav_buttons_left">Left</string>
