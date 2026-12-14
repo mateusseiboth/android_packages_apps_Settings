@@ -207,6 +207,12 @@
             settings:keywords="@string/keywords_screen_resolution"
             settings:controller="com.android.settings.display.PcResolutionPreferenceController"/>
 
+        <Preference
+            android:key="pc_refresh_rate"
+            android:title="@string/pc_refresh_rate_title"
+            android:fragment="com.android.settings.display.PcRefreshRateSettings"
+            settings:controller="com.android.settings.display.PcRefreshRatePreferenceController"/>
+
         <SwitchPreferenceCompat
             android:key="pc_external_only_display"
             android:title="@string/pc_external_only_title"
