@@ -52,9 +52,9 @@ class CapivaConnectPreferenceController(context: Context, preferenceKey: String)
         return true
     }
 
-    // The key is CapivaConnect's ConnectSettings.KEY_ENABLED; off by default.
+    // The key is CapivaConnect's ConnectSettings.KEY_ENABLED; on by default (unset counts as on).
     private fun isEnabled(): Boolean =
-        Settings.Secure.getInt(mContext.contentResolver, ENABLED_KEY, 0) == 1
+        Settings.Secure.getInt(mContext.contentResolver, ENABLED_KEY, 1) == 1
 
     private fun capivaConnectIntent(): Intent? {
         val intent = Intent(mContext.getString(R.string.capiva_connect_action))
