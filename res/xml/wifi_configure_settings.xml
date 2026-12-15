@@ -46,6 +46,14 @@
         android:summary="@string/wifi_cellular_data_fallback_summary"
         settings:controller="com.android.settings.wifi.CellularFallbackPreferenceController" />
 
+    <!-- pc (#325): Wi-Fi power saving, Settings.Global pc_wifi_power_save -->
+    <SwitchPreferenceCompat
+        android:key="pc_wifi_power_save"
+        android:title="@string/pc_wifi_power_save_title"
+        android:summary="@string/pc_wifi_power_save_summary"
+        android:persistent="false"
+        settings:controller="com.android.settings.wifi.PcWifiPowerSavePreferenceController" />
+
     <Preference
         android:key="install_credentials"
         android:title="@string/wifi_install_credentials"/>

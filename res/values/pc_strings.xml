@@ -158,4 +158,7 @@
     <string name="pc_login_unnamed_user">User</string>
     <string name="pc_login_straight_title">Go straight to the user</string>
     <string name="pc_login_straight_summary">Opens the default user\'s sign in. \"Other users\" shows everyone.</string>
+    <!-- Wi-Fi preferences: Wi-Fi power saving (Settings.Global pc_wifi_power_save, #325) -->
+    <string name="pc_wifi_power_save_title">Wi-Fi power saving</string>
+    <string name="pc_wifi_power_save_summary">Saves battery. Turn off if games, streams or calls lag on Wi-Fi.</string>
 </resources>

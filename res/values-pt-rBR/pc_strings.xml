@@ -138,4 +138,7 @@
     <string name="pc_login_unnamed_user">Usuário</string>
     <string name="pc_login_straight_title">Ir direto ao usuário</string>
     <string name="pc_login_straight_summary">Abre o login do usuário padrão. \"Outros usuários\" mostra todos.</string>
+    <!-- Preferências de Wi-Fi: economia de energia do Wi-Fi (Settings.Global pc_wifi_power_save, #325) -->
+    <string name="pc_wifi_power_save_title">Economia de energia do Wi-Fi</string>
+    <string name="pc_wifi_power_save_summary">Economiza bateria. Desligue se jogos, transmissões ou chamadas travarem no Wi-Fi.</string>
 </resources>
