@@ -25,6 +25,12 @@
     <string name="pc_taskbar_size_normal">Small</string>
     <string name="pc_taskbar_size_large">Medium</string>
     <string name="pc_taskbar_size_larger">Large</string>
+    <!-- How many pinned apps the taskbar shows; the rest go into a folder on it. -->
+    <string name="pc_taskbar_pinned_limit_title">Pinned apps on the taskbar</string>
+    <string name="pc_taskbar_pinned_limit_10">Up to 10</string>
+    <string name="pc_taskbar_pinned_limit_15">Up to 15</string>
+    <string name="pc_taskbar_pinned_limit_20">Up to 20</string>
+    <string name="pc_taskbar_pinned_limit_auto">Automatic, as many as fit</string>
     <string name="pc_nav_buttons_side_title">Navigation buttons</string>
     <string name="pc_nav_buttons_right">Right</string>
     <string name="pc_nav_buttons_left">Left</string>

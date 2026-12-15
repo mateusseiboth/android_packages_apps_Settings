@@ -54,3 +54,39 @@ class PcTaskbarSizePreferenceController(context: Context, preferenceKey: String)
             )
     }
 }
+
+/**
+ * How many pinned apps the PC's taskbar shows before the rest go into its folder (Settings.Secure
+ * pc_taskbar_pinned_limit, 10 when unset): 10, 15, 20, or Automatic (0), as many as fit beside the
+ * bar's buttons and status area (#357). The launcher's taskbar follows it live; its PcBar keeps the
+ * same values.
+ */
+class PcTaskbarPinnedLimitPreferenceController(context: Context, preferenceKey: String) :
+    PowerListPreferenceController(context, preferenceKey) {
+
+    override fun getAvailabilityStatus(): Int = AVAILABLE
+
+    override fun choices(): Map<String, Int> = CHOICES
+
+    override fun readValue(): String =
+        Settings.Secure.getInt(mContext.contentResolver, SETTING, DEFAULT_LIMIT).toString()
+
+    override fun writeValue(value: String): Boolean =
+        Settings.Secure.putInt(mContext.contentResolver, SETTING, value.toInt())
+
+    override fun isSliceable(): Boolean = false
+
+    override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_system
+
+    companion object {
+        private const val SETTING = "pc_taskbar_pinned_limit"
+        private const val DEFAULT_LIMIT = 10
+        private val CHOICES =
+            linkedMapOf(
+                "10" to R.string.pc_taskbar_pinned_limit_10,
+                "15" to R.string.pc_taskbar_pinned_limit_15,
+                "20" to R.string.pc_taskbar_pinned_limit_20,
+                "0" to R.string.pc_taskbar_pinned_limit_auto,
+            )
+    }
+}

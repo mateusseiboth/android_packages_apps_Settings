@@ -60,6 +60,12 @@
             settings:controller="com.android.settings.system.PcTaskbarSizePreferenceController" />
 
         <ListPreference
+            android:key="pc_taskbar_pinned_limit"
+            android:title="@string/pc_taskbar_pinned_limit_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcTaskbarPinnedLimitPreferenceController" />
+
+        <ListPreference
             android:key="pc_nav_buttons_side"
             android:title="@string/pc_nav_buttons_side_title"
             android:persistent="false"

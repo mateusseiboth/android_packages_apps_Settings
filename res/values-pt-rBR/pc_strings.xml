@@ -20,6 +20,11 @@
     <string name="pc_taskbar_size_normal">Pequeno</string>
     <string name="pc_taskbar_size_large">Médio</string>
     <string name="pc_taskbar_size_larger">Grande</string>
+    <string name="pc_taskbar_pinned_limit_title">Apps fixados na barra de tarefas</string>
+    <string name="pc_taskbar_pinned_limit_10">Até 10</string>
+    <string name="pc_taskbar_pinned_limit_15">Até 15</string>
+    <string name="pc_taskbar_pinned_limit_20">Até 20</string>
+    <string name="pc_taskbar_pinned_limit_auto">Automático, quantos couberem</string>
     <string name="pc_nav_buttons_side_title">Botões de navegação</string>
     <string name="pc_nav_buttons_right">Direita</string>
     <string name="pc_nav_buttons_left">Esquerda</string>
