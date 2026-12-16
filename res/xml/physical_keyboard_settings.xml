@@ -22,16 +22,13 @@
     <PreferenceCategory
         android:key="keyboard_options_category"
         android:title="@string/keyboard_options_category">
+        <!-- PC: the shortcuts page where every system shortcut can be changed (#376). It has
+             a row that opens the shortcuts list (Win+/). -->
         <Preference
             android:key="keyboard_shortcuts_helper"
-            android:title="@string/keyboard_shortcuts_helper"/>
-
-        <!-- PC: keys that switch the keyboard language, set up in PhysicalKeyboardFragment -->
-        <ListPreference
-            android:key="pc_language_switch"
-            android:title="@string/pc_language_switch_title"
-            android:dialogTitle="@string/pc_language_switch_title"
-            android:persistent="false" />
+            android:title="@string/keyboard_shortcuts_helper"
+            android:summary="@string/pc_shortcuts_entry_summary"
+            android:fragment="com.android.settings.inputmethod.PcKeyboardShortcutsFragment"/>
 
         <Preference
             android:key="modifier_keys_settings"

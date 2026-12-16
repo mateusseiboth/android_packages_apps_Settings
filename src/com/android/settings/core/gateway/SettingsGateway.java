@@ -135,6 +135,7 @@ import com.android.settings.inputmethod.AvailableVirtualKeyboardFragment;
 import com.android.settings.inputmethod.KeyboardSettings;
 import com.android.settings.inputmethod.ModifierKeysSettings;
 import com.android.settings.inputmethod.NewKeyboardLayoutEnabledLocalesFragment;
+import com.android.settings.inputmethod.PcKeyboardShortcutsFragment;
 import com.android.settings.inputmethod.PhysicalKeyboardFragment;
 import com.android.settings.inputmethod.SpellCheckersSettings;
 import com.android.settings.inputmethod.TouchpadAndMouseSettings;
@@ -334,6 +335,7 @@ public class SettingsGateway {
             PrintJobSettingsFragment.class.getName(),
             TrustedCredentialsSettings.class.getName(),
             PhysicalKeyboardFragment.class.getName(),
+            PcKeyboardShortcutsFragment.class.getName(),
             SoundSettings.class.getName(),
             ConversationListSettings.class.getName(),
             BubbleNotificationSettings.class.getName(),
