@@ -96,7 +96,40 @@
     <string name="pc_power_fan_title">Fans</string>
     <string name="pc_power_fan_auto">Automatic</string>
     <string name="pc_power_fan_quiet">Quiet</string>
-    <string name="pc_power_fan_cool">Cool</string>
+    <string name="pc_power_fan_balanced">Balanced</string>
+    <string name="pc_power_fan_performance">Performance</string>
+    <string name="pc_power_fan_custom">Custom</string>
+    <string name="pc_power_fan_status_title">Fan now</string>
+    <string name="pc_power_fan_status_firmware">Set by the PC</string>
+    <!-- %1$d: CPU temperature in degrees Celsius, %2$d: fan speed in percent -->
+    <string name="pc_power_fan_status"><xliff:g id="celsius" example="62">%1$d</xliff:g> °C, fan at <xliff:g id="percent" example="40">%2$d</xliff:g>%%</string>
+    <!-- %1$d: CPU temperature in degrees Celsius, %2$d: fan speed in percent, %3$d: fan speed in RPM -->
+    <string name="pc_power_fan_status_rpm"><xliff:g id="celsius" example="62">%1$d</xliff:g> °C, fan at <xliff:g id="percent" example="40">%2$d</xliff:g>%% (<xliff:g id="rpm" example="3100">%3$d</xliff:g> RPM)</string>
+    <string name="pc_power_fan_curve_title">Custom curve</string>
+    <!-- One point of the fan curve: %1$d degrees Celsius, %2$d percent -->
+    <string name="pc_power_fan_point"><xliff:g id="celsius" example="60">%1$d</xliff:g> °C: <xliff:g id="percent" example="30">%2$d</xliff:g>%%</string>
+    <string name="pc_power_fan_curve_message">Fan speed for each temperature. Leave unused rows empty. The fans never go below a safe speed when the PC is hot.</string>
+    <string name="pc_power_fan_curve_celsius">°C</string>
+    <string name="pc_power_fan_curve_percent" formatted="false">Speed %</string>
+    <string name="pc_power_save">Save</string>
+    <string name="pc_power_fan_curve_reset">Reset</string>
+    <string name="pc_power_fan_curve_error_incomplete">Fill in both values of each point.</string>
+    <string name="pc_power_fan_curve_error_range" formatted="false">Use 20 to 110 °C and 0 to 100%.</string>
+    <string name="pc_power_fan_curve_error_count">Add at least 2 points.</string>
+    <string name="pc_power_fan_curve_error_repeated">Use a different temperature for each point.</string>
+    <string name="pc_power_fan_curve_error_falling">Speed cannot go down as the temperature rises.</string>
+    <!-- Settings > System > Power: compressed memory (#326, persist.sys.pc.zram) -->
+    <string name="pc_power_memory_category">Memory</string>
+    <string name="pc_zram_title">Compressed memory (zram)</string>
+    <string name="pc_zram_off">Off</string>
+    <string name="pc_zram_auto">Automatic</string>
+    <string name="pc_zram_25" formatted="false">25% of the memory</string>
+    <string name="pc_zram_50" formatted="false">50% of the memory</string>
+    <string name="pc_zram_custom">Custom size</string>
+    <!-- %1$d: percent of the RAM, %2$s: the same size in GB ("4.8 GB") -->
+    <string name="pc_zram_percent"><xliff:g id="percent" example="60">%1$d</xliff:g>%% of the memory (<xliff:g id="size" example="4.8 GB">%2$s</xliff:g>)</string>
+    <!-- %1$s: the chosen size, as in "25% of the memory" -->
+    <string name="pc_zram_restart"><xliff:g id="choice" example="25% of the memory">%1$s</xliff:g>. Restart to apply.</string>
     <!-- Settings > System > Keyboard -->
     <string name="pc_show_ime_title">Show on-screen keyboard</string>
     <string name="pc_show_ime_summary">Open it in text fields even when a physical keyboard is connected</string>
