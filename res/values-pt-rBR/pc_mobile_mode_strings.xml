@@ -2,11 +2,17 @@
 <!-- LineageOS for PCs: Configurações > Sistema > Modo celular (frameworks/base com.android.internal.pc) -->
 <resources>
     <string name="pc_mobile_mode_title">Aparelho para a Play Store</string>
-    <string name="pc_mobile_mode_summary">Mostra um celular para a Play Store e apps escolhidos</string>
+    <string name="pc_mobile_mode_summary">Mostra um celular para a Play Store, apps escolhidos ou todos os apps</string>
     <string name="pc_mobile_mode_switch_title">Fingir outro aparelho</string>
-    <string name="pc_mobile_mode_switch_summary">Só os apps da lista abaixo veem o celular. Todo o resto continua vendo este PC.</string>
+    <string name="pc_mobile_mode_switch_summary">Os apps escolhidos abaixo veem o aparelho. Todo o resto continua vendo este PC.</string>
     <string name="pc_mobile_mode_all_apps_title">Todos os apps</string>
-    <string name="pc_mobile_mode_all_apps_summary">Todo app que você instalou vê o aparelho, não só a lista abaixo. Apps do sistema continuam vendo este PC. Apps já abertos mudam ao reiniciar.</string>
+    <string name="pc_mobile_mode_all_apps_summary">Todo app que você instalou vê o aparelho, menos os da lista abaixo. Apps abertos mudam na próxima vez que iniciarem.</string>
+    <string name="pc_mobile_mode_apps_mode_title">Apps</string>
+    <string name="pc_mobile_mode_selected_apps_title">Apps escolhidos</string>
+    <string name="pc_mobile_mode_selected_apps_summary">Só a Play Store e os apps da lista abaixo veem o aparelho.</string>
+    <string name="pc_mobile_mode_excluded_title">Apps que continuam vendo este PC</string>
+    <string name="pc_mobile_mode_system_apps">Apps do sistema</string>
+    <string name="pc_mobile_mode_never_summary">Sempre vê este PC</string>
     <string name="pc_mobile_mode_profile_title">Aparelho</string>
     <string name="pc_mobile_mode_profile_this_pc">Este PC</string>
     <string name="pc_mobile_mode_apps_title">Apps que recebem o aparelho</string>

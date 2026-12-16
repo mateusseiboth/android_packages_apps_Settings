@@ -2,11 +2,17 @@
 <!-- LineageOS for PCs: Settings > System > Phone mode (frameworks/base com.android.internal.pc) -->
 <resources>
     <string name="pc_mobile_mode_title">Device for Play Store</string>
-    <string name="pc_mobile_mode_summary">Show a phone to Play Store and chosen apps</string>
+    <string name="pc_mobile_mode_summary">Show a phone to Play Store, chosen apps or all apps</string>
     <string name="pc_mobile_mode_switch_title">Pretend to be another device</string>
-    <string name="pc_mobile_mode_switch_summary">Only the apps listed below see the phone. Everything else keeps seeing this PC.</string>
+    <string name="pc_mobile_mode_switch_summary">The apps chosen below see the device. Everything else keeps seeing this PC.</string>
     <string name="pc_mobile_mode_all_apps_title">All apps</string>
-    <string name="pc_mobile_mode_all_apps_summary">Every app you installed sees the device, not only the list below. System apps keep seeing this PC. Apps already open change when they restart.</string>
+    <string name="pc_mobile_mode_all_apps_summary">Every app you installed sees the device, except the list below. Open apps change the next time they start.</string>
+    <string name="pc_mobile_mode_apps_mode_title">Apps</string>
+    <string name="pc_mobile_mode_selected_apps_title">Selected apps</string>
+    <string name="pc_mobile_mode_selected_apps_summary">Only Play Store and the apps on the list below see the device.</string>
+    <string name="pc_mobile_mode_excluded_title">Apps that keep seeing this PC</string>
+    <string name="pc_mobile_mode_system_apps">System apps</string>
+    <string name="pc_mobile_mode_never_summary">Always sees this PC</string>
     <string name="pc_mobile_mode_profile_title">Device</string>
     <string name="pc_mobile_mode_profile_this_pc">This PC</string>
     <string name="pc_mobile_mode_apps_title">Apps that get the device</string>
