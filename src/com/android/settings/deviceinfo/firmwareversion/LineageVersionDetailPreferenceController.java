@@ -20,7 +20,6 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.Build;
 import android.os.SystemClock;
-import android.os.SystemProperties;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.text.TextUtils;
@@ -41,8 +40,6 @@ public class LineageVersionDetailPreferenceController extends BasePreferenceCont
     private static final String TAG = "lineageVersionDialogCtrl";
     private static final int DELAY_TIMER_MILLIS = 500;
     private static final int ACTIVITY_TRIGGER_COUNT = 3;
-
-    private static final String KEY_LINEAGE_VERSION_PROP = "ro.lineage.version";
 
     private static final String PLATLOGO_PACKAGE_NAME = "org.lineageos.lineageparts";
     private static final String PLATLOGO_ACTIVITY_CLASS =
@@ -75,10 +72,10 @@ public class LineageVersionDetailPreferenceController extends BasePreferenceCont
         return true;
     }
 
+    /** About shows the release stamp and edition (PcVersion), not ro.lineage.version. */
     @Override
     public CharSequence getSummary() {
-        return SystemProperties.get(KEY_LINEAGE_VERSION_PROP,
-                mContext.getString(R.string.unknown));
+        return PcVersion.read(mContext);
     }
 
     @Override

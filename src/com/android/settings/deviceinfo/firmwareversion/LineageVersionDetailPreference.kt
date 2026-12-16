@@ -16,6 +16,8 @@
 
 package com.android.settings.deviceinfo.firmwareversion
 
+import android.content.ClipData
+import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.os.Build
@@ -23,7 +25,10 @@ import android.os.SystemClock
 import android.os.SystemProperties
 import android.os.UserHandle
 import android.os.UserManager
+import android.util.AttributeSet
+import android.widget.Toast
 import androidx.preference.Preference
+import androidx.preference.PreferenceViewHolder
 import com.android.settings.R
 import com.android.settings.Utils
 import com.android.settings.contract.TAG_DEVICE_STATE_PREFERENCE
@@ -32,6 +37,7 @@ import com.android.settingslib.RestrictedLockUtilsInternal
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.preference.PreferenceBinding
+import java.io.File
 
 // LINT.IfChange
 class LineageVersionDetailPreference :
@@ -112,3 +118,58 @@ class LineageVersionDetailPreference :
     }
 }
 // LINT.ThenChange(LineageVersionDetailPreferenceController.java)
+
+/**
+ * "LineageOS for PCs 20261216-1540, microG". ro.build.version.incremental is the release stamp of the OTA and ISO
+ * file names without its dash (build-all.sh sets BUILD_NUMBER from it); ro.lineage.version only has the UTC day.
+ */
+object PcVersion {
+    private const val INCREMENTAL_PROPERTY = "ro.build.version.incremental"
+    private val INCREMENTAL = Regex("""(\d{8})(\d{4})""")
+
+    /**
+     * The folders PcInstaller and pc-installd tell the edition by. The google-apps add-on comes first: it lays the
+     * Play Store over a microG install, which stays the microG edition for updates.
+     */
+    private val EDITION_MARKS = listOf(
+        "/system/product/etc/pc-addons/google-apps" to R.string.pc_version_edition_microg_google_apps,
+        "/system/product/priv-app/Phonesky" to R.string.pc_version_edition_gapps,
+        "/system/system_ext/priv-app/Phonesky" to R.string.pc_version_edition_gapps,
+        "/system/priv-app/Phonesky" to R.string.pc_version_edition_gapps,
+        "/system/product/priv-app/GmsCore" to R.string.pc_version_edition_microg,
+        "/system/system_ext/priv-app/GmsCore" to R.string.pc_version_edition_microg,
+        "/system/priv-app/GmsCore" to R.string.pc_version_edition_microg,
+    )
+
+    @JvmStatic
+    fun read(context: Context): String {
+        val stamp = formatStamp(SystemProperties.get(INCREMENTAL_PROPERTY))
+            .ifEmpty { context.getString(R.string.unknown) }
+        val edition = EDITION_MARKS.firstOrNull { File(it.first).isDirectory }?.second
+            ?: return context.getString(R.string.pc_version_summary, stamp)
+        return context.getString(R.string.pc_version_summary_edition, stamp, context.getString(edition))
+    }
+
+    /** 202612161540 as 20261216-1540; anything else (eng.user on a local build) as it is. */
+    @JvmStatic
+    fun formatStamp(incremental: String): String =
+        INCREMENTAL.matchEntire(incremental.trim())?.let { "${it.groupValues[1]}-${it.groupValues[2]}" }
+            ?: incremental.trim()
+}
+
+/** The version row of About: a long press copies it at once; a right click keeps the Copy menu. */
+class PcVersionPreference @JvmOverloads constructor(context: Context, attrs: AttributeSet? = null) :
+    Preference(context, attrs) {
+
+    override fun onBindViewHolder(holder: PreferenceViewHolder) {
+        super.onBindViewHolder(holder)
+        holder.itemView.setOnLongClickListener { copySummary() }
+    }
+
+    private fun copySummary(): Boolean {
+        val clipboard = context.getSystemService(ClipboardManager::class.java) ?: return false
+        clipboard.setPrimaryClip(ClipData.newPlainText(title, summary))
+        Toast.makeText(context, R.string.pc_version_copied, Toast.LENGTH_SHORT).show()
+        return true
+    }
+}

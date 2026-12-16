@@ -260,4 +260,12 @@
     <string name="pc_key_up">Cima</string>
     <string name="pc_key_down">Baixo</string>
     <string name="pc_key_copilot">Tecla Copilot</string>
+    <string name="pc_version_title">Versão</string>
+    <string name="pc_version_summary">LineageOS for PCs <xliff:g id="stamp" example="20261216-1540">%1$s</xliff:g></string>
+    <string name="pc_version_summary_edition">LineageOS for PCs <xliff:g id="stamp" example="20261216-1540">%1$s</xliff:g>, <xliff:g id="edition" example="microG">%2$s</xliff:g></string>
+    <string name="pc_version_edition_microg">microG</string>
+    <string name="pc_version_edition_microg_google_apps">microG com apps do Google</string>
+    <string name="pc_version_edition_gapps">Apps do Google</string>
+    <string name="pc_version_copied">Copiado</string>
+    <string name="pc_version_keywords">LineageOS for PCs, versão, compilação, atualização, edição, microG, apps do Google</string>
 </resources>

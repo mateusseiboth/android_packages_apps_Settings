@@ -287,4 +287,14 @@
     <string name="pc_key_up">Up</string>
     <string name="pc_key_down">Down</string>
     <string name="pc_key_copilot">Copilot key</string>
+
+    <!-- About device: the release stamp of the OTA and ISO file names and the edition -->
+    <string name="pc_version_title">Version</string>
+    <string name="pc_version_summary">LineageOS for PCs <xliff:g id="stamp" example="20261216-1540">%1$s</xliff:g></string>
+    <string name="pc_version_summary_edition">LineageOS for PCs <xliff:g id="stamp" example="20261216-1540">%1$s</xliff:g>, <xliff:g id="edition" example="microG">%2$s</xliff:g></string>
+    <string name="pc_version_edition_microg">microG</string>
+    <string name="pc_version_edition_microg_google_apps">microG with Google apps</string>
+    <string name="pc_version_edition_gapps">Google apps</string>
+    <string name="pc_version_copied">Copied</string>
+    <string name="pc_version_keywords">LineageOS for PCs, version, build, release, update, edition, microG, Google apps</string>
 </resources>
