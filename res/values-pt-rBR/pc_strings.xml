@@ -39,6 +39,8 @@
     <string name="pc_ui_blur_title">Transparência e desfoque</string>
     <string name="pc_ui_blur_summary">Barra de tarefas, barra superior, painéis e biblioteca de apps translúcidos, com o fundo desfocado</string>
     <string name="pc_ui_blur_summary_paused">Pausado pela Economia de bateria ou por Reduzir efeitos de desfoque</string>
+    <string name="pc_bar_opaque_title">Opaca com janela maximizada</string>
+    <string name="pc_bar_opaque_summary">As barras ficam sólidas enquanto a janela em foco está maximizada.</string>
     <string name="pc_bar_layout_note">A interface é reiniciada ao mudar o layout.</string>
     <string name="pc_bar_status_category">Área de status</string>
     <string name="pc_bar_status_bar_title">Relógio, bateria e rede</string>
