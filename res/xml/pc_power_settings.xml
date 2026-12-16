@@ -92,10 +92,34 @@
         android:title="@string/pc_power_cooling_category">
 
         <ListPreference
-            android:key="pc_power_fan_curve"
+            android:key="pc_power_fan_mode"
             android:title="@string/pc_power_fan_title"
             android:persistent="false"
+            settings:controller="com.android.settings.system.power.FanModePreferenceController" />
+
+        <Preference
+            android:key="pc_power_fan_points"
+            android:title="@string/pc_power_fan_curve_title"
+            android:persistent="false"
             settings:controller="com.android.settings.system.power.FanCurvePreferenceController" />
+
+        <Preference
+            android:key="pc_power_fan_status"
+            android:title="@string/pc_power_fan_status_title"
+            android:selectable="false"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.power.FanStatusPreferenceController" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="pc_power_memory_category"
+        android:title="@string/pc_power_memory_category">
+
+        <ListPreference
+            android:key="pc_zram"
+            android:title="@string/pc_zram_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.power.ZramPreferenceController" />
     </PreferenceCategory>
 
 </PreferenceScreen>

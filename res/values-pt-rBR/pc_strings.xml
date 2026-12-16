@@ -87,7 +87,34 @@
     <string name="pc_power_fan_title">Ventoinhas</string>
     <string name="pc_power_fan_auto">Automática</string>
     <string name="pc_power_fan_quiet">Silenciosa</string>
-    <string name="pc_power_fan_cool">Fria</string>
+    <string name="pc_power_fan_balanced">Equilibrada</string>
+    <string name="pc_power_fan_performance">Desempenho</string>
+    <string name="pc_power_fan_custom">Personalizada</string>
+    <string name="pc_power_fan_status_title">Ventoinha agora</string>
+    <string name="pc_power_fan_status_firmware">Controlada pelo PC</string>
+    <string name="pc_power_fan_status"><xliff:g id="celsius" example="62">%1$d</xliff:g> °C, ventoinha a <xliff:g id="percent" example="40">%2$d</xliff:g>%%</string>
+    <string name="pc_power_fan_status_rpm"><xliff:g id="celsius" example="62">%1$d</xliff:g> °C, ventoinha a <xliff:g id="percent" example="40">%2$d</xliff:g>%% (<xliff:g id="rpm" example="3100">%3$d</xliff:g> RPM)</string>
+    <string name="pc_power_fan_curve_title">Curva personalizada</string>
+    <string name="pc_power_fan_point"><xliff:g id="celsius" example="60">%1$d</xliff:g> °C: <xliff:g id="percent" example="30">%2$d</xliff:g>%%</string>
+    <string name="pc_power_fan_curve_message">Velocidade da ventoinha para cada temperatura. Deixe vazias as linhas que não usar. A ventoinha nunca fica abaixo de uma velocidade segura com o PC quente.</string>
+    <string name="pc_power_fan_curve_celsius">°C</string>
+    <string name="pc_power_fan_curve_percent" formatted="false">Velocidade %</string>
+    <string name="pc_power_save">Salvar</string>
+    <string name="pc_power_fan_curve_reset">Restaurar</string>
+    <string name="pc_power_fan_curve_error_incomplete">Preencha os dois valores de cada ponto.</string>
+    <string name="pc_power_fan_curve_error_range" formatted="false">Use de 20 a 110 °C e de 0 a 100%.</string>
+    <string name="pc_power_fan_curve_error_count">Adicione pelo menos 2 pontos.</string>
+    <string name="pc_power_fan_curve_error_repeated">Use uma temperatura diferente em cada ponto.</string>
+    <string name="pc_power_fan_curve_error_falling">A velocidade não pode cair quando a temperatura sobe.</string>
+    <string name="pc_power_memory_category">Memória</string>
+    <string name="pc_zram_title">Memória comprimida (zram)</string>
+    <string name="pc_zram_off">Desligada</string>
+    <string name="pc_zram_auto">Automática</string>
+    <string name="pc_zram_25" formatted="false">25% da memória</string>
+    <string name="pc_zram_50" formatted="false">50% da memória</string>
+    <string name="pc_zram_custom">Tamanho personalizado</string>
+    <string name="pc_zram_percent"><xliff:g id="percent" example="60">%1$d</xliff:g>%% da memória (<xliff:g id="size" example="4,8 GB">%2$s</xliff:g>)</string>
+    <string name="pc_zram_restart"><xliff:g id="choice" example="25% da memória">%1$s</xliff:g>. Reinicie para aplicar.</string>
     <!-- Settings > System > Keyboard -->
     <string name="pc_show_ime_title">Mostrar teclado na tela</string>
     <string name="pc_show_ime_summary">Abre nos campos de texto mesmo com um teclado físico conectado</string>
