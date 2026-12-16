@@ -26,6 +26,13 @@
             android:key="keyboard_shortcuts_helper"
             android:title="@string/keyboard_shortcuts_helper"/>
 
+        <!-- PC: keys that switch the keyboard language, set up in PhysicalKeyboardFragment -->
+        <ListPreference
+            android:key="pc_language_switch"
+            android:title="@string/pc_language_switch_title"
+            android:dialogTitle="@string/pc_language_switch_title"
+            android:persistent="false" />
+
         <Preference
             android:key="modifier_keys_settings"
             android:title="@string/modifier_keys_settings"

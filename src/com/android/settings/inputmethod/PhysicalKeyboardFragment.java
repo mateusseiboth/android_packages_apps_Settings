@@ -35,6 +35,7 @@ import android.view.inputmethod.InputMethodManager;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.preference.ListPreference;
 import androidx.preference.Preference;
 import androidx.preference.Preference.OnPreferenceChangeListener;
 import androidx.preference.PreferenceCategory;
@@ -65,6 +66,9 @@ public final class PhysicalKeyboardFragment extends DashboardFragment
     private static final String KEYBOARD_OPTIONS_CATEGORY = "keyboard_options_category";
     private static final String KEYBOARD_A11Y_CATEGORY = "keyboard_a11y_category";
     private static final String KEYBOARD_EXTRAS_CATEGORY = "keyboard_extras_category";
+    private static final String PC_LANGUAGE_SWITCH = "pc_language_switch";
+    private static final String LANGUAGE_SWITCH_CTRL = "0";
+    private static final String LANGUAGE_SWITCH_META = "1";
     private static final String ACCESSIBILITY_BOUNCE_KEYS = "accessibility_bounce_keys";
     private static final String ACCESSIBILITY_SLOW_KEYS = "accessibility_slow_keys";
     private static final String ACCESSIBILITY_STICKY_KEYS = "accessibility_sticky_keys";
@@ -144,6 +148,8 @@ public final class PhysicalKeyboardFragment extends DashboardFragment
                 findPreference(KEYBOARD_OPTIONS_CATEGORY));
         mKeyboardExtrasCategory = Preconditions.checkNotNull(
                 findPreference(KEYBOARD_EXTRAS_CATEGORY));
+        setUpLanguageSwitchKeys(Objects.requireNonNull(
+                mKeyboardAssistanceCategory.findPreference(PC_LANGUAGE_SWITCH)));
 
         mKeyboardA11yCategory = Objects.requireNonNull(findPreference(KEYBOARD_A11Y_CATEGORY));
         mAccessibilityBounceKeys = Objects.requireNonNull(
@@ -398,6 +404,33 @@ public final class PhysicalKeyboardFragment extends DashboardFragment
     private void updateAccessibilityMouseKeysSwitch(@NonNull Context context) {
         Objects.requireNonNull(mAccessibilityMouseKeys).setChecked(
                 InputSettings.isAccessibilityMouseKeysEnabled(context));
+    }
+
+    /**
+     * PC: Ctrl+Space or Win+Space switches the keyboard language (#376). With Win+Space the
+     * assistant no longer opens with it, and the summary says so.
+     */
+    private void setUpLanguageSwitchKeys(@NonNull ListPreference preference) {
+        preference.setEntries(new CharSequence[] {
+                getString(R.string.pc_language_switch_ctrl),
+                getString(R.string.pc_language_switch_meta)});
+        preference.setEntryValues(new CharSequence[] {LANGUAGE_SWITCH_CTRL, LANGUAGE_SWITCH_META});
+        final boolean onMeta = InputSettings.isLanguageSwitchOnMeta(getContext());
+        preference.setValue(onMeta ? LANGUAGE_SWITCH_META : LANGUAGE_SWITCH_CTRL);
+        showLanguageSwitchKeys(preference, onMeta);
+        preference.setOnPreferenceChangeListener((pref, newValue) -> {
+            final boolean meta = LANGUAGE_SWITCH_META.equals(newValue);
+            InputSettings.setLanguageSwitchOnMeta(getContext(), meta);
+            showLanguageSwitchKeys(preference, meta);
+            return true;
+        });
+    }
+
+    private static void showLanguageSwitchKeys(@NonNull ListPreference preference,
+            boolean onMeta) {
+        preference.setSummary(onMeta
+                ? R.string.pc_language_switch_meta_summary
+                : R.string.pc_language_switch_ctrl);
     }
 
     private void toggleKeyboardShortcutsMenu() {
