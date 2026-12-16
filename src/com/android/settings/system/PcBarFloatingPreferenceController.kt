@@ -18,6 +18,7 @@ package com.android.settings.system
 
 import android.content.Context
 import android.provider.Settings
+import android.view.CrossWindowBlurListeners
 import com.android.settings.R
 import com.android.settings.core.TogglePreferenceController
 
@@ -68,5 +69,33 @@ class PcBarAttachPreferenceController(context: Context, preferenceKey: String) :
 
     companion object {
         private const val SETTING = "pc_bar_attach_maximized"
+    }
+}
+
+/**
+ * The bars turn opaque while the focused window is maximized (Settings.Secure
+ * pc_bar_opaque_maximized, off when unset), as in dash-to-panel. Greyed out without Transparency and
+ * blur, through the switch's dependency on that one: without it the bars are opaque already. The
+ * launcher's taskbar and SystemUI's top bar follow it live.
+ */
+class PcBarOpaquePreferenceController(context: Context, preferenceKey: String) :
+    TogglePreferenceController(context, preferenceKey) {
+
+    // As Transparency and blur: without window blurs the bars are never see through.
+    override fun getAvailabilityStatus(): Int =
+        if (CrossWindowBlurListeners.CROSS_WINDOW_BLUR_SUPPORTED) AVAILABLE else UNSUPPORTED_ON_DEVICE
+
+    override fun isChecked(): Boolean =
+        Settings.Secure.getInt(mContext.contentResolver, SETTING, 0) != 0
+
+    override fun setChecked(isChecked: Boolean): Boolean =
+        Settings.Secure.putInt(mContext.contentResolver, SETTING, if (isChecked) 1 else 0)
+
+    override fun isSliceable(): Boolean = false
+
+    override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_system
+
+    companion object {
+        private const val SETTING = "pc_bar_opaque_maximized"
     }
 }

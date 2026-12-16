@@ -45,6 +45,8 @@
     <string name="pc_ui_blur_title">Transparency and blur</string>
     <string name="pc_ui_blur_summary">Translucent taskbar, top bar, panels and app library, with the background blurred</string>
     <string name="pc_ui_blur_summary_paused">Paused by Battery Saver or Reduce blur effects</string>
+    <string name="pc_bar_opaque_title">Opaque when a window is maximized</string>
+    <string name="pc_bar_opaque_summary">The bars turn solid while the focused window is maximized.</string>
     <string name="pc_bar_layout_note">The interface restarts when you change the layout.</string>
     <string name="pc_bar_status_category">Status area</string>
     <string name="pc_bar_status_bar_title">Clock, battery and network</string>
