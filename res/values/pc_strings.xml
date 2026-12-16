@@ -221,6 +221,7 @@
     <string name="pc_shortcut_close_window">Close the window</string>
     <string name="pc_shortcut_maximize">Maximize or restore</string>
     <string name="pc_shortcut_minimize">Minimize</string>
+    <string name="pc_shortcut_always_on_top">Always on top</string>
     <string name="pc_shortcut_snap_left">Snap to the left</string>
     <string name="pc_shortcut_snap_right">Snap to the right</string>
     <string name="pc_shortcut_fullscreen">Full screen</string>

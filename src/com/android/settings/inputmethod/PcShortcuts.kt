@@ -157,6 +157,10 @@ object PcShortcuts {
                 R.string.pc_shortcut_minimize,
             ),
             window(
+                KeyGestureEvent.KEY_GESTURE_TYPE_TOGGLE_ALWAYS_ON_TOP_FREEFORM_WINDOW,
+                R.string.pc_shortcut_always_on_top,
+            ),
+            window(
                 KeyGestureEvent.KEY_GESTURE_TYPE_SNAP_LEFT_FREEFORM_WINDOW,
                 R.string.pc_shortcut_snap_left,
             ),

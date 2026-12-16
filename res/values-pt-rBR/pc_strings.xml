@@ -200,6 +200,7 @@
     <string name="pc_shortcut_close_window">Fechar a janela</string>
     <string name="pc_shortcut_maximize">Maximizar ou restaurar</string>
     <string name="pc_shortcut_minimize">Minimizar</string>
+    <string name="pc_shortcut_always_on_top">Sempre na frente</string>
     <string name="pc_shortcut_snap_left">Encaixar à esquerda</string>
     <string name="pc_shortcut_snap_right">Encaixar à direita</string>
     <string name="pc_shortcut_fullscreen">Tela cheia</string>
