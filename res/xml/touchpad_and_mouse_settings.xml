@@ -54,6 +54,16 @@
         settings:controller="com.android.settings.inputmethod.TouchpadThreeFingerTapPreferenceController"
         android:order="37"/>
 
+    <!-- PC: three fingers left or right switch desks or go back
+         (TouchpadThreeFingerSwipePreferenceController). -->
+    <ListPreference
+        android:key="pc_touchpad_three_finger_swipe"
+        android:title="@string/pc_touchpad_three_finger_swipe_title"
+        android:dialogTitle="@string/pc_touchpad_three_finger_swipe_title"
+        android:persistent="false"
+        settings:controller="com.android.settings.inputmethod.TouchpadThreeFingerSwipePreferenceController"
+        android:order="38"/>
+
     <com.android.settings.widget.SeekBarPreference
         android:key="touchpad_pointer_speed"
         android:title="@string/trackpad_pointer_speed"

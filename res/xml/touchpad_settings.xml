@@ -54,20 +54,30 @@
         settings:controller="com.android.settings.inputmethod.TouchpadThreeFingerTapPreferenceController"
         android:order="36"/>
 
+    <!-- PC: three fingers left or right switch desks or go back
+         (TouchpadThreeFingerSwipePreferenceController). -->
+    <ListPreference
+        android:key="pc_touchpad_three_finger_swipe"
+        android:title="@string/pc_touchpad_three_finger_swipe_title"
+        android:dialogTitle="@string/pc_touchpad_three_finger_swipe_title"
+        android:persistent="false"
+        settings:controller="com.android.settings.inputmethod.TouchpadThreeFingerSwipePreferenceController"
+        android:order="37"/>
+
     <Preference
         android:fragment="com.android.settings.inputmethod.ActionCornerFragment"
         android:key="action_corners"
         android:title="@string/action_corner_title"
         android:summary="@string/action_corner_summary"
         settings:controller="com.android.settings.inputmethod.ActionCornerPreferenceController"
-        android:order="37"/>
+        android:order="38"/>
 
     <SwitchPreferenceCompat
         android:key="touchpad_acceleration"
         android:title="@string/touchpad_acceleration_title"
         android:summary="@string/touchpad_acceleration_summary"
         settings:controller="com.android.settings.inputmethod.TouchpadAccelerationPreferenceController"
-        android:order="38"/>
+        android:order="39"/>
 
     <com.android.settingslib.widget.SliderPreference
         android:key="touchpad_pointer_speed"
