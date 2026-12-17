@@ -24,7 +24,7 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.preference.Preference
 import androidx.preference.PreferenceScreen
-import com.android.settings.connectivity.Flags
+import com.android.settings.network.NetworkProviderSettings
 import com.android.settingslib.RestrictedSwitchPreference
 import com.android.settingslib.core.AbstractPreferenceController
 import com.google.common.annotations.VisibleForTesting
@@ -50,7 +50,7 @@ class EthernetSwitchPreferenceController(context: Context, private val lifecycle
     }
 
     override fun isAvailable(): Boolean {
-        return (Flags.ethernetSettings() && ethernetTracker.availableInterfaces.size > 0)
+        return (NetworkProviderSettings.isEthernetPageEnabled() && ethernetTracker.availableInterfaces.size > 0)
     }
 
     override fun displayPreference(screen: PreferenceScreen) {

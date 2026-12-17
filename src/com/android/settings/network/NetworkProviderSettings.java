@@ -602,7 +602,7 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
         addMobileDataPreferenceController();
         addNetworkMobileProviderController();
         addWifiSwitchPreferenceController();
-        if (com.android.settings.connectivity.Flags.ethernetSettings()) {
+        if (isEthernetPageEnabled()) {
             addEthernetSwitchPreferenceController();
         } else {
             addConnectedEthernetNetworkController();
@@ -610,6 +610,16 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
         mWifiStatusMessagePreference = findPreference(PREF_KEY_WIFI_STATUS_MESSAGE);
 
         checkConnectivityRecovering();
+    }
+
+    /**
+     * Whether Internet lists every Ethernet port, with its switch and IP settings, instead of only a
+     * connected one. The ethernet_settings flag is off in this release; on a PC a port without an
+     * address (a cable straight to another PC, a network without DHCP, a VM's second NIC) had no
+     * entry at all and nowhere to set a static address (#389, #358).
+     */
+    public static boolean isEthernetPageEnabled() {
+        return true;
     }
 
     private void updateAirplaneModeMsgPreference(boolean visible) {
@@ -699,7 +709,7 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
             mWifiPickerTracker = mWifiPickerTrackerHelper.getWifiPickerTracker();
         }
         mInternetUpdater = new InternetUpdater(getContext(), getSettingsLifecycle(), this);
-        if (com.android.settings.connectivity.Flags.ethernetSettings()) {
+        if (isEthernetPageEnabled()) {
             mEthernetManager = getContext().getSystemService(EthernetManager.class);
             mEthernetTracker = EthernetTrackerImpl.getInstance(
                     getContext());
@@ -768,7 +778,7 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
         }
         mAirplaneModeEnabler.start();
         mDataStateListener.start(mSubId);
-        if (com.android.settings.connectivity.Flags.ethernetSettings()) {
+        if (isEthernetPageEnabled()) {
             mEthernetTracker.registerInterfaceListener(this::onInterfaceListChanged);
         }
     }
@@ -823,7 +833,7 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
         getView().removeCallbacks(mHideProgressBarRunnable);
         mAirplaneModeEnabler.stop();
         mDataStateListener.stop();
-        if (com.android.settings.connectivity.Flags.ethernetSettings()) {
+        if (isEthernetPageEnabled()) {
             mEthernetTracker.unregisterInterfaceListener(this::onInterfaceListChanged);
         }
         super.onStop();
