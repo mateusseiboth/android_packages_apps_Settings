@@ -109,10 +109,18 @@ class EthernetInterface(private val context: Context, private val id: String) :
 
     override fun onInterfaceStateChanged(id: String, state: Int, role: Int, cfg: IpConfiguration?) {
         if (id == this.id) {
-            ipConfiguration = cfg ?: IpConfiguration()
-            interfaceState = state
+            updateState(state, cfg)
             notifyListeners()
         }
+    }
+
+    /**
+     * The state EthernetTrackerImpl hears for this port. Without it a port in the Internet list kept
+     * STATE_ABSENT, shown as disconnected, until its details page registered a listener.
+     */
+    fun updateState(state: Int, cfg: IpConfiguration?) {
+        ipConfiguration = cfg ?: IpConfiguration()
+        interfaceState = state
     }
 
     @VisibleForTesting

@@ -63,11 +63,16 @@ private constructor(private val context: Context) :
 
     override fun onInterfaceStateChanged(id: String, state: Int, role: Int, cfg: IpConfiguration?) {
         var interfacesChanged = false
-        if (!ethernetInterfaces.contains(id) && state != EthernetManager.STATE_ABSENT) {
-            ethernetInterfaces.put(id, EthernetInterface(context, id))
+        val known = ethernetInterfaces.get(id)
+        if (known == null && state != EthernetManager.STATE_ABSENT) {
+            ethernetInterfaces.put(id, EthernetInterface(context, id).apply { updateState(state, cfg) })
             interfacesChanged = true
-        } else if (ethernetInterfaces.contains(id) && state == EthernetManager.STATE_ABSENT) {
+        } else if (known != null && state == EthernetManager.STATE_ABSENT) {
             ethernetInterfaces.remove(id)
+            interfacesChanged = true
+        } else if (known != null && known.getInterfaceState() != state) {
+            // A cable plugged in or out: the list shows each port's state, so it is drawn again.
+            known.updateState(state, cfg)
             interfacesChanged = true
         }
         if (interfacesChanged) {

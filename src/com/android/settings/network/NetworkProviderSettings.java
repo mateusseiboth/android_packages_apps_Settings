@@ -134,7 +134,9 @@ import com.google.android.setupcompat.util.WizardManagerHelper;
 import com.google.android.setupdesign.GlifPreferenceLayout;
 import com.google.android.setupdesign.template.IconMixin;
 
+import java.util.ArrayList;
 import java.util.Collection;
+import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -1362,16 +1364,23 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
         mEthernetPreferenceCategory.removeAll();
         mEthernetPreferenceCategory.addPreference(mEthernetSwitchPreference);
         if (interfaces.size() > 0) {
-            for (EthernetInterface ethernetInterface : interfaces) {
+            // In name order (eth0, eth1...), and each summary names its port: with two ports the
+            // numbered titles alone did not say which one a setting goes to.
+            List<EthernetInterface> ports = new ArrayList<>(interfaces);
+            ports.sort(Comparator.comparing(EthernetInterface::getId));
+            for (EthernetInterface ethernetInterface : ports) {
                 GearPreference pref = new GearPreference(getPrefContext(), null /* AttributeSet */);
                 pref.setOrder(index++);
                 pref.setIcon(getContext().getDrawable(R.drawable.ic_settings_ethernet));
                 pref.setKey(ethernetInterface.getId());
                 pref.setTitle(getContext().getString(R.string.ethernet_interface_title, index));
-                pref.setSummary(
-                        (ethernetInterface.getInterfaceState() == EthernetManager.STATE_LINK_UP)
-                                ? getContext().getString(R.string.network_connected) :
-                                getContext().getString(R.string.network_disconnected));
+                pref.setSummary(getContext().getString(R.string.pc_ethernet_port_summary,
+                        getContext().getString(
+                                (ethernetInterface.getInterfaceState()
+                                        == EthernetManager.STATE_LINK_UP)
+                                        ? R.string.network_connected
+                                        : R.string.network_disconnected),
+                        ethernetInterface.getId()));
                 pref.setOnPreferenceClickListener(preference -> {
                     launchEthernetInterfaceDetailsFragment(preference);
                     return true;
