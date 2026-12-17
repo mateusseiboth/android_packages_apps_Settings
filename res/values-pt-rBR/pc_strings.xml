@@ -132,6 +132,9 @@
     <string name="pc_touchscreen_title">Tela touch</string>
     <string name="pc_touchscreen_summary">Usa a tela touch embutida. Desligue se a tela reagir a toques que você não fez.</string>
 
+    <string name="pc_touchpad_off_with_mouse_title">Desligar o touchpad com um mouse conectado</string>
+    <string name="pc_touchpad_off_with_mouse_summary">O touchpad volta quando você desconecta o mouse.</string>
+
     <string name="pc_pointer_style_title">Estilo do ponteiro</string>
     <string name="pc_pointer_style_default">Padrão</string>
     <string name="pc_pointer_style_default_white">Padrão, branco</string>

@@ -153,6 +153,10 @@
     <string name="pc_touchscreen_title">Touchscreen</string>
     <string name="pc_touchscreen_summary">Use the built-in touchscreen. Turn it off if the screen reacts to touches you did not make.</string>
 
+    <!-- System: the built-in touchpad turns off while an external mouse is connected -->
+    <string name="pc_touchpad_off_with_mouse_title">Turn off the touchpad while a mouse is connected</string>
+    <string name="pc_touchpad_off_with_mouse_summary">The touchpad comes back when you disconnect the mouse.</string>
+
     <!-- System: look of the mouse pointer -->
     <string name="pc_pointer_style_title">Pointer style</string>
     <string name="pc_pointer_style_default">Default</string>

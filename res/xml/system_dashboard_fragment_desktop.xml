@@ -80,6 +80,13 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.TouchscreenPreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_touchpad_off_with_mouse"
+            android:title="@string/pc_touchpad_off_with_mouse_title"
+            android:summary="@string/pc_touchpad_off_with_mouse_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.TouchpadOffWithMousePreferenceController" />
+
         <Preference
             android:key="game_controller_settings"
             android:title="@string/game_controller_settings_title"
