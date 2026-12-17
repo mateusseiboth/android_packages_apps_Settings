@@ -59,6 +59,12 @@ abstract class PowerListPreferenceController(context: Context, preferenceKey: St
         super.updateState(preference)
     }
 
+    // AbstractPreferenceController sets the summary straight; a ListPreference formats it (ListSummary.kt).
+    override fun refreshSummary(preference: Preference?) {
+        val summary = summary ?: return
+        preference?.setPlainSummary(summary)
+    }
+
     override fun getSummary(): CharSequence? = choices()[readValue()]?.let { mContext.getText(it) }
 
     override fun onPreferenceChange(preference: Preference, newValue: Any): Boolean {
