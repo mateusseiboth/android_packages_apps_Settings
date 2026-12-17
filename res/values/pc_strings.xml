@@ -149,6 +149,10 @@
     <string name="pc_tablet_mode_title">Tablet mode</string>
     <string name="pc_tablet_mode_summary">Turn off the built-in keyboard and touchpad, so games show their touch controls. On a 2-in-1, it turns on when you fold the screen back.</string>
 
+    <!-- System: the built-in touchscreen, on or off (a damaged panel can touch by itself) -->
+    <string name="pc_touchscreen_title">Touchscreen</string>
+    <string name="pc_touchscreen_summary">Use the built-in touchscreen. Turn it off if the screen reacts to touches you did not make.</string>
+
     <!-- System: look of the mouse pointer -->
     <string name="pc_pointer_style_title">Pointer style</string>
     <string name="pc_pointer_style_default">Default</string>

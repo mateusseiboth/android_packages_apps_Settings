@@ -106,6 +106,13 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.TabletModePreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_touchscreen"
+            android:title="@string/pc_touchscreen_title"
+            android:summary="@string/pc_touchscreen_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.TouchscreenPreferenceController" />
+
         <Preference
             android:key="game_controller_settings"
             android:title="@string/game_controller_settings_title"
