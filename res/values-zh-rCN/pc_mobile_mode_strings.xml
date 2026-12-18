@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Settings > System > Phone mode (frameworks/base com.android.internal.pc) -->
+<resources>
+    <string name="pc_mobile_mode_title">Play 商店伪装设备</string>
+    <string name="pc_mobile_mode_summary">向 Play 商店、所选应用或所有应用伪装为手机设备</string>
+    <string name="pc_mobile_mode_switch_title">伪装成其他设备</string>
+    <string name="pc_mobile_mode_switch_summary">下方选中的应用会看到伪装的设备信息，其余应用仍看到当前电脑。</string>
+    <string name="pc_mobile_mode_all_apps_title">所有应用</string>
+    <string name="pc_mobile_mode_all_apps_summary">除下方列表外，你安装的所有应用都会看到伪装的设备。已打开的应用将在下次启动时生效。</string>
+    <string name="pc_mobile_mode_apps_mode_title">应用范围</string>
+    <string name="pc_mobile_mode_selected_apps_title">所选应用</string>
+    <string name="pc_mobile_mode_selected_apps_summary">仅 Play 商店和下方列表中的应用会看到伪装的设备。</string>
+    <string name="pc_mobile_mode_excluded_title">保持识别为本电脑的应用</string>
+    <string name="pc_mobile_mode_system_apps">系统应用</string>
+    <string name="pc_mobile_mode_never_summary">始终识别为本电脑</string>
+    <string name="pc_mobile_mode_profile_title">设备型号</string>
+    <string name="pc_mobile_mode_profile_this_pc">本电脑</string>
+    <string name="pc_mobile_mode_apps_title">启用伪装的应用</string>
+    <string name="pc_mobile_mode_fixed_summary">始终包含</string>
+    <string name="pc_mobile_mode_add_app">添加应用</string>
+    <string name="pc_mobile_mode_add_app_title">选择应用</string>
+    <string name="pc_mobile_mode_remove_title">要移除 %1$s 吗？</string>
+    <string name="pc_mobile_mode_remove">移除</string>
+    <string name="pc_mobile_mode_extra_summary">点击移除</string>
+    <string name="pc_mobile_mode_apps_restart">更改将在应用重启后生效，现已将其关闭。</string>
+</resources>

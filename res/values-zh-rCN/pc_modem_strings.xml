@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Mobile data of the PC's built-in modem (device/pc/pc_x86_64/modem) -->
+<resources>
+    <string name="pc_modem_title">移动数据</string>
+    <string name="pc_modem_summary">此电脑内置的 LTE 调制解调器与 GPS</string>
+    <string name="pc_modem_switch_title">移动数据</string>
+    <string name="pc_modem_switch_summary">在 Wi-Fi 和以太网不可用时使用调制解调器联网。</string>
+    <string name="pc_modem_apn_title">接入点名称 (APN)</string>
+    <string name="pc_modem_apn_automatic">自动</string>
+    <string name="pc_modem_apn_hint">留空表示自动</string>
+    <string name="pc_modem_apn_save">保存</string>
+    <string name="pc_modem_apn_reset">重置</string>
+    <string name="pc_modem_apn_user">用户名</string>
+    <string name="pc_modem_apn_password">密码</string>
+    <string name="pc_modem_apn_auth">身份验证类型</string>
+    <string name="pc_modem_apn_mcc_hint">留空以适用于任意 SIM 卡</string>
+    <string name="pc_modem_apn_type">APN 类型</string>
+    <string name="pc_modem_apn_type_hint">留空或填 default 用于移动数据</string>
+    <string name="pc_modem_apn_protocol">APN 协议</string>
+    <string name="pc_modem_apn_roaming_protocol">APN 漫游协议</string>
+    <!-- In the order of PcModemAccessPoint.AUTH_VALUES. -->
+    <string-array name="pc_modem_apn_auth_entries">
+        <item>自动</item>
+        <item>无</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP 或 CHAP</item>
+    </string-array>
+    <!-- In the order of PcModemAccessPoint.PROTOCOL_VALUES. -->
+    <string-array name="pc_modem_apn_protocol_entries">
+        <item>自动</item>
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string name="pc_modem_status_title">状态</string>
+    <string name="pc_modem_state_absent">未找到调制解调器。</string>
+    <string name="pc_modem_state_starting">正在启动调制解调器。</string>
+    <string name="pc_modem_state_no_sim">无 SIM 卡，请插入 SIM 卡。</string>
+    <string name="pc_modem_state_sim_locked">SIM 卡已被 PIN 码锁定，请先在手机上解除 PIN 锁后再重新插卡。</string>
+    <string name="pc_modem_state_sim_error">SIM 卡未被识别，请检查或更换 SIM 卡。</string>
+    <string name="pc_modem_state_radio_off">无线开关已关闭，请将其打开。</string>
+    <string name="pc_modem_state_disabled">移动数据已关闭。</string>
+    <string name="pc_modem_state_searching">正在搜索网络。</string>
+    <string name="pc_modem_state_denied">网络拒绝了此 SIM 卡，请联系运营商。</string>
+    <string name="pc_modem_state_connecting">正在连接。</string>
+    <string name="pc_modem_state_connected">已连接到 %1$s。</string>
+    <string name="pc_modem_state_connected_plain">已连接。</string>
+    <string name="pc_modem_state_failed">无法连接，请检查 APN 设置。</string>
+    <string name="pc_modem_state_gps_only">此调制解调器不支持移动数据，但 GPS 仍可能可用。</string>
+    <string name="pc_modem_gps_title">GPS</string>
+    <string name="pc_modem_gps_off">空闲</string>
+    <string name="pc_modem_gps_starting">正在启动</string>
+    <string name="pc_modem_gps_streaming">正在从调制解调器接收数据</string>
+    <string name="pc_modem_gps_failed">调制解调器无数据返回。</string>
+</resources>

@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- System: remote access to this PC (packages/apps/PcRemote) -->
+    <string name="remote_desktop_title">远程桌面</string>
+    <string name="remote_desktop_summary">允许其他电脑连接到此电脑</string>
+
+    <!-- System > Taskbar: layout of the bar and what it shows -->
+    <string name="pc_taskbar_title">任务栏</string>
+    <string name="pc_taskbar_summary">布局和状态区域</string>
+    <string name="pc_bar_layout_category">布局</string>
+    <string name="pc_bar_layout_two_bars">双栏</string>
+    <string name="pc_bar_layout_single_bar">单栏</string>
+    <string name="pc_bar_layout_classic">经典</string>
+    <string name="pc_bar_dock_title">程序坞模式</string>
+    <string name="pc_bar_dock_summary">将栏居中并按图标数量自适应宽度，不适用于经典布局。</string>
+    <string name="pc_bar_floating_title">悬浮栏</string>
+    <string name="pc_bar_floating_summary">使单栏和程序坞悬停于屏幕边缘上方。关闭后贴合屏幕边缘。</string>
+    <string name="pc_bar_attach_title">窗口最大化时贴合边缘</string>
+    <string name="pc_bar_attach_summary">当前焦点窗口最大化时，悬浮栏将贴合到屏幕边缘。</string>
+    <string name="pc_taskbar_size_title">任务栏大小</string>
+    <!-- The ids keep the stored levels: normal is 0 (1x), large is 1 (1.25x), larger is 2 (1.5x). -->
+    <string name="pc_taskbar_size_normal">小</string>
+    <string name="pc_taskbar_size_large">中</string>
+    <string name="pc_taskbar_size_larger">大</string>
+    <!-- How many pinned apps the taskbar shows; the rest go into a folder on it. -->
+    <string name="pc_taskbar_pinned_limit_title">任务栏固定应用数量</string>
+    <string name="pc_taskbar_pinned_limit_10">最多 10 个</string>
+    <string name="pc_taskbar_pinned_limit_15">最多 15 个</string>
+    <string name="pc_taskbar_pinned_limit_20">最多 20 个</string>
+    <string name="pc_taskbar_pinned_limit_auto">自动（尽可能多）</string>
+    <string name="pc_nav_buttons_side_title">导航按钮位置</string>
+    <string name="pc_nav_buttons_right">右侧</string>
+    <string name="pc_nav_buttons_left">左侧</string>
+    <string name="pc_separate_shade_title">分离面板</string>
+    <string name="pc_separate_shade_summary">通过各自按钮分别打开通知面板和快捷设置面板。适用于单栏和经典布局。</string>
+    <string name="pc_bar_hide_button_title">隐藏按钮</string>
+    <string name="pc_bar_hide_button_summary">在返回、主页和概览按钮旁添加用于隐藏任务栏的按钮。</string>
+    <string name="pc_taskbar_autohide_title">自动隐藏任务栏</string>
+    <string name="pc_taskbar_autohide_summary">自动隐藏任务栏，将指针移至屏幕底部边缘时显示。在单栏和经典布局下，整个栏都会隐藏。</string>
+    <string name="pc_top_bar_autohide_title">自动隐藏顶部栏</string>
+    <string name="pc_top_bar_autohide_summary">自动隐藏顶部栏，将指针移至屏幕顶部边缘时显示。</string>
+    <string name="pc_ui_blur_title">透明与模糊效果</string>
+    <string name="pc_ui_blur_summary">使任务栏、顶部栏、面板和应用库呈半透明并模糊背景</string>
+    <string name="pc_ui_blur_summary_paused">因省电模式或“减少模糊效果”已暂停</string>
+    <string name="pc_bar_opaque_title">窗口最大化时不透明</string>
+    <string name="pc_bar_opaque_summary">当前焦点窗口最大化时，任务栏和顶部栏变为不透明纯色。</string>
+    <string name="pc_bar_layout_note">更改布局时系统界面将重新启动。</string>
+    <string name="pc_bar_status_category">状态区域</string>
+    <string name="pc_bar_status_bar_title">时钟、电池与网络</string>
+    <string name="pc_bar_status_bar_summary">打开状态栏选项</string>
+    <string name="pc_media_chip_title">栏上显示媒体播放器</string>
+    <string name="pc_media_chip_summary">在栏上显示正在播放的内容及播放控制。</string>
+    <string name="pc_media_chip_centered_title">居中显示媒体播放器</string>
+    <string name="pc_media_chip_centered_summary">空间充足时在顶部栏正中显示。仅适用于双栏布局。</string>
+    <string name="pc_clock_before_status_title">时钟位于网络图标之前</string>
+    <string name="pc_clock_before_status_summary">适用于单栏和经典布局，将时钟移至状态图标左侧。</string>
+
+    <!-- System > Power: power button, lid, performance and battery charge limit -->
+    <string name="pc_power_title">电源</string>
+    <string name="pc_power_summary">电源键和性能模式</string>
+    <string name="pc_power_sleep">睡眠</string>
+    <string name="pc_power_do_nothing">不执行操作</string>
+    <string name="pc_power_profile_title">性能模式</string>
+    <string name="pc_power_profile_balanced">平衡</string>
+    <string name="pc_power_profile_saving">省电</string>
+    <string name="pc_power_profile_performance">高性能</string>
+    <string name="pc_power_profile_tile_label">电源模式</string>
+    <string name="pc_power_button_title">电源键</string>
+    <string name="pc_power_button_menu">显示电源选项</string>
+    <string name="pc_power_button_shut_down">关机</string>
+    <string name="pc_power_lid_title">合上屏幕盖时</string>
+    <string name="pc_power_lid_lock">锁定屏幕</string>
+    <string name="pc_power_charge_limit_title">保护电池</string>
+    <!-- %1$s: the charge limit, as a percentage (80%) -->
+    <string name="pc_power_charge_limit_summary">充电至 <xliff:g id="percentage" example="80%">%1$s</xliff:g> 时停止</string>
+    <!-- Settings > System > Power: processor and cooling (Power HAL) -->
+    <string name="pc_power_cpu_category">处理器</string>
+    <string name="pc_power_cooling_category">散热</string>
+    <string name="pc_power_turbo_title">睿频加速</string>
+    <string name="pc_power_turbo_summary">在负载下提高处理器运行频率。关闭后电脑温度更低、更安静。</string>
+    <string name="pc_power_cstates_title">空闲状态</string>
+    <string name="pc_power_cstates_all">最深（最省电）</string>
+    <string name="pc_power_cstates_light">轻度</string>
+    <string name="pc_power_cstates_shallow">浅度（响应最快）</string>
+    <string name="pc_power_pl1_ac_title">接通电源时持续功耗</string>
+    <string name="pc_power_pl1_battery_title">使用电池时持续功耗</string>
+    <string name="pc_power_pl2_ac_title">接通电源时睿频功耗</string>
+    <string name="pc_power_pl2_battery_title">使用电池时睿频功耗</string>
+    <string name="pc_power_limit_firmware">默认</string>
+    <string name="pc_power_limit_firmware_watts">默认（<xliff:g id="watts" example="45">%1$d</xliff:g> W）</string>
+    <string name="pc_power_limit_watts"><xliff:g id="watts" example="45">%1$d</xliff:g> W</string>
+    <string name="pc_power_fan_title">风扇</string>
+    <string name="pc_power_fan_auto">自动</string>
+    <string name="pc_power_fan_quiet">安静</string>
+    <string name="pc_power_fan_balanced">平衡</string>
+    <string name="pc_power_fan_performance">高性能</string>
+    <string name="pc_power_fan_custom">自定义</string>
+    <string name="pc_power_fan_status_title">当前风扇状态</string>
+    <string name="pc_power_fan_status_firmware">由电脑自动控制</string>
+    <!-- %1$d: CPU temperature in degrees Celsius, %2$d: fan speed in percent -->
+    <string name="pc_power_fan_status"><xliff:g id="celsius" example="62">%1$d</xliff:g> °C，风扇转速 <xliff:g id="percent" example="40">%2$d</xliff:g>%%</string>
+    <!-- %1$d: CPU temperature in degrees Celsius, %2$d: fan speed in percent, %3$d: fan speed in RPM -->
+    <string name="pc_power_fan_status_rpm"><xliff:g id="celsius" example="62">%1$d</xliff:g> °C，风扇转速 <xliff:g id="percent" example="40">%2$d</xliff:g>%%（<xliff:g id="rpm" example="3100">%3$d</xliff:g> RPM）</string>
+    <string name="pc_power_fan_curve_title">自定义曲线</string>
+    <!-- One point of the fan curve: %1$d degrees Celsius, %2$d percent -->
+    <string name="pc_power_fan_point"><xliff:g id="celsius" example="60">%1$d</xliff:g> °C：<xliff:g id="percent" example="30">%2$d</xliff:g>%%</string>
+    <string name="pc_power_fan_curve_message">设置各温度对应的风扇转速，未使用的行请留空。电脑高温时风扇绝不会低于安全转速。</string>
+    <string name="pc_power_fan_curve_celsius">°C</string>
+    <string name="pc_power_fan_curve_percent" formatted="false">转速 %</string>
+    <string name="pc_power_save">保存</string>
+    <string name="pc_power_fan_curve_reset">重置</string>
+    <string name="pc_power_fan_curve_error_incomplete">请填写每个节点的两个数值。</string>
+    <string name="pc_power_fan_curve_error_range" formatted="false">请输入 20 至 110 °C 以及 0 至 100%。</string>
+    <string name="pc_power_fan_curve_error_count">请至少添加 2 个节点。</string>
+    <string name="pc_power_fan_curve_error_repeated">每个节点请使用不同的温度值。</string>
+    <string name="pc_power_fan_curve_error_falling">温度升高时转速不能降低。</string>
+    <!-- Settings > System > Power: compressed memory (#326, persist.sys.pc.zram) -->
+    <string name="pc_power_memory_category">内存</string>
+    <string name="pc_zram_title">压缩内存 (zram)</string>
+    <string name="pc_zram_off">关闭</string>
+    <string name="pc_zram_auto">自动</string>
+    <string name="pc_zram_25" formatted="false">内存的 25%</string>
+    <string name="pc_zram_50" formatted="false">内存的 50%</string>
+    <string name="pc_zram_custom">自定义大小</string>
+    <!-- %1$d: percent of the RAM, %2$s: the same size in GB ("4.8 GB") -->
+    <string name="pc_zram_percent">内存的 <xliff:g id="percent" example="60">%1$d</xliff:g>%%（<xliff:g id="size" example="4.8 GB">%2$s</xliff:g>）</string>
+    <!-- %1$s: the chosen size, as in "25% of the memory" -->
+    <string name="pc_zram_restart"><xliff:g id="choice" example="25% of the memory">%1$s</xliff:g>。重启后生效。</string>
+    <!-- Settings > System > Keyboard -->
+    <string name="pc_show_ime_title">显示屏幕键盘</string>
+    <string name="pc_show_ime_summary">即使连接了实体键盘，点击文本框时仍弹出屏幕键盘</string>
+    <!-- Settings > System -->
+    <string name="pc_bootlog_title">启动日志</string>
+    <string name="pc_bootlog_summary">开机时显示系统日志。关闭时则显示 LineageOS 启动动画。</string>
+    <string name="pc_allow_old_apps_title">安装旧版应用</string>
+    <string name="pc_allow_old_apps_summary">允许安装和运行面向旧版 Android 开发的应用，可能存在安全风险。</string>
+    <!-- Settings > Network & internet and App info: per-app network manager (packages/apps/PcNetwork) -->
+    <string name="network_manager_title">网络管理器</string>
+    <string name="network_manager_summary">阻止应用联网并限制其带宽</string>
+
+    <!-- System: tablet mode of a PC with a touchscreen, the built-in keyboard and touchpad turn off -->
+    <string name="pc_tablet_mode_title">平板模式</string>
+    <string name="pc_tablet_mode_summary">关闭内置键盘和触控板，以便游戏显示触控按键。在二合一设备上，将屏幕向后翻转时会自动开启。</string>
+
+    <!-- System: look of the mouse pointer -->
+    <string name="pc_pointer_style_title">鼠标指针样式</string>
+    <string name="pc_pointer_style_default">默认</string>
+    <string name="pc_pointer_style_default_white">默认（白色）</string>
+    <string name="pc_pointer_style_tailed">带箭尾</string>
+    <string name="pc_pointer_style_tailed_white">带箭尾（白色）</string>
+
+    <!-- Display: the font of the system UI and the apps (PcFontSettings) -->
+    <string name="pc_font_title">字体</string>
+    <string name="pc_font_default">默认</string>
+    <string name="pc_font_add">添加字体</string>
+    <string name="pc_font_add_summary">TTF 或 OTF 文件</string>
+    <string name="pc_font_footer">当前已打开的应用在重新启动后生效。</string>
+    <string name="pc_font_error_file">此文件不是字体文件，请选择 TTF 或 OTF 文件。</string>
+    <string name="pc_font_error_disk">此磁盘不支持添加新字体，请从列表中选择。</string>
+    <string name="pc_font_error_older">已安装更新版本的该字体。</string>
+    <string name="pc_font_error">无法更改字体，请重试。</string>
+    <!-- Settings > System > Date & time: hardware clock in local time (persist.sys.pc.rtc_local, #252) -->
+    <string name="pc_rtc_local_title">硬件时钟使用本地时间</string>
+    <string name="pc_rtc_local_summary">适用于与 Windows 双系统启动。若使用 Windows 后系统时间出错，请开启此项。</string>
+    <!-- Hotspot password dialog: shown while the text is too short or too long, the OK button stays off (#268) -->
+    <string name="pc_hotspot_password_invalid">请输入 8 到 63 个字符。</string>
+    <!-- Display: scale (PcScaleSettings) and resolution (PcResolutionSettings) -->
+    <string name="pc_scale_title">缩放比例</string>
+    <string name="pc_scale_auto">自动</string>
+    <string name="pc_scale_percent">%s%%</string>
+    <string name="pc_resolution_title">分辨率</string>
+    <string name="pc_refresh_rate_title">刷新率</string>
+    <string name="pc_external_only_title">仅使用外接显示器</string>
+    <string name="pc_external_only_summary">关闭内置屏幕。连接显示器后重启生效。</string>
+    <!-- Sound: bit-perfect output to a USB DAC (persist.sys.pc.audio.usb_bitperfect, #317) -->
+    <string name="pc_usb_bit_perfect_title">USB 音频源码直通（Bit-perfect）</string>
+    <string name="pc_usb_bit_perfect_summary">按每首曲目的原始采样率无损直通输出至 USB DAC，从下一首曲目起生效。</string>
+
+    <string name="pc_login_screen_title">登录界面</string>
+    <string name="pc_login_screen_summary">访客、新建用户和默认用户</string>
+    <string name="pc_login_buttons_category">按钮</string>
+    <string name="pc_login_hide_guest_title">隐藏“以访客身份使用”</string>
+    <string name="pc_login_hide_add_user_title">隐藏“添加用户”</string>
+    <string name="pc_login_start_category">启动</string>
+    <string name="pc_login_default_user_title">默认用户</string>
+    <string name="pc_login_default_user_none">无</string>
+    <string name="pc_login_unnamed_user">用户</string>
+    <string name="pc_login_straight_title">直接进入该用户</string>
+    <string name="pc_login_straight_summary">直接打开默认用户的登录界面，点击“其他用户”可查看所有账户。</string>
+    <!-- Wi-Fi preferences: Wi-Fi power saving (Settings.Global pc_wifi_power_save, #325) -->
+    <string name="pc_wifi_power_save_title">Wi-Fi 省电模式</string>
+    <string name="pc_wifi_power_save_summary">节省电量。如果游戏、直播或通话在 Wi-Fi 下出现卡顿延迟，请关闭此项。</string>
+    <!-- Settings > Keyboard > Physical keyboard > Keyboard shortcuts on a PC (#376) -->
+    <string name="pc_shortcuts_entry_summary">更改、添加或关闭系统快捷键</string>
+    <string name="pc_shortcuts_view_all">查看快捷键列表</string>
+    <string name="pc_shortcuts_reset_all">重置所有快捷键</string>
+    <string name="pc_shortcuts_reset_all_message">要将所有键盘快捷键恢复为默认设置吗？</string>
+    <string name="pc_shortcuts_reset">重置</string>
+    <string name="pc_shortcuts_off">已关闭</string>
+    <string name="pc_shortcuts_fixed">%1$s（不可更改）</string>
+    <string name="pc_shortcuts_change">更改快捷键</string>
+    <string name="pc_shortcuts_add">添加备用快捷键</string>
+    <string name="pc_shortcuts_turn_off">关闭</string>
+    <string name="pc_shortcuts_reset_one">恢复默认</string>
+    <string name="pc_shortcuts_press">请按下新的快捷键</string>
+    <string name="pc_shortcuts_save">保存</string>
+    <string name="pc_shortcuts_same">这已经是当前快捷键。</string>
+    <string name="pc_shortcuts_need_modifier">请搭配 Ctrl、Alt 或 Win 与其他按键组合。</string>
+    <string name="pc_shortcuts_reserved">%1$s 为系统保留快捷键，请尝试其他组合。</string>
+    <string name="pc_shortcuts_in_use">%1$s 已被“%2$s”使用。</string>
+    <string name="pc_shortcuts_replace_title">要替换快捷键吗？</string>
+    <string name="pc_shortcuts_replace_message">%1$s 正用于“%2$s”，将会改分配给“%3$s”。</string>
+    <string name="pc_shortcuts_replace">替换</string>
+    <string name="pc_shortcuts_failed">无法保存此快捷键，请尝试其他组合。</string>
+    <string name="pc_shortcuts_category_system">系统</string>
+    <string name="pc_shortcuts_category_screenshots">屏幕截图</string>
+    <string name="pc_shortcuts_category_windows">窗口</string>
+    <string name="pc_shortcuts_category_desktops">桌面</string>
+    <string name="pc_shortcuts_category_language">键盘语言</string>
+    <string name="pc_shortcuts_category_accessibility">无障碍</string>
+    <string name="pc_shortcuts_category_other">其他</string>
+    <string name="pc_shortcut_home">返回主屏幕</string>
+    <string name="pc_shortcut_back">返回</string>
+    <string name="pc_shortcut_recents">最近使用的应用</string>
+    <string name="pc_shortcut_switch_apps">切换应用</string>
+    <string name="pc_shortcut_all_apps">打开应用列表</string>
+    <string name="pc_shortcut_notifications">通知</string>
+    <string name="pc_shortcut_quick_settings">快捷设置</string>
+    <string name="pc_shortcut_clipboard">剪贴板历史</string>
+    <string name="pc_shortcut_lock">锁定屏幕</string>
+    <string name="pc_shortcut_settings">打开设置</string>
+    <string name="pc_shortcut_assistant">打开语音助手</string>
+    <string name="pc_shortcut_shortcut_list">显示快捷键列表</string>
+    <string name="pc_shortcut_notes">打开笔记</string>
+    <string name="pc_shortcut_backlight_up">调亮键盘背光</string>
+    <string name="pc_shortcut_backlight_down">调暗键盘背光</string>
+    <string name="pc_shortcut_contextual_cursor">上下文光标</string>
+    <string name="pc_shortcut_contextual_input">上下文输入</string>
+    <string name="pc_shortcut_bug_report">生成错误报告</string>
+    <string name="pc_shortcut_screenshot">截取屏幕</string>
+    <string name="pc_shortcut_screenshot_area">区域截屏</string>
+    <string name="pc_shortcut_close_window">关闭窗口</string>
+    <string name="pc_shortcut_maximize">最大化或还原</string>
+    <string name="pc_shortcut_minimize">最小化</string>
+    <string name="pc_shortcut_always_on_top">置顶显示</string>
+    <string name="pc_shortcut_snap_left">贴靠至左侧</string>
+    <string name="pc_shortcut_snap_right">贴靠至右侧</string>
+    <string name="pc_shortcut_fullscreen">全屏</string>
+    <string name="pc_shortcut_next_display">移至下一个显示器</string>
+    <string name="pc_shortcut_split_left">将应用分屏到左侧</string>
+    <string name="pc_shortcut_split_right">将应用分屏到右侧</string>
+    <string name="pc_shortcut_leave_split">退出分屏</string>
+    <string name="pc_shortcut_desktop_window">以窗口模式打开</string>
+    <string name="pc_shortcut_desk_previous">上一个桌面</string>
+    <string name="pc_shortcut_desk_next">下一个桌面</string>
+    <string name="pc_shortcut_move_desk_previous">将窗口移至上一个桌面</string>
+    <string name="pc_shortcut_move_desk_next">将窗口移至下一个桌面</string>
+    <string name="pc_shortcut_language_next">下一个键盘语言</string>
+    <string name="pc_shortcut_language_previous">上一个键盘语言</string>
+    <string name="pc_shortcut_accessibility">无障碍快捷方式</string>
+    <string name="pc_shortcut_reader">屏幕阅读器</string>
+    <string name="pc_shortcut_magnification">放大功能</string>
+    <string name="pc_shortcut_select_to_speak">随选朗读</string>
+    <string name="pc_shortcut_color_inversion">颜色反转</string>
+    <string name="pc_shortcut_voice_access">语音控制</string>
+    <string name="pc_shortcut_sticky_keys">粘滞键</string>
+    <string name="pc_shortcut_slow_keys">慢速键</string>
+    <string name="pc_shortcut_bounce_keys">防抖键</string>
+    <string name="pc_shortcut_mouse_keys">鼠标键</string>
+    <string name="pc_shortcut_other_action">系统操作</string>
+    <string name="pc_key_win">Win</string>
+    <string name="pc_key_space">空格</string>
+    <string name="pc_key_left">左方向键</string>
+    <string name="pc_key_right">右方向键</string>
+    <string name="pc_key_up">上方向键</string>
+    <string name="pc_key_down">下方向键</string>
+    <string name="pc_key_copilot">Copilot 键</string>
+
+    <!-- About device: the release stamp of the OTA and ISO file names and the edition -->
+    <string name="pc_version_title">版本</string>
+    <string name="pc_version_summary">LineageOS for PCs <xliff:g id="stamp" example="20261216-1540">%1$s</xliff:g></string>
+    <string name="pc_version_summary_edition">LineageOS for PCs <xliff:g id="stamp" example="20261216-1540">%1$s</xliff:g>，<xliff:g id="edition" example="microG">%2$s</xliff:g></string>
+    <string name="pc_version_edition_microg">microG</string>
+    <string name="pc_version_edition_microg_google_apps">microG 与 Google 应用</string>
+    <string name="pc_version_edition_gapps">Google 应用</string>
+    <string name="pc_version_copied">已复制</string>
+    <string name="pc_version_keywords">LineageOS for PCs, 版本, 构建, 发布, 更新, 版本类型, microG, Google 应用</string>
+</resources>
