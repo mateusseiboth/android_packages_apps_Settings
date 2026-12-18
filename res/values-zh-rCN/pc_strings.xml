@@ -130,6 +130,10 @@
     <!-- Settings > System > Keyboard -->
     <string name="pc_show_ime_title">显示屏幕键盘</string>
     <string name="pc_show_ime_summary">即使连接了实体键盘，点击文本框时仍弹出屏幕键盘</string>
+    <!-- Settings > System > Touchpad: what three fingers moving left or right do (#351) -->
+    <string name="pc_touchpad_three_finger_swipe_title">三指左右滑动</string>
+    <string name="pc_touchpad_three_finger_swipe_desks">切换桌面</string>
+    <string name="pc_touchpad_three_finger_swipe_back">返回</string>
     <!-- Settings > System -->
     <string name="pc_bootlog_title">启动日志</string>
     <string name="pc_bootlog_summary">开机时显示系统日志。关闭时则显示 LineageOS 启动动画。</string>
@@ -142,6 +146,14 @@
     <!-- System: tablet mode of a PC with a touchscreen, the built-in keyboard and touchpad turn off -->
     <string name="pc_tablet_mode_title">平板模式</string>
     <string name="pc_tablet_mode_summary">关闭内置键盘和触控板，以便游戏显示触控按键。在二合一设备上，将屏幕向后翻转时会自动开启。</string>
+
+    <!-- System: the built-in touchscreen, on or off (a damaged panel can touch by itself) -->
+    <string name="pc_touchscreen_title">触摸屏</string>
+    <string name="pc_touchscreen_summary">使用内置触摸屏。如果屏幕出现误触，请关闭此项。</string>
+
+    <!-- System: the built-in touchpad turns off while an external mouse is connected -->
+    <string name="pc_touchpad_off_with_mouse_title">连接鼠标时禁用触控板</string>
+    <string name="pc_touchpad_off_with_mouse_summary">断开鼠标连接后，触控板将自动恢复。</string>
 
     <!-- System: look of the mouse pointer -->
     <string name="pc_pointer_style_title">鼠标指针样式</string>
@@ -286,4 +298,7 @@
     <string name="pc_version_edition_gapps">Google 应用</string>
     <string name="pc_version_copied">已复制</string>
     <string name="pc_version_keywords">LineageOS for PCs, 版本, 构建, 发布, 更新, 版本类型, microG, Google 应用</string>
+
+    <!-- An Ethernet port in Internet: its state, then its name (eth0). -->
+    <string name="pc_ethernet_port_summary"><xliff:g id="state">%1$s</xliff:g>，<xliff:g id="port">%2$s</xliff:g></string>
 </resources>
