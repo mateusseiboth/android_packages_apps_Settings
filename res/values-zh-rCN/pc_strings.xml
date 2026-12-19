@@ -286,4 +286,9 @@
     <string name="pc_version_edition_gapps">Google 应用</string>
     <string name="pc_version_copied">已复制</string>
     <string name="pc_version_keywords">LineageOS for PCs, 版本, 构建, 发布, 更新, 版本类型, microG, Google 应用</string>
+    <string name="pc_startup_sound_title">启动提示音</string>
+    <string name="pc_startup_sound_summary">电脑启动完成时播放提示音。</string>
+    <string name="pc_startup_sound_screen_reader">使用屏幕阅读器时</string>
+    <string name="pc_startup_sound_always">始终</string>
+    <string name="pc_startup_sound_never">从不</string>
 </resources>

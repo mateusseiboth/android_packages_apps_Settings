@@ -170,6 +170,15 @@
             settings:searchable="true"
             settings:controller="com.android.settings.accessibility.AudioDescriptionPreferenceController"/>
 
+        <ListPreference
+            android:key="pc_startup_sound"
+            android:persistent="false"
+            android:icon="@drawable/ic_volume_up_24dp"
+            android:title="@string/pc_startup_sound_title"
+            android:dialogTitle="@string/pc_startup_sound_title"
+            settings:searchable="true"
+            settings:controller="com.android.settings.accessibility.PcStartupSoundPreferenceController"/>
+
         <Preference
             android:fragment="com.android.settings.accessibility.FlashNotificationsPreferenceFragment"
             android:key="flash_notifications_preference_accessibility"

@@ -279,4 +279,9 @@
     <string name="pc_version_copied">Copiado</string>
     <string name="pc_version_keywords">LineageOS for PCs, versão, compilação, atualização, edição, microG, apps do Google</string>
     <string name="pc_ethernet_port_summary"><xliff:g id="state">%1$s</xliff:g>, <xliff:g id="port">%2$s</xliff:g></string>
+    <string name="pc_startup_sound_title">Som ao iniciar</string>
+    <string name="pc_startup_sound_summary">Toca um som quando o PC termina de iniciar.</string>
+    <string name="pc_startup_sound_screen_reader">Com leitor de tela</string>
+    <string name="pc_startup_sound_always">Sempre</string>
+    <string name="pc_startup_sound_never">Nunca</string>
 </resources>
