@@ -17,10 +17,14 @@
 package com.android.settings.system.root
 
 import android.content.Context
+import android.os.SystemProperties
 import com.android.settings.core.BasePreferenceController
 import com.android.settingslib.development.DevelopmentSettingsEnabler
 
-/** The Root access entry in System: only with Developer options on, and only where the root manager is installed. */
+/**
+ * The Root access entry in System: only with Developer options on, only where the root manager is installed, and not
+ * on a start with KernelSU (pc-init sets ro.pc.ksu), whose own manager grants root then.
+ */
 class RootAccessPreferenceController(context: Context, preferenceKey: String) :
     BasePreferenceController(context, preferenceKey) {
 
@@ -28,5 +32,13 @@ class RootAccessPreferenceController(context: Context, preferenceKey: String) :
         if (isRootReachable()) AVAILABLE else CONDITIONALLY_UNAVAILABLE
 
     private fun isRootReachable() =
-        DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(mContext) && PcRootClient(mContext).isInstalled()
+        !isKernelSuRunning() &&
+            DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(mContext) &&
+            PcRootClient(mContext).isInstalled()
+
+    private fun isKernelSuRunning() = SystemProperties.getBoolean(PROP_KSU, false)
+
+    private companion object {
+        const val PROP_KSU = "ro.pc.ksu"
+    }
 }
