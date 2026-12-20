@@ -23,4 +23,7 @@
     <string name="pc_mobile_mode_remove">移除</string>
     <string name="pc_mobile_mode_extra_summary">点击移除</string>
     <string name="pc_mobile_mode_apps_restart">更改将在应用重启后生效，现已将其关闭。</string>
+    <string name="pc_mobile_mode_arm_title">显示为 ARM 处理器的应用</string>
+    <string name="pc_mobile_mode_arm_summary">适用于拒绝在电脑上运行的游戏。如果应用无法打开，请在此处移除。</string>
+    <string name="pc_mobile_mode_arm_inactive">此应用识别为本电脑时无效</string>
 </resources>

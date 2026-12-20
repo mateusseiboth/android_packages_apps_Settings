@@ -46,4 +46,9 @@
         android:key="pc_mobile_mode_apps"
         android:title="@string/pc_mobile_mode_apps_title" />
 
+    <!-- Apps that also see an ARM processor (#455); filled by MobileModeFragment. -->
+    <PreferenceCategory
+        android:key="pc_mobile_mode_arm_apps"
+        android:title="@string/pc_mobile_mode_arm_title" />
+
 </PreferenceScreen>

@@ -23,4 +23,7 @@
     <string name="pc_mobile_mode_remove">Remove</string>
     <string name="pc_mobile_mode_extra_summary">Tap to remove</string>
     <string name="pc_mobile_mode_apps_restart">Changes apply when the apps restart. They are closed now.</string>
+    <string name="pc_mobile_mode_arm_title">Apps that see an ARM processor</string>
+    <string name="pc_mobile_mode_arm_summary">For games that refuse to run on a PC. If an app stops opening, remove it here.</string>
+    <string name="pc_mobile_mode_arm_inactive">No effect while this app sees this PC</string>
 </resources>

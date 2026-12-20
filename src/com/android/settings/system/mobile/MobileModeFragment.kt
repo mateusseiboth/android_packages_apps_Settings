@@ -38,8 +38,8 @@ import com.android.settingslib.search.SearchIndexable
 /**
  * Settings > System > Device for Play Store: the switch of the mobile mode, the device list, the
  * mode ("Selected apps" or "All apps") and its list: the apps that get the device, or the ones
- * that keep this PC. Every change goes through [MobileModeController], which also restarts the
- * apps that change side.
+ * that keep this PC. Below, the apps that also see an ARM processor. Every change goes through
+ * [MobileModeController], which also restarts the apps that change side.
  */
 @SearchIndexable
 class MobileModeFragment : DashboardFragment() {
@@ -52,6 +52,8 @@ class MobileModeFragment : DashboardFragment() {
 
     private val appList: AppList
         get() = appLists.getValue(controller.isAllApps)
+
+    private val armApps by lazy { ArmApps() }
 
     // A LineageOS for PCs page: no metrics category of its own.
     override fun getMetricsCategory(): Int = SettingsEnums.PAGE_UNKNOWN
@@ -86,6 +88,11 @@ class MobileModeFragment : DashboardFragment() {
         drawApps()
     }
 
+    private fun drawApps() {
+        drawList(KEY_APPS, appList)
+        drawList(KEY_ARM_APPS, armApps)
+    }
+
     private fun drawSwitch() {
         findPreference<SwitchPreferenceCompat>(KEY_SWITCH)?.isChecked = controller.isEnabled
     }
@@ -111,14 +118,19 @@ class MobileModeFragment : DashboardFragment() {
         list.value = profiles.firstOrNull { it.id == controller.profileId }?.id ?: ""
     }
 
-    private fun drawApps() {
-        val category = findPreference<PreferenceCategory>(KEY_APPS) ?: return
-        val list = appList
+    private fun drawList(key: String, list: PackageList) {
+        val category = findPreference<PreferenceCategory>(key) ?: return
         category.removeAll()
         category.setTitle(list.title)
+        list.note?.let { category.addPreference(buildNoteRow(it)) }
         list.fixedRows().forEach { category.addPreference(buildFixedRow(it, list.fixedSummary)) }
-        list.read().forEach { category.addPreference(buildExtraRow(it)) }
-        category.addPreference(buildAddRow())
+        list.read().forEach { category.addPreference(buildExtraRow(it, list)) }
+        category.addPreference(buildAddRow(list))
+    }
+
+    private fun buildNoteRow(summary: Int) = Preference(requireContext()).apply {
+        setSummary(summary)
+        isSelectable = false
     }
 
     private fun buildFixedRow(label: String, summary: Int) = Preference(requireContext()).apply {
@@ -127,51 +139,50 @@ class MobileModeFragment : DashboardFragment() {
         isSelectable = false
     }
 
-    private fun buildExtraRow(pkg: String) = Preference(requireContext()).apply {
+    private fun buildExtraRow(pkg: String, list: PackageList) = Preference(requireContext()).apply {
         title = labelOf(pkg)
-        setSummary(R.string.pc_mobile_mode_extra_summary)
+        setSummary(list.rowSummary(pkg))
         setOnPreferenceClickListener {
-            confirmRemove(pkg)
+            confirmRemove(pkg, list)
             true
         }
     }
 
-    private fun buildAddRow() = Preference(requireContext()).apply {
+    private fun buildAddRow(list: PackageList) = Preference(requireContext()).apply {
         setTitle(R.string.pc_mobile_mode_add_app)
         setOnPreferenceClickListener {
-            pickApp()
+            pickApp(list)
             true
         }
     }
 
-    private fun confirmRemove(pkg: String) {
+    private fun confirmRemove(pkg: String, list: PackageList) {
         AlertDialog.Builder(requireContext())
             .setTitle(getString(R.string.pc_mobile_mode_remove_title, labelOf(pkg)))
-            .setPositiveButton(R.string.pc_mobile_mode_remove) { _, _ -> saveApps(appList.read() - pkg) }
+            .setPositiveButton(R.string.pc_mobile_mode_remove) { _, _ -> saveApps(list, list.read() - pkg) }
             .setNegativeButton(android.R.string.cancel, null)
             .show()
     }
 
-    private fun pickApp() {
-        val choices = listInstalledApps()
+    private fun pickApp(list: PackageList) {
+        val choices = listInstalledApps(list)
         AlertDialog.Builder(requireContext())
             .setTitle(R.string.pc_mobile_mode_add_app_title)
             .setItems(choices.map { it.second }.toTypedArray()) { _, index ->
-                saveApps(appList.read() + choices[index].first)
+                saveApps(list, list.read() + choices[index].first)
             }
             .setNegativeButton(android.R.string.cancel, null)
             .show()
     }
 
-    private fun saveApps(packages: Set<String>) {
-        appList.save(packages.toCollection(LinkedHashSet()))
+    private fun saveApps(list: PackageList, packages: Set<String>) {
+        list.save(packages.toCollection(LinkedHashSet()))
         Toast.makeText(requireContext(), R.string.pc_mobile_mode_apps_restart, Toast.LENGTH_SHORT).show()
         drawApps()
     }
 
-    // Apps with a launcher entry that the current list can take and does not have yet, by name.
-    private fun listInstalledApps(): List<Pair<String, String>> {
-        val list = appList
+    // Apps with a launcher entry that the list can take and does not have yet, by name.
+    private fun listInstalledApps(list: PackageList): List<Pair<String, String>> {
         val taken = MobileMode.DEFAULT_PACKAGES + list.read()
         val pm = requireContext().packageManager
         val launcher = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
@@ -190,21 +201,32 @@ class MobileModeFragment : DashboardFragment() {
         pkg
     }
 
-    /** What the list under the mode shows and saves. */
-    private interface AppList {
-        val mode: String
-        val modeSummary: Int
+    /** What one list of apps on this screen shows and saves. */
+    private interface PackageList {
         val title: Int
         val fixedSummary: Int
 
+        /** Text shown above the rows, or null. */
+        val note: Int?
+            get() = null
+
         /** Rows that cannot be removed, by name. */
         fun fixedRows(): List<String>
+
+        /** Summary of the row of an app the user added. */
+        fun rowSummary(pkg: String): Int = R.string.pc_mobile_mode_extra_summary
 
         fun read(): Set<String>
 
         fun save(packages: Set<String>)
 
         fun canAdd(app: ApplicationInfo): Boolean
+    }
+
+    /** The list under the mode. */
+    private interface AppList : PackageList {
+        val mode: String
+        val modeSummary: Int
     }
 
     /** "Selected apps": Play Store and the apps the user adds get the device. */
@@ -244,6 +266,37 @@ class MobileModeFragment : DashboardFragment() {
         override fun canAdd(app: ApplicationInfo) = (app.flags and ApplicationInfo.FLAG_SYSTEM) == 0
     }
 
+    /**
+     * Apps that also see an ARM processor (games that refuse a PC processor). Only the apps that
+     * get the device can be added; a listed app that no longer gets it says so.
+     */
+    private inner class ArmApps : PackageList {
+        override val title = R.string.pc_mobile_mode_arm_title
+        override val fixedSummary = R.string.pc_mobile_mode_extra_summary
+        override val note = R.string.pc_mobile_mode_arm_summary
+
+        override fun fixedRows() = emptyList<String>()
+
+        override fun rowSummary(pkg: String) =
+            if (isTarget(pkg)) R.string.pc_mobile_mode_extra_summary
+            else R.string.pc_mobile_mode_arm_inactive
+
+        override fun read(): Set<String> = controller.armAbiPackages
+
+        override fun save(packages: Set<String>) = controller.setArmAbiPackages(packages)
+
+        override fun canAdd(app: ApplicationInfo) = isTarget(app)
+
+        private fun isTarget(pkg: String): Boolean = try {
+            isTarget(requireContext().packageManager.getApplicationInfo(pkg, 0))
+        } catch (e: PackageManager.NameNotFoundException) {
+            false
+        }
+
+        private fun isTarget(app: ApplicationInfo): Boolean = controller.isTarget(
+            app.packageName, (app.flags and ApplicationInfo.FLAG_SYSTEM) != 0)
+    }
+
     companion object {
         private const val TAG = "MobileModeFragment"
         private const val KEY_SWITCH = "pc_mobile_mode_switch"
@@ -252,6 +305,7 @@ class MobileModeFragment : DashboardFragment() {
         private const val MODE_ALL = "all"
         private const val KEY_PROFILE = "pc_mobile_mode_profile"
         private const val KEY_APPS = "pc_mobile_mode_apps"
+        private const val KEY_ARM_APPS = "pc_mobile_mode_arm_apps"
 
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER: BaseSearchIndexProvider =
