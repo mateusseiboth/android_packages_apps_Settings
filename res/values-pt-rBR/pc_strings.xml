@@ -202,6 +202,7 @@
     <string name="pc_shortcuts_same">Este já é o atalho.</string>
     <string name="pc_shortcuts_need_modifier">Use Ctrl, Alt ou Win com uma tecla.</string>
     <string name="pc_shortcuts_reserved">%1$s é reservado pelo sistema. Tente outro.</string>
+    <string name="pc_shortcuts_linux_app">%1$s é usado por um atalho de app Linux. Tente outro.</string>
     <string name="pc_shortcuts_in_use">%1$s é usado por \"%2$s\".</string>
     <string name="pc_shortcuts_replace_title">Substituir atalho?</string>
     <string name="pc_shortcuts_replace_message">%1$s é usado por \"%2$s\". Ele passa para \"%3$s\".</string>

@@ -220,6 +220,7 @@
     <string name="pc_shortcuts_same">这已经是当前快捷键。</string>
     <string name="pc_shortcuts_need_modifier">请搭配 Ctrl、Alt 或 Win 与其他按键组合。</string>
     <string name="pc_shortcuts_reserved">%1$s 为系统保留快捷键，请尝试其他组合。</string>
+    <string name="pc_shortcuts_linux_app">%1$s 已被 Linux 应用的快捷键使用，请尝试其他组合。</string>
     <string name="pc_shortcuts_in_use">%1$s 已被“%2$s”使用。</string>
     <string name="pc_shortcuts_replace_title">要替换快捷键吗？</string>
     <string name="pc_shortcuts_replace_message">%1$s 正用于“%2$s”，将会改分配给“%3$s”。</string>
