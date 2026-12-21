@@ -205,6 +205,7 @@ class PcKeyboardShortcutsFragment : SettingsPreferenceFragment() {
         data object Same : Check
         data object NeedsModifier : Check
         data object Reserved : Check
+        data object LinuxApp : Check
         data class InUse(val other: PcShortcutAction) : Check
     }
 
@@ -215,6 +216,9 @@ class PcKeyboardShortcutsFragment : SettingsPreferenceFragment() {
         val type = gesture.action.keyGestureType()
         return when (type) {
             KeyGestureEvent.KEY_GESTURE_TYPE_SYSTEM_RESERVED -> Check.Reserved
+            // Held by a running Linux app through the GlobalShortcuts portal, only while it runs:
+            // it is not an action of this page and cannot be replaced from here (#480).
+            KeyGestureEvent.KEY_GESTURE_TYPE_PC_LINUX_SHORTCUT -> Check.LinuxApp
             row.action.type -> Check.Same
             else -> Check.InUse(PcShortcuts.actionOf(type))
         }
@@ -296,6 +300,7 @@ class PcKeyboardShortcutsFragment : SettingsPreferenceFragment() {
             Check.Same -> getString(R.string.pc_shortcuts_same)
             Check.NeedsModifier -> getString(R.string.pc_shortcuts_need_modifier)
             Check.Reserved -> getString(R.string.pc_shortcuts_reserved, label(combo))
+            Check.LinuxApp -> getString(R.string.pc_shortcuts_linux_app, label(combo))
             is Check.InUse ->
                 getString(
                     R.string.pc_shortcuts_in_use,
@@ -425,11 +430,15 @@ class PcKeyboardShortcutsFragment : SettingsPreferenceFragment() {
             )
         val ENTER_KEYS = setOf(KeyEvent.KEYCODE_ENTER, KeyEvent.KEYCODE_NUMPAD_ENTER)
 
-        /** Not actions of this page: freed keys, and app shortcuts from the shortcuts list. */
+        /**
+         * Not actions of this page: freed keys, app shortcuts from the shortcuts list, and the
+         * shortcuts Linux apps hold while they run (#480).
+         */
         val HIDDEN_TYPES =
             setOf(
                 KeyGestureEvent.KEY_GESTURE_TYPE_PC_DISABLED,
                 KeyGestureEvent.KEY_GESTURE_TYPE_LAUNCH_APPLICATION,
+                KeyGestureEvent.KEY_GESTURE_TYPE_PC_LINUX_SHORTCUT,
             )
 
         /** Without modifiers these keys work the dialog: Esc and Back cancel, Tab moves, Enter saves. */

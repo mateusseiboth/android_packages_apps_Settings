@@ -233,6 +233,7 @@
     <string name="pc_shortcuts_same">This is already the shortcut.</string>
     <string name="pc_shortcuts_need_modifier">Use Ctrl, Alt or Win with a key.</string>
     <string name="pc_shortcuts_reserved">%1$s is reserved by the system. Try another one.</string>
+    <string name="pc_shortcuts_linux_app">%1$s is used by a Linux app\'s shortcut. Try another one.</string>
     <string name="pc_shortcuts_in_use">%1$s is used by \"%2$s\".</string>
     <string name="pc_shortcuts_replace_title">Replace shortcut?</string>
     <string name="pc_shortcuts_replace_message">%1$s is used by \"%2$s\". It will be moved to \"%3$s\".</string>
