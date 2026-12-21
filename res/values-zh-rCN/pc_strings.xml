@@ -34,6 +34,8 @@
     <string name="pc_nav_buttons_left">左侧</string>
     <string name="pc_separate_shade_title">分离面板</string>
     <string name="pc_separate_shade_summary">通过各自按钮分别打开通知面板和快捷设置面板。适用于单栏和经典布局。</string>
+    <string name="pc_heads_up_follow_bar_title">通知跟随任务栏</string>
+    <string name="pc_heads_up_follow_bar_summary">在屏幕底部的任务栏上方显示新通知。</string>
     <string name="pc_bar_hide_button_title">隐藏按钮</string>
     <string name="pc_bar_hide_button_summary">在返回、主页和概览按钮旁添加用于隐藏任务栏的按钮。</string>
     <string name="pc_taskbar_autohide_title">自动隐藏任务栏</string>
