@@ -29,6 +29,7 @@
     <string name="pc_adblock_domain_hint">example.com</string>
     <string name="pc_adblock_unavailable">广告拦截服务无响应，请重试。</string>
 
+    <string name="pc_kernelsu_summary">为你在 KernelSU 管理器中允许的应用提供 Root 权限。更改在重启后生效。</string>
     <string name="pc_root_title">Root 权限</string>
     <string name="pc_root_summary">允许你授权的应用以 root 身份运行命令</string>
     <string name="pc_root_switch_title">允许 root 权限</string>

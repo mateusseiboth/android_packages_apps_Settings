@@ -29,6 +29,8 @@
     <string name="pc_adblock_domain_hint">example.com</string>
     <string name="pc_adblock_unavailable">Ad blocking is not responding. Try again.</string>
 
+    <string name="pc_kernelsu_title" translatable="false">KernelSU</string>
+    <string name="pc_kernelsu_summary">Root for the apps you allow in the KernelSU manager. Changes take effect after a restart.</string>
     <string name="pc_root_title">Root access</string>
     <string name="pc_root_summary">Let apps you allow run commands as root</string>
     <string name="pc_root_switch_title">Allow root access</string>
