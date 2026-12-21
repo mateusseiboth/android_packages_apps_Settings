@@ -20,6 +20,8 @@
     <string name="pc_bar_floating_summary">Keep the Single bar and the dock above the screen edge. Off puts them on the edge.</string>
     <string name="pc_bar_attach_title">Attach to the edge when a window is maximized</string>
     <string name="pc_bar_attach_summary">The floating bar sits on the edge while the focused window is maximized.</string>
+    <!-- Picks the display that the taskbar size, pinned apps and auto hide apply to. -->
+    <string name="pc_taskbar_display_title">Options for display</string>
     <string name="pc_taskbar_size_title">Taskbar size</string>
     <!-- The ids keep the stored levels: normal is 0 (1x), large is 1 (1.25x), larger is 2 (1.5x). -->
     <string name="pc_taskbar_size_normal">Small</string>

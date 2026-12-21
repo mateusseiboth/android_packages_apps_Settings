@@ -53,6 +53,13 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcBarAttachPreferenceController" />
 
+        <!-- The display the size, the pinned apps and the auto hide below apply to (#486). -->
+        <ListPreference
+            android:key="pc_taskbar_display"
+            android:title="@string/pc_taskbar_display_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcTaskbarDisplayPreferenceController" />
+
         <ListPreference
             android:key="pc_taskbar_size"
             android:title="@string/pc_taskbar_size_title"
@@ -64,6 +71,13 @@
             android:title="@string/pc_taskbar_pinned_limit_title"
             android:persistent="false"
             settings:controller="com.android.settings.system.PcTaskbarPinnedLimitPreferenceController" />
+
+        <SwitchPreferenceCompat
+            android:key="pc_taskbar_autohide"
+            android:title="@string/pc_taskbar_autohide_title"
+            android:summary="@string/pc_taskbar_autohide_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcTaskbarAutoHidePreferenceController" />
 
         <ListPreference
             android:key="pc_nav_buttons_side"
@@ -91,13 +105,6 @@
             android:summary="@string/pc_heads_up_follow_bar_summary"
             android:persistent="false"
             settings:controller="com.android.settings.system.PcHeadsUpFollowBarPreferenceController" />
-
-        <SwitchPreferenceCompat
-            android:key="pc_taskbar_autohide"
-            android:title="@string/pc_taskbar_autohide_title"
-            android:summary="@string/pc_taskbar_autohide_summary"
-            android:persistent="false"
-            settings:controller="com.android.settings.system.PcTaskbarAutoHidePreferenceController" />
 
         <SwitchPreferenceCompat
             android:key="pc_top_bar_autohide"

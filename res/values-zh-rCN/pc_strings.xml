@@ -18,6 +18,7 @@
     <string name="pc_bar_floating_summary">使单栏和程序坞悬停于屏幕边缘上方。关闭后贴合屏幕边缘。</string>
     <string name="pc_bar_attach_title">窗口最大化时贴合边缘</string>
     <string name="pc_bar_attach_summary">当前焦点窗口最大化时，悬浮栏将贴合到屏幕边缘。</string>
+    <string name="pc_taskbar_display_title">显示屏选项</string>
     <string name="pc_taskbar_size_title">任务栏大小</string>
     <!-- The ids keep the stored levels: normal is 0 (1x), large is 1 (1.25x), larger is 2 (1.5x). -->
     <string name="pc_taskbar_size_normal">小</string>

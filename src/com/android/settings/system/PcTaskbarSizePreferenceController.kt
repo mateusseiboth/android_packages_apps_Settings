@@ -17,7 +17,6 @@
 package com.android.settings.system
 
 import android.content.Context
-import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.system.power.PowerListPreferenceController
 
@@ -25,20 +24,23 @@ import com.android.settings.system.power.PowerListPreferenceController
  * The size of the PC's taskbar (Settings.Secure pc_taskbar_size, 0 when unset): small (1x), medium
  * (1.25x) or large (1.5x) (#346). The bar, its buttons, its icons and the status area grow
  * together, and the space apps leave for it follows. The launcher's taskbar follows it live,
- * SystemUI restarts its interface (#248).
+ * SystemUI restarts its interface (#248). Each display keeps its own: the one chosen on the page
+ * (PcTaskbarDisplays, #486).
  */
 class PcTaskbarSizePreferenceController(context: Context, preferenceKey: String) :
-    PowerListPreferenceController(context, preferenceKey) {
+    PowerListPreferenceController(context, preferenceKey), PcTaskbarDisplayOption {
+
+    override var displaySuffix = PcTaskbarDisplays.BUILT_IN
 
     override fun getAvailabilityStatus(): Int = AVAILABLE
 
     override fun choices(): Map<String, Int> = CHOICES
 
     override fun readValue(): String =
-        Settings.Secure.getInt(mContext.contentResolver, SETTING, 0).toString()
+        PcTaskbarDisplays.readInt(mContext, SETTING, displaySuffix, 0).toString()
 
     override fun writeValue(value: String): Boolean =
-        Settings.Secure.putInt(mContext.contentResolver, SETTING, value.toInt())
+        PcTaskbarDisplays.putInt(mContext, SETTING, displaySuffix, value.toInt())
 
     override fun isSliceable(): Boolean = false
 
@@ -59,20 +61,22 @@ class PcTaskbarSizePreferenceController(context: Context, preferenceKey: String)
  * How many pinned apps the PC's taskbar shows before the rest go into its folder (Settings.Secure
  * pc_taskbar_pinned_limit, 10 when unset): 10, 15, 20, or Automatic (0), as many as fit beside the
  * bar's buttons and status area (#357). The launcher's taskbar follows it live; its PcBar keeps the
- * same values.
+ * same values. Each display keeps its own: the one chosen on the page (PcTaskbarDisplays, #486).
  */
 class PcTaskbarPinnedLimitPreferenceController(context: Context, preferenceKey: String) :
-    PowerListPreferenceController(context, preferenceKey) {
+    PowerListPreferenceController(context, preferenceKey), PcTaskbarDisplayOption {
+
+    override var displaySuffix = PcTaskbarDisplays.BUILT_IN
 
     override fun getAvailabilityStatus(): Int = AVAILABLE
 
     override fun choices(): Map<String, Int> = CHOICES
 
     override fun readValue(): String =
-        Settings.Secure.getInt(mContext.contentResolver, SETTING, DEFAULT_LIMIT).toString()
+        PcTaskbarDisplays.readInt(mContext, SETTING, displaySuffix, DEFAULT_LIMIT).toString()
 
     override fun writeValue(value: String): Boolean =
-        Settings.Secure.putInt(mContext.contentResolver, SETTING, value.toInt())
+        PcTaskbarDisplays.putInt(mContext, SETTING, displaySuffix, value.toInt())
 
     override fun isSliceable(): Boolean = false
 
