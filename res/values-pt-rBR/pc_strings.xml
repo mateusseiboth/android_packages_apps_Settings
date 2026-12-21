@@ -30,6 +30,8 @@
     <string name="pc_nav_buttons_left">Esquerda</string>
     <string name="pc_separate_shade_title">Painéis separados</string>
     <string name="pc_separate_shade_summary">Abre as notificações e os ajustes rápidos em painéis próprios, cada um no seu botão. Vale para a barra única e o layout clássico.</string>
+    <string name="pc_heads_up_follow_bar_title">Notificações seguem a barra de tarefas</string>
+    <string name="pc_heads_up_follow_bar_summary">Mostra as notificações novas acima da barra, na parte de baixo da tela.</string>
     <string name="pc_bar_hide_button_title">Botão de ocultar</string>
     <string name="pc_bar_hide_button_summary">Adiciona um botão ao lado de Voltar, Início e Visão geral que oculta a barra de tarefas.</string>
     <string name="pc_taskbar_autohide_title">Ocultar a barra de tarefas automaticamente</string>

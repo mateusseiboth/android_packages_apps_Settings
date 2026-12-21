@@ -36,6 +36,8 @@
     <string name="pc_nav_buttons_left">Left</string>
     <string name="pc_separate_shade_title">Separate panels</string>
     <string name="pc_separate_shade_summary">Open notifications and quick settings in their own panels, each from its own button. For the single bar and the classic layout.</string>
+    <string name="pc_heads_up_follow_bar_title">Notifications follow the taskbar</string>
+    <string name="pc_heads_up_follow_bar_summary">Show new notifications above the bar, at the bottom of the screen.</string>
     <string name="pc_bar_hide_button_title">Hide button</string>
     <string name="pc_bar_hide_button_summary">Add a button next to Back, Home and Overview that hides the taskbar.</string>
     <string name="pc_taskbar_autohide_title">Auto hide the taskbar</string>
