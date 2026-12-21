@@ -55,12 +55,25 @@ abstract class PcBarAutoHidePreferenceController(
 /**
  * The taskbar's auto hide (Settings.Secure pc_taskbar_autohide). In the single bar and its classic
  * layout the taskbar holds the status contents too, and the whole bar hides. The taskbar's hide
- * button writes the same setting.
+ * button writes the same setting. Each display keeps its own: the one chosen on the page
+ * (PcTaskbarDisplays, #486).
  */
 class PcTaskbarAutoHidePreferenceController(context: Context, preferenceKey: String) :
-    PcBarAutoHidePreferenceController(context, preferenceKey, "pc_taskbar_autohide") {
+    PcBarAutoHidePreferenceController(context, preferenceKey, SETTING), PcTaskbarDisplayOption {
+
+    override var displaySuffix = PcTaskbarDisplays.BUILT_IN
 
     override fun getAvailabilityStatus(): Int = AVAILABLE
+
+    override fun isChecked(): Boolean =
+        PcTaskbarDisplays.readInt(mContext, SETTING, displaySuffix, 0) != 0
+
+    override fun setChecked(isChecked: Boolean): Boolean =
+        PcTaskbarDisplays.putInt(mContext, SETTING, displaySuffix, if (isChecked) 1 else 0)
+
+    private companion object {
+        const val SETTING = "pc_taskbar_autohide"
+    }
 }
 
 /**

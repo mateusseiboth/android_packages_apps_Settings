@@ -16,6 +16,7 @@
     <string name="pc_bar_floating_summary">Mantém a barra única e o dock acima da borda da tela. Desligado, ficam na borda.</string>
     <string name="pc_bar_attach_title">Encostar na borda com janela maximizada</string>
     <string name="pc_bar_attach_summary">A barra flutuante encosta na borda enquanto a janela em foco está maximizada.</string>
+    <string name="pc_taskbar_display_title">Opções da tela</string>
     <string name="pc_taskbar_size_title">Tamanho da barra de tarefas</string>
     <string name="pc_taskbar_size_normal">Pequeno</string>
     <string name="pc_taskbar_size_large">Médio</string>
