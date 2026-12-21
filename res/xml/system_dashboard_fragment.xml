@@ -204,6 +204,14 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcAllowOldAppsPreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_kernelsu"
+            android:title="@string/pc_kernelsu_title"
+            android:summary="@string/pc_kernelsu_summary"
+            android:icon="@drawable/ic_settings_root"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.root.KernelSuPreferenceController" />
+
         <Preference
             android:key="pc_root_access"
             android:title="@string/pc_root_title"

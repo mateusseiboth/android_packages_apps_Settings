@@ -29,6 +29,7 @@
     <string name="pc_adblock_domain_hint">exemplo.com</string>
     <string name="pc_adblock_unavailable">O bloqueio de anúncios não respondeu. Tente de novo.</string>
 
+    <string name="pc_kernelsu_summary">Root para os apps que você permitir no gerenciador do KernelSU. A mudança vale depois de reiniciar.</string>
     <string name="pc_root_title">Acesso root</string>
     <string name="pc_root_summary">Deixe os apps que você permitir executar comandos como root</string>
     <string name="pc_root_switch_title">Permitir acesso root</string>
