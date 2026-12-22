@@ -26,4 +26,27 @@
     <string name="pc_mobile_mode_arm_title">Apps que veem um processador ARM</string>
     <string name="pc_mobile_mode_arm_summary">Para jogos que não abrem em PC. Se um app parar de abrir, remova-o daqui.</string>
     <string name="pc_mobile_mode_arm_inactive">Sem efeito enquanto este app vê este PC</string>
+    <string name="pc_mobile_mode_fields_title">Detalhes do aparelho</string>
+    <string name="pc_mobile_mode_fields_note">Um valor errado pode impedir o login no Google. Use Restaurar para desfazer suas mudanças.</string>
+    <string name="pc_mobile_mode_field_brand">Marca</string>
+    <string name="pc_mobile_mode_field_manufacturer">Fabricante</string>
+    <string name="pc_mobile_mode_field_model">Modelo</string>
+    <string name="pc_mobile_mode_field_device">Dispositivo</string>
+    <string name="pc_mobile_mode_field_product">Produto</string>
+    <string name="pc_mobile_mode_field_fingerprint">Fingerprint</string>
+    <string name="pc_mobile_mode_field_build_id">ID da versão</string>
+    <string name="pc_mobile_mode_field_hardware">Hardware</string>
+    <string name="pc_mobile_mode_field_bootloader">Bootloader</string>
+    <string name="pc_mobile_mode_field_security_patch">Patch de segurança</string>
+    <string name="pc_mobile_mode_field_changed">%1$s (alterado)</string>
+    <string name="pc_mobile_mode_reset_title">Restaurar</string>
+    <string name="pc_mobile_mode_reset_summary">Volta aos valores de %1$s</string>
+    <string name="pc_mobile_mode_reset_confirm">Restaurar os detalhes de %1$s?</string>
+    <string name="pc_mobile_mode_error_empty">Digite um valor.</string>
+    <string name="pc_mobile_mode_error_too_long">Use no máximo %1$d caracteres.</string>
+    <string name="pc_mobile_mode_error_name">Use só letras, números, pontos, hífens e sublinhados, sem espaços.</string>
+    <string name="pc_mobile_mode_error_text">Use só letras, números, espaços e símbolos simples, sem acentos.</string>
+    <string name="pc_mobile_mode_error_fingerprint">Use o formato marca/produto/dispositivo:versão/build/número:user/release-keys.</string>
+    <string name="pc_mobile_mode_error_date">Use uma data real, como 2026-09-01.</string>
+    <string name="pc_mobile_mode_error_field">Este detalhe não pode ser alterado.</string>
 </resources>

@@ -26,4 +26,27 @@
     <string name="pc_mobile_mode_arm_title">显示为 ARM 处理器的应用</string>
     <string name="pc_mobile_mode_arm_summary">适用于拒绝在电脑上运行的游戏。如果应用无法打开，请在此处移除。</string>
     <string name="pc_mobile_mode_arm_inactive">此应用识别为本电脑时无效</string>
+    <string name="pc_mobile_mode_fields_title">设备详情</string>
+    <string name="pc_mobile_mode_fields_note">错误的值可能导致无法登录 Google。可用“重置”撤销更改。</string>
+    <string name="pc_mobile_mode_field_brand">品牌</string>
+    <string name="pc_mobile_mode_field_manufacturer">制造商</string>
+    <string name="pc_mobile_mode_field_model">型号</string>
+    <string name="pc_mobile_mode_field_device">设备代号</string>
+    <string name="pc_mobile_mode_field_product">产品名称</string>
+    <string name="pc_mobile_mode_field_fingerprint">版本指纹</string>
+    <string name="pc_mobile_mode_field_build_id">版本 ID</string>
+    <string name="pc_mobile_mode_field_hardware">硬件</string>
+    <string name="pc_mobile_mode_field_bootloader">引导加载程序</string>
+    <string name="pc_mobile_mode_field_security_patch">安全补丁</string>
+    <string name="pc_mobile_mode_field_changed">%1$s（已更改）</string>
+    <string name="pc_mobile_mode_reset_title">重置</string>
+    <string name="pc_mobile_mode_reset_summary">恢复为 %1$s 的值</string>
+    <string name="pc_mobile_mode_reset_confirm">要重置 %1$s 的详情吗？</string>
+    <string name="pc_mobile_mode_error_empty">请输入一个值。</string>
+    <string name="pc_mobile_mode_error_too_long">最多 %1$d 个字符。</string>
+    <string name="pc_mobile_mode_error_name">只能使用字母、数字、点、短横线和下划线，不能有空格。</string>
+    <string name="pc_mobile_mode_error_text">只能使用英文字母、数字、空格和简单符号。</string>
+    <string name="pc_mobile_mode_error_fingerprint">请使用格式：品牌/产品/设备:版本/build/编号:user/release-keys。</string>
+    <string name="pc_mobile_mode_error_date">请输入有效日期，例如 2026-09-01。</string>
+    <string name="pc_mobile_mode_error_field">此项无法更改。</string>
 </resources>

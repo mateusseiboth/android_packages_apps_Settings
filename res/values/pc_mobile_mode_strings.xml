@@ -26,4 +26,27 @@
     <string name="pc_mobile_mode_arm_title">Apps that see an ARM processor</string>
     <string name="pc_mobile_mode_arm_summary">For games that refuse to run on a PC. If an app stops opening, remove it here.</string>
     <string name="pc_mobile_mode_arm_inactive">No effect while this app sees this PC</string>
+    <string name="pc_mobile_mode_fields_title">Device details</string>
+    <string name="pc_mobile_mode_fields_note">A wrong value can stop Google sign-in. Use Reset to undo your changes.</string>
+    <string name="pc_mobile_mode_field_brand">Brand</string>
+    <string name="pc_mobile_mode_field_manufacturer">Manufacturer</string>
+    <string name="pc_mobile_mode_field_model">Model</string>
+    <string name="pc_mobile_mode_field_device">Device</string>
+    <string name="pc_mobile_mode_field_product">Product</string>
+    <string name="pc_mobile_mode_field_fingerprint">Fingerprint</string>
+    <string name="pc_mobile_mode_field_build_id">Build ID</string>
+    <string name="pc_mobile_mode_field_hardware">Hardware</string>
+    <string name="pc_mobile_mode_field_bootloader">Bootloader</string>
+    <string name="pc_mobile_mode_field_security_patch">Security patch</string>
+    <string name="pc_mobile_mode_field_changed">%1$s (changed)</string>
+    <string name="pc_mobile_mode_reset_title">Reset</string>
+    <string name="pc_mobile_mode_reset_summary">Back to the values of %1$s</string>
+    <string name="pc_mobile_mode_reset_confirm">Reset the details of %1$s?</string>
+    <string name="pc_mobile_mode_error_empty">Enter a value.</string>
+    <string name="pc_mobile_mode_error_too_long">Use %1$d characters or fewer.</string>
+    <string name="pc_mobile_mode_error_name">Use only letters, numbers, dots, dashes and underscores, without spaces.</string>
+    <string name="pc_mobile_mode_error_text">Use only letters, numbers, spaces and simple symbols, without accents.</string>
+    <string name="pc_mobile_mode_error_fingerprint">Use the format brand/product/device:version/build/number:user/release-keys.</string>
+    <string name="pc_mobile_mode_error_date">Use a real date, like 2026-09-01.</string>
+    <string name="pc_mobile_mode_error_field">This detail cannot be changed.</string>
 </resources>
