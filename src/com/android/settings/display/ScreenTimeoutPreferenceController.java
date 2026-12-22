@@ -34,6 +34,7 @@ import androidx.annotation.Nullable;
 import androidx.preference.Preference;
 
 import com.android.settings.R;
+import com.android.settings.Utils;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedLockUtilsInternal;
@@ -56,7 +57,9 @@ public class ScreenTimeoutPreferenceController extends BasePreferenceController 
 
     @Override
     public int getAvailabilityStatus() {
-        return AVAILABLE;
+        // LineageOS for PCs: a PC with a battery shows a timeout on battery and one when plugged
+        // in instead (PcScreenTimeoutPreferenceController, #511).
+        return Utils.isBatteryPresent(mContext) ? UNSUPPORTED_ON_DEVICE : AVAILABLE;
     }
 
     @Override

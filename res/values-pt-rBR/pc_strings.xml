@@ -172,6 +172,9 @@
     <string name="pc_external_only_summary">Desliga a tela integrada. Reinicie com o monitor conectado para aplicar.</string>
     <string name="pc_vrr_title">Taxa de atualização variável</string>
     <string name="pc_vrr_summary">A tela atualiza quando um novo quadro fica pronto, o que deixa os jogos mais fluidos.</string>
+    <!-- Tela: tempo limite da tela na bateria e na tomada, em PCs com bateria (#511) -->
+    <string name="pc_screen_timeout_battery_title">Tempo limite da tela na bateria</string>
+    <string name="pc_screen_timeout_charger_title">Tempo limite da tela na tomada</string>
     <!-- Som: saída bit-perfect para um DAC USB (persist.sys.pc.audio.usb_bitperfect, #317) -->
     <string name="pc_usb_bit_perfect_title">Áudio USB bit-perfect</string>
     <string name="pc_usb_bit_perfect_summary">Envia a música ao DAC USB sem alterar, na taxa de cada faixa. Vale a partir da próxima faixa.</string>

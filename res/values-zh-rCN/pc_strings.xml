@@ -190,6 +190,9 @@
     <string name="pc_external_only_summary">关闭内置屏幕。连接显示器后重启生效。</string>
     <string name="pc_vrr_title">可变刷新率</string>
     <string name="pc_vrr_summary">新画面准备好时屏幕才刷新，让游戏更流畅。</string>
+    <!-- Display: screen timeout on battery and when plugged in, on PCs with a battery (#511) -->
+    <string name="pc_screen_timeout_battery_title">使用电池时自动熄屏</string>
+    <string name="pc_screen_timeout_charger_title">接通电源时自动熄屏</string>
     <!-- Sound: bit-perfect output to a USB DAC (persist.sys.pc.audio.usb_bitperfect, #317) -->
     <string name="pc_usb_bit_perfect_title">USB 音频源码直通（Bit-perfect）</string>
     <string name="pc_usb_bit_perfect_summary">按每首曲目的原始采样率无损直通输出至 USB DAC，从下一首曲目起生效。</string>
