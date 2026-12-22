@@ -258,6 +258,8 @@
     <string name="pc_shortcut_notifications">Notifications</string>
     <string name="pc_shortcut_quick_settings">Quick settings</string>
     <string name="pc_shortcut_clipboard">Clipboard history</string>
+    <string name="pc_shortcut_game_hub">Open Games</string>
+    <string name="pc_shortcut_game_replay">Save the game replay</string>
     <string name="pc_shortcut_lock">Lock the screen</string>
     <string name="pc_shortcut_settings">Open Settings</string>
     <string name="pc_shortcut_assistant">Open the assistant</string>
@@ -306,6 +308,7 @@
     <string name="pc_key_up">Up</string>
     <string name="pc_key_down">Down</string>
     <string name="pc_key_copilot">Copilot key</string>
+    <string name="pc_key_controller_home">Controller Home button</string>
 
     <!-- About device: the release stamp of the OTA and ISO file names and the edition -->
     <string name="pc_version_title">Version</string>

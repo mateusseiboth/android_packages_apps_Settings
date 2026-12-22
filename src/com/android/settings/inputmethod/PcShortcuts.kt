@@ -106,6 +106,8 @@ object PcShortcuts {
                 KeyGestureEvent.KEY_GESTURE_TYPE_TOGGLE_CLIPBOARD_HISTORY,
                 R.string.pc_shortcut_clipboard,
             ),
+            action(KeyGestureEvent.KEY_GESTURE_TYPE_PC_OPEN_GAME_HUB, R.string.pc_shortcut_game_hub),
+            action(KeyGestureEvent.KEY_GESTURE_TYPE_PC_SAVE_REPLAY, R.string.pc_shortcut_game_replay),
             action(KeyGestureEvent.KEY_GESTURE_TYPE_LOCK_SCREEN, R.string.pc_shortcut_lock),
             action(
                 KeyGestureEvent.KEY_GESTURE_TYPE_LAUNCH_SYSTEM_SETTINGS,
@@ -292,6 +294,7 @@ object PcShortcuts {
     private val KEY_NAMES =
         mapOf(
             KeyEvent.KEYCODE_SPACE to R.string.pc_key_space,
+            KeyEvent.KEYCODE_BUTTON_MODE to R.string.pc_key_controller_home,
             KeyEvent.KEYCODE_DPAD_LEFT to R.string.pc_key_left,
             KeyEvent.KEYCODE_DPAD_RIGHT to R.string.pc_key_right,
             KeyEvent.KEYCODE_DPAD_UP to R.string.pc_key_up,

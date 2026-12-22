@@ -246,6 +246,8 @@
     <string name="pc_shortcut_notifications">通知</string>
     <string name="pc_shortcut_quick_settings">快捷设置</string>
     <string name="pc_shortcut_clipboard">剪贴板历史</string>
+    <string name="pc_shortcut_game_hub">打开游戏</string>
+    <string name="pc_shortcut_game_replay">保存游戏回放</string>
     <string name="pc_shortcut_lock">锁定屏幕</string>
     <string name="pc_shortcut_settings">打开设置</string>
     <string name="pc_shortcut_assistant">打开语音助手</string>
@@ -294,6 +296,7 @@
     <string name="pc_key_up">上方向键</string>
     <string name="pc_key_down">下方向键</string>
     <string name="pc_key_copilot">Copilot 键</string>
+    <string name="pc_key_controller_home">手柄主页键</string>
 
     <!-- About device: the release stamp of the OTA and ISO file names and the edition -->
     <string name="pc_version_title">版本</string>
