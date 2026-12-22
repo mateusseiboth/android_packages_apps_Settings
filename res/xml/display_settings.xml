@@ -94,6 +94,19 @@
             android:summary="@string/summary_placeholder"
             android:fragment="com.android.settings.display.ScreenTimeoutSettings"
             settings:controller="com.android.settings.display.ScreenTimeoutPreferenceController"/>
+
+        <!-- LineageOS for PCs: on a PC with a battery, these replace Screen timeout (#511) -->
+        <ListPreference
+            android:key="pc_screen_off_timeout_battery"
+            android:title="@string/pc_screen_timeout_battery_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.display.PcScreenTimeoutPreferenceController"/>
+
+        <ListPreference
+            android:key="pc_screen_off_timeout_charger"
+            android:title="@string/pc_screen_timeout_charger_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.display.PcScreenTimeoutPreferenceController"/>
     </PreferenceCategory>
 
     <PreferenceCategory
