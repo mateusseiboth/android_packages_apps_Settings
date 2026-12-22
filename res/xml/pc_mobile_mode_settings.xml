@@ -35,6 +35,12 @@
         android:persistent="false"
         settings:useSimpleSummaryProvider="true" />
 
+    <!-- The fields of the chosen device, each one editable, and the reset (#511); filled by
+         MobileModeFragment, hidden with "This PC". -->
+    <PreferenceCategory
+        android:key="pc_mobile_mode_fields"
+        android:title="@string/pc_mobile_mode_fields_title" />
+
     <!-- "Selected apps" or "All apps"; the list below follows it (MobileModeFragment). -->
     <ListPreference
         android:key="pc_mobile_mode_apps_mode"

@@ -17,17 +17,21 @@
 package com.android.settings.system.mobile
 
 import android.app.settings.SettingsEnums
+import android.content.DialogInterface
 import android.content.Intent
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.os.Bundle
 import android.view.View
+import android.widget.EditText
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
 import androidx.preference.ListPreference
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.SwitchPreferenceCompat
+import com.android.internal.pc.DeviceProfile
+import com.android.internal.pc.DeviceProfileEdit
 import com.android.internal.pc.MobileMode
 import com.android.internal.pc.MobileModeController
 import com.android.settings.R
@@ -38,7 +42,8 @@ import com.android.settingslib.search.SearchIndexable
 /**
  * Settings > System > Device for Play Store: the switch of the mobile mode, the device list, the
  * mode ("Selected apps" or "All apps") and its list: the apps that get the device, or the ones
- * that keep this PC. Below, the apps that also see an ARM processor. Every change goes through
+ * that keep this PC. Below, the apps that also see an ARM processor. Under the device, its details,
+ * each one editable, and the reset to the shipped values. Every change goes through
  * [MobileModeController], which also restarts the apps that change side.
  */
 @SearchIndexable
@@ -76,6 +81,7 @@ class MobileModeFragment : DashboardFragment() {
         }
         findPreference<ListPreference>(KEY_PROFILE)?.setOnPreferenceChangeListener { _, value ->
             controller.setProfile(value as String)
+            drawFields()
             true
         }
     }
@@ -84,6 +90,7 @@ class MobileModeFragment : DashboardFragment() {
         super.onResume()
         drawSwitch()
         drawProfiles()
+        drawFields()
         drawMode()
         drawApps()
     }
@@ -116,6 +123,80 @@ class MobileModeFragment : DashboardFragment() {
             .toTypedArray()
         list.entryValues = (listOf("") + profiles.map { it.id }).toTypedArray()
         list.value = profiles.firstOrNull { it.id == controller.profileId }?.id ?: ""
+    }
+
+    // The details of the chosen device, each one editable, then the reset. Hidden with "This PC".
+    private fun drawFields() {
+        val category = findPreference<PreferenceCategory>(KEY_FIELDS) ?: return
+        category.removeAll()
+        val ready = controller.readyProfile
+        val fields = DeviceProfileEdit.listFields(ready)
+        category.isVisible = fields.isNotEmpty()
+        if (ready == null || fields.isEmpty()) return
+        val edits = controller.edits
+        category.addPreference(buildNoteRow(R.string.pc_mobile_mode_fields_note))
+        fields.forEach { category.addPreference(buildFieldRow(it, ready, edits)) }
+        category.addPreference(buildResetRow(ready))
+    }
+
+    private fun buildFieldRow(key: String, ready: DeviceProfile, edits: Map<String, String>) =
+        Preference(requireContext()).apply {
+            val value = edits[key] ?: ready.get(key).orEmpty()
+            setTitle(FIELD_LABELS.getValue(key))
+            summary = if (key in edits) getString(R.string.pc_mobile_mode_field_changed, value) else value
+            setOnPreferenceClickListener {
+                editField(key, value)
+                true
+            }
+        }
+
+    // Always enabled while a device is chosen, so a bad value can always be undone.
+    private fun buildResetRow(ready: DeviceProfile) = Preference(requireContext()).apply {
+        setTitle(R.string.pc_mobile_mode_reset_title)
+        summary = getString(R.string.pc_mobile_mode_reset_summary, ready.name)
+        setOnPreferenceClickListener {
+            confirmReset(ready)
+            true
+        }
+    }
+
+    // Save keeps the dialog open until the value is accepted; a refused value is never written.
+    private fun editField(key: String, value: String) {
+        val input = EditText(requireContext()).apply {
+            setSingleLine()
+            setText(value)
+            setSelection(text.length)
+        }
+        val dialog = AlertDialog.Builder(requireContext())
+            .setTitle(FIELD_LABELS.getValue(key))
+            .setView(input)
+            .setPositiveButton(R.string.save, null)
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+        dialog.getButton(DialogInterface.BUTTON_POSITIVE).setOnClickListener {
+            val result = controller.setEdit(key, input.text.toString())
+            if (result != DeviceProfileEdit.VALID) {
+                input.error = errorText(result)
+                return@setOnClickListener
+            }
+            dialog.dismiss()
+            drawFields()
+        }
+    }
+
+    // Only the "too long" text has a placeholder; the others ignore the extra argument.
+    private fun errorText(error: Int): String = getString(
+        ERROR_TEXTS[error] ?: R.string.pc_mobile_mode_error_field, DeviceProfileEdit.MAX_LENGTH)
+
+    private fun confirmReset(ready: DeviceProfile) {
+        AlertDialog.Builder(requireContext())
+            .setTitle(getString(R.string.pc_mobile_mode_reset_confirm, ready.name))
+            .setPositiveButton(R.string.pc_mobile_mode_reset_title) { _, _ ->
+                controller.resetEdits()
+                drawFields()
+            }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
     }
 
     private fun drawList(key: String, list: PackageList) {
@@ -304,6 +385,32 @@ class MobileModeFragment : DashboardFragment() {
         private const val MODE_SELECTED = "selected"
         private const val MODE_ALL = "all"
         private const val KEY_PROFILE = "pc_mobile_mode_profile"
+        private const val KEY_FIELDS = "pc_mobile_mode_fields"
+
+        /** The label of each editable field of a device. */
+        private val FIELD_LABELS = mapOf(
+            DeviceProfileEdit.BRAND to R.string.pc_mobile_mode_field_brand,
+            DeviceProfileEdit.MANUFACTURER to R.string.pc_mobile_mode_field_manufacturer,
+            DeviceProfileEdit.MODEL to R.string.pc_mobile_mode_field_model,
+            DeviceProfileEdit.DEVICE to R.string.pc_mobile_mode_field_device,
+            DeviceProfileEdit.PRODUCT to R.string.pc_mobile_mode_field_product,
+            DeviceProfileEdit.FINGERPRINT to R.string.pc_mobile_mode_field_fingerprint,
+            DeviceProfileEdit.ID to R.string.pc_mobile_mode_field_build_id,
+            DeviceProfileEdit.HARDWARE to R.string.pc_mobile_mode_field_hardware,
+            DeviceProfileEdit.BOOTLOADER to R.string.pc_mobile_mode_field_bootloader,
+            DeviceProfileEdit.SECURITY_PATCH to R.string.pc_mobile_mode_field_security_patch,
+        )
+
+        /** The text shown on the field for each error of DeviceProfileEdit.check. */
+        private val ERROR_TEXTS = mapOf(
+            DeviceProfileEdit.ERROR_EMPTY to R.string.pc_mobile_mode_error_empty,
+            DeviceProfileEdit.ERROR_TOO_LONG to R.string.pc_mobile_mode_error_too_long,
+            DeviceProfileEdit.ERROR_NAME to R.string.pc_mobile_mode_error_name,
+            DeviceProfileEdit.ERROR_TEXT to R.string.pc_mobile_mode_error_text,
+            DeviceProfileEdit.ERROR_FINGERPRINT to R.string.pc_mobile_mode_error_fingerprint,
+            DeviceProfileEdit.ERROR_DATE to R.string.pc_mobile_mode_error_date,
+            DeviceProfileEdit.ERROR_FIELD to R.string.pc_mobile_mode_error_field,
+        )
         private const val KEY_APPS = "pc_mobile_mode_apps"
         private const val KEY_ARM_APPS = "pc_mobile_mode_arm_apps"
 
