@@ -188,6 +188,8 @@
     <string name="pc_refresh_rate_title">刷新率</string>
     <string name="pc_external_only_title">仅使用外接显示器</string>
     <string name="pc_external_only_summary">关闭内置屏幕。连接显示器后重启生效。</string>
+    <string name="pc_vrr_title">可变刷新率</string>
+    <string name="pc_vrr_summary">新画面准备好时屏幕才刷新，让游戏更流畅。</string>
     <!-- Sound: bit-perfect output to a USB DAC (persist.sys.pc.audio.usb_bitperfect, #317) -->
     <string name="pc_usb_bit_perfect_title">USB 音频源码直通（Bit-perfect）</string>
     <string name="pc_usb_bit_perfect_summary">按每首曲目的原始采样率无损直通输出至 USB DAC，从下一首曲目起生效。</string>

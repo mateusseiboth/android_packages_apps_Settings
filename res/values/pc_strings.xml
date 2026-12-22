@@ -200,6 +200,8 @@
     <string name="pc_refresh_rate_title">Refresh rate</string>
     <string name="pc_external_only_title">Use only the external display</string>
     <string name="pc_external_only_summary">Turns the built-in screen off. Restart with the monitor connected to apply.</string>
+    <string name="pc_vrr_title">Variable refresh rate</string>
+    <string name="pc_vrr_summary">The screen refreshes when a new frame is ready, which makes games smoother.</string>
     <!-- Sound: bit-perfect output to a USB DAC (persist.sys.pc.audio.usb_bitperfect, #317) -->
     <string name="pc_usb_bit_perfect_title">Bit-perfect USB audio</string>
     <string name="pc_usb_bit_perfect_summary">Sends music to a USB DAC unchanged, at the rate of each track. Applies from the next track.</string>
