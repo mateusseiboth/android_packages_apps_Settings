@@ -24,8 +24,9 @@ import com.android.settings.core.TogglePreferenceController
 import java.io.File
 
 /**
- * KernelSU in System, on unless turned off: persist.sys.pc.ksu. init (device rootdir/pc-ksu.rc) keeps
- * /metadata/pc-ksu.off while it is off, and pc-init then starts without KernelSU's module from the next start on.
+ * KernelSU in System, off unless turned on: persist.sys.pc.ksu. init (device rootdir/pc-ksu.rc) keeps
+ * /metadata/pc-ksu.on while it is on, and pc-init then loads KernelSU's module from the next start on. Off by
+ * default: loading it killed init on Intel CPUs with IBT (#494).
  * With it off, ro.pc.ksu stays unset and Root access (RootAccessPreferenceController) shows again. Only where the
  * image has the module, and only for an admin: it changes how the whole PC starts.
  */
@@ -35,7 +36,7 @@ class KernelSuPreferenceController(context: Context, preferenceKey: String) :
     override fun getAvailabilityStatus(): Int =
         if (isAdmin() && File(MODULE).exists()) AVAILABLE else UNSUPPORTED_ON_DEVICE
 
-    override fun isChecked(): Boolean = SystemProperties.getBoolean(PROP_ENABLED, true)
+    override fun isChecked(): Boolean = SystemProperties.getBoolean(PROP_ENABLED, false)
 
     override fun setChecked(isChecked: Boolean): Boolean {
         SystemProperties.set(PROP_ENABLED, isChecked.toString())
