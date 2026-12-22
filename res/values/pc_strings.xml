@@ -139,7 +139,7 @@
     <string name="pc_show_ime_summary">Open it in text fields even when a physical keyboard is connected</string>
     <!-- Settings > System > Touchpad: what three fingers moving left or right do (#351) -->
     <string name="pc_touchpad_three_finger_swipe_title">Three-finger swipe left or right</string>
-    <string name="pc_touchpad_three_finger_swipe_desks">Switch desks</string>
+    <string name="pc_touchpad_three_finger_swipe_desks">Go back in apps, switch desks outside them</string>
     <string name="pc_touchpad_three_finger_swipe_back">Go back</string>
     <!-- Settings > System -->
     <string name="pc_bootlog_title">Boot log</string>

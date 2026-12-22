@@ -135,7 +135,7 @@
     <string name="pc_show_ime_summary">即使连接了实体键盘，点击文本框时仍弹出屏幕键盘</string>
     <!-- Settings > System > Touchpad: what three fingers moving left or right do (#351) -->
     <string name="pc_touchpad_three_finger_swipe_title">三指左右滑动</string>
-    <string name="pc_touchpad_three_finger_swipe_desks">切换桌面</string>
+    <string name="pc_touchpad_three_finger_swipe_desks">在应用中返回，在应用外切换桌面</string>
     <string name="pc_touchpad_three_finger_swipe_back">返回</string>
     <!-- Settings > System -->
     <string name="pc_bootlog_title">启动日志</string>
