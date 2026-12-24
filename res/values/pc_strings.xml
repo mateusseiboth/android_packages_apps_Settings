@@ -139,6 +139,10 @@
     <string name="pc_show_ime_summary">Open it in text fields even when a physical keyboard is connected</string>
     <!-- Settings > System > Touchpad: what three fingers moving left or right do (#351) -->
     <string name="pc_touchpad_three_finger_swipe_title">Three-finger swipe left or right</string>
+    <!-- Settings > System > Touchpad: scroll speed, separate from the cursor speed (#534) -->
+    <string name="pc_touchpad_scroll_speed_title">Scroll speed</string>
+    <string name="pc_touchpad_scroll_speed_make_faster_desc">Make scrolling faster</string>
+    <string name="pc_touchpad_scroll_speed_make_slower_desc">Make scrolling slower</string>
     <string name="pc_touchpad_three_finger_swipe_desks">Go back in apps, switch desks outside them</string>
     <string name="pc_touchpad_three_finger_swipe_back">Go back</string>
     <!-- Settings > System -->

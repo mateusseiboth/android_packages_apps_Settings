@@ -91,6 +91,19 @@
         android:selectable="false"
         settings:controller="com.android.settings.inputmethod.TouchpadPointerSpeedPreferenceController"/>
 
+    <!-- PC: scroll speed apart from the cursor speed (#534). -->
+    <com.android.settingslib.widget.SliderPreference
+        android:key="touchpad_scroll_speed"
+        android:title="@string/pc_touchpad_scroll_speed_title"
+        settings:seekBarIncrement="1"
+        android:order="41"
+        settings:iconEnd="@drawable/ic_add_24dp"
+        settings:iconStart="@drawable/ic_remove_24dp"
+        settings:iconEndContentDescription="@string/pc_touchpad_scroll_speed_make_faster_desc"
+        settings:iconStartContentDescription="@string/pc_touchpad_scroll_speed_make_slower_desc"
+        android:selectable="false"
+        settings:controller="com.android.settings.inputmethod.TouchpadScrollSpeedPreferenceController"/>
+
     <Preference
         android:fragment="com.android.settings.inputmethod.PointerTouchpadFragment"
         android:key="pointer_and_touchpad"
