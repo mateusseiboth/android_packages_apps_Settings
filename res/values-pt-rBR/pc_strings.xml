@@ -123,6 +123,10 @@
     <string name="pc_show_ime_summary">Abre nos campos de texto mesmo com um teclado físico conectado</string>
     <!-- Settings > System > Touchpad: what three fingers moving left or right do (#351) -->
     <string name="pc_touchpad_three_finger_swipe_title">Deslizar três dedos para os lados</string>
+    <!-- Settings > System > Touchpad: scroll speed, separate from the cursor speed (#534) -->
+    <string name="pc_touchpad_scroll_speed_title">Velocidade de rolagem</string>
+    <string name="pc_touchpad_scroll_speed_make_faster_desc">Rolar mais rápido</string>
+    <string name="pc_touchpad_scroll_speed_make_slower_desc">Rolar mais devagar</string>
     <string name="pc_touchpad_three_finger_swipe_desks">Voltar nos apps, trocar de área de trabalho fora deles</string>
     <string name="pc_touchpad_three_finger_swipe_back">Voltar</string>
     <!-- Settings > System -->

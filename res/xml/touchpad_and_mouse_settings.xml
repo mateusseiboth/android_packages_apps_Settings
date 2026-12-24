@@ -71,6 +71,14 @@
         android:selectable="false"
         settings:controller="com.android.settings.inputmethod.TouchpadPointerSpeedPreferenceController"/>
 
+    <!-- PC: scroll speed apart from the cursor speed (#534). -->
+    <com.android.settings.widget.SeekBarPreference
+        android:key="touchpad_scroll_speed"
+        android:title="@string/pc_touchpad_scroll_speed_title"
+        android:order="41"
+        android:selectable="false"
+        settings:controller="com.android.settings.inputmethod.TouchpadScrollSpeedPreferenceController"/>
+
     <SwitchPreferenceCompat
         android:key="mouse_reverse_vertical_scrolling"
         android:title="@string/mouse_reverse_vertical_scrolling"
