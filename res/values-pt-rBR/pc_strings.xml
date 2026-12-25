@@ -138,7 +138,9 @@
     <string name="network_manager_summary">Bloqueie apps e limite a banda deles</string>
 
     <string name="pc_tablet_mode_title">Modo tablet</string>
-    <string name="pc_tablet_mode_summary">Desliga o teclado e o touchpad embutidos para os jogos mostrarem os controles de toque. Em um 2 em 1, liga sozinho quando você dobra a tela para trás.</string>
+    <string name="pc_tablet_mode_summary">Desliga o teclado e o touchpad embutidos para os jogos mostrarem os controles de toque.</string>
+    <string name="pc_tablet_mode_auto_title">Modo tablet ao dobrar</string>
+    <string name="pc_tablet_mode_auto_summary">Em um 2 em 1, liga o modo tablet quando você dobra a tela para trás e desliga quando desdobra.</string>
 
     <string name="pc_touchscreen_title">Tela touch</string>
     <string name="pc_touchscreen_summary">Usa a tela touch embutida. Desligue se a tela reagir a toques que você não fez.</string>
