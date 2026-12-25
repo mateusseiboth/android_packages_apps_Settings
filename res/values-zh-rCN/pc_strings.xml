@@ -148,7 +148,9 @@
 
     <!-- System: tablet mode of a PC with a touchscreen, the built-in keyboard and touchpad turn off -->
     <string name="pc_tablet_mode_title">平板模式</string>
-    <string name="pc_tablet_mode_summary">关闭内置键盘和触控板，以便游戏显示触控按键。在二合一设备上，将屏幕向后翻转时会自动开启。</string>
+    <string name="pc_tablet_mode_summary">关闭内置键盘和触控板，以便游戏显示触控按键。</string>
+    <string name="pc_tablet_mode_auto_title">翻转时启用平板模式</string>
+    <string name="pc_tablet_mode_auto_summary">在二合一设备上，将屏幕向后翻转时开启平板模式，展开时关闭。</string>
 
     <!-- System: the built-in touchscreen, on or off (a damaged panel can touch by itself) -->
     <string name="pc_touchscreen_title">触摸屏</string>

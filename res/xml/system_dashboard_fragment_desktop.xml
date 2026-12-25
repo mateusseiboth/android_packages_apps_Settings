@@ -74,6 +74,13 @@
             settings:controller="com.android.settings.system.TabletModePreferenceController" />
 
         <SwitchPreferenceCompat
+            android:key="pc_tablet_mode_auto"
+            android:title="@string/pc_tablet_mode_auto_title"
+            android:summary="@string/pc_tablet_mode_auto_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.TabletModeAutoPreferenceController" />
+
+        <SwitchPreferenceCompat
             android:key="pc_touchscreen"
             android:title="@string/pc_touchscreen_title"
             android:summary="@string/pc_touchscreen_summary"
