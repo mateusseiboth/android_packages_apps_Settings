@@ -46,6 +46,10 @@
     <string name="pc_ui_blur_title">透明与模糊效果</string>
     <string name="pc_ui_blur_summary">使任务栏、顶部栏、面板和应用库呈半透明并模糊背景</string>
     <string name="pc_ui_blur_summary_paused">因省电模式或“减少模糊效果”已暂停</string>
+    <string name="pc_top_bar_opacity_title">顶部栏不透明度</string>
+    <string name="pc_top_bar_opacity_summary">0% 为完全透明且无模糊，100% 为纯色。适用于双栏布局的顶部栏。</string>
+    <string name="pc_top_bar_opacity_more_desc">更不透明</string>
+    <string name="pc_top_bar_opacity_less_desc">更透明</string>
     <string name="pc_bar_opaque_title">窗口最大化时不透明</string>
     <string name="pc_bar_opaque_summary">当前焦点窗口最大化时，任务栏和顶部栏变为不透明纯色。</string>
     <string name="pc_bar_layout_note">更改布局时系统界面将重新启动。</string>
