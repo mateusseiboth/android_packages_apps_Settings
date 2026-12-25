@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pc_tablet_mode_switch_ui_title">Interfejs dotykowy w trybie tabletowym</string>
+    <string name="pc_tablet_mode_switch_ui_summary">Używaj aplikacji pełnoekranowych i interfejsu dotykowego, gdy tryb tabletowy jest włączony.</string>
+</resources>
