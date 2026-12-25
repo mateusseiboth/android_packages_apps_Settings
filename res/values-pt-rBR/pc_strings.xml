@@ -42,6 +42,10 @@
     <string name="pc_ui_blur_title">Transparência e desfoque</string>
     <string name="pc_ui_blur_summary">Barra de tarefas, barra superior, painéis e biblioteca de apps translúcidos, com o fundo desfocado</string>
     <string name="pc_ui_blur_summary_paused">Pausado pela Economia de bateria ou por Reduzir efeitos de desfoque</string>
+    <string name="pc_top_bar_opacity_title">Opacidade da barra superior</string>
+    <string name="pc_top_bar_opacity_summary">De totalmente transparente, sem desfoque, em 0%, a sólida em 100%. Vale para a barra superior do layout de duas barras.</string>
+    <string name="pc_top_bar_opacity_more_desc">Mais opaca</string>
+    <string name="pc_top_bar_opacity_less_desc">Mais transparente</string>
     <string name="pc_bar_opaque_title">Opaca com janela maximizada</string>
     <string name="pc_bar_opaque_summary">As barras ficam sólidas enquanto a janela em foco está maximizada.</string>
     <string name="pc_bar_layout_note">A interface é reiniciada ao mudar o layout.</string>

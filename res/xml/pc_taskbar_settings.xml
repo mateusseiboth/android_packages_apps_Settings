@@ -120,6 +120,18 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcUiBlurPreferenceController" />
 
+        <com.android.settingslib.widget.SliderPreference
+            android:key="pc_top_bar_opacity"
+            android:title="@string/pc_top_bar_opacity_title"
+            android:summary="@string/pc_top_bar_opacity_summary"
+            settings:seekBarIncrement="5"
+            settings:iconEnd="@drawable/ic_add_24dp"
+            settings:iconStart="@drawable/ic_remove_24dp"
+            settings:iconEndContentDescription="@string/pc_top_bar_opacity_more_desc"
+            settings:iconStartContentDescription="@string/pc_top_bar_opacity_less_desc"
+            android:selectable="false"
+            settings:controller="com.android.settings.system.PcTopBarOpacityPreferenceController" />
+
         <SwitchPreferenceCompat
             android:key="pc_bar_opaque_maximized"
             android:title="@string/pc_bar_opaque_title"
