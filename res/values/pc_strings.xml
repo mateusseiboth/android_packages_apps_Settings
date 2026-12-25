@@ -50,7 +50,7 @@
     <string name="pc_ui_blur_summary">Translucent taskbar, top bar, panels and app library, with the background blurred</string>
     <string name="pc_ui_blur_summary_paused">Paused by Battery Saver or Reduce blur effects</string>
     <string name="pc_top_bar_opacity_title">Top bar opacity</string>
-    <string name="pc_top_bar_opacity_summary">From clear, with no blur, at 0%, to solid at 100%. Applies to the top bar of the two bars layout.</string>
+    <string name="pc_top_bar_opacity_summary" formatted="false">From clear, with no blur, at 0%, to solid at 100%. Applies to the top bar of the two bars layout.</string>
     <string name="pc_top_bar_opacity_more_desc">More opaque</string>
     <string name="pc_top_bar_opacity_less_desc">More transparent</string>
     <string name="pc_bar_opaque_title">Opaque when a window is maximized</string>
