@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Ad blocking (packages/apps/PcAdBlock) and Root access (packages/apps/PcRoot) -->
+<resources>
+    <string name="pc_adblock_title">Blokowanie reklam</string>
+    <string name="pc_adblock_summary">Blokuj reklamy i elementy śledzące we wszystkich aplikacjach</string>
+    <string name="pc_adblock_switch_title">Blokuj reklamy i elementy śledzące</string>
+    <string name="pc_adblock_switch_summary">Domeny z list blokowania nie są wczytywane w żadnej aplikacji.</string>
+    <string name="pc_adblock_status_title">Zablokowane domeny</string>
+    <string name="pc_adblock_status">Liczba domen: %1$s. Aktualizacja: %2$s</string>
+    <string name="pc_adblock_never">nigdy</string>
+    <string name="pc_adblock_update">Aktualizuj teraz</string>
+    <string name="pc_adblock_updating">Aktualizowanie…</string>
+    <string name="pc_adblock_lists_title">Listy blokowania</string>
+    <string name="pc_adblock_add_list">Dodaj listę blokowania</string>
+    <string name="pc_adblock_list_hint">https://example.com/hosts</string>
+    <string name="pc_adblock_list_on">Włączona</string>
+    <string name="pc_adblock_list_off">Wyłączona</string>
+    <string name="pc_adblock_list_count">Liczba domen: %1$s</string>
+    <string name="pc_adblock_turn_on">Włącz</string>
+    <string name="pc_adblock_turn_off">Wyłącz</string>
+    <string name="pc_adblock_remove">Usuń</string>
+    <string name="pc_adblock_add">Dodaj</string>
+    <string name="pc_adblock_allow_title">Dozwolone domeny</string>
+    <string name="pc_adblock_add_allow">Zezwól na domenę</string>
+    <string name="pc_adblock_remove_allow">Cofnąć zezwolenie dla tej domeny?</string>
+    <string name="pc_adblock_block_title">Własne zablokowane domeny</string>
+    <string name="pc_adblock_add_block">Zablokuj domenę</string>
+    <string name="pc_adblock_remove_block">Przestać blokować tę domenę?</string>
+    <string name="pc_adblock_domain_hint">example.com</string>
+    <string name="pc_adblock_unavailable">Usługa blokowania reklam nie odpowiada. Spróbuj ponownie.</string>
+    <string name="pc_kernelsu_summary">Dostęp root dla aplikacji zatwierdzonych w menedżerze KernelSU. Zmiany zostaną zastosowane po ponownym uruchomieniu.</string>
+    <string name="pc_root_title">Dostęp root</string>
+    <string name="pc_root_summary">Zezwalaj zatwierdzonym aplikacjom na wykonywanie poleceń z uprawnieniami root</string>
+    <string name="pc_root_switch_title">Zezwalaj na dostęp root</string>
+    <string name="pc_root_switch_summary">Domyślnie wyłączony. Każda aplikacja nadal wymaga osobnej zgody.</string>
+    <string name="pc_root_confirm_title">Włączyć dostęp root?</string>
+    <string name="pc_root_confirm_message">Aplikacja, której zezwolisz na dostęp root, może zmienić wszystko na tym urządzeniu. Zezwalaj tylko zaufanym aplikacjom.</string>
+    <string name="pc_root_confirm_on">Włącz</string>
+    <string name="pc_root_manager_title">Menedżer dostępu root</string>
+    <string name="pc_root_manager_summary">Aplikacje żądające dostępu root, decyzje i dziennik</string>
+    <string name="pc_root_unavailable">Usługa dostępu root nie odpowiada. Spróbuj ponownie.</string>
+</resources>

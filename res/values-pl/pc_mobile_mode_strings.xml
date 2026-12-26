@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Settings > System > Phone mode (frameworks/base com.android.internal.pc) -->
+<resources>
+    <string name="pc_mobile_mode_title">Urządzenie dla Sklepu Play</string>
+    <string name="pc_mobile_mode_summary">Przedstawiaj komputer jako telefon w Sklepie Play, wybranych lub wszystkich aplikacjach</string>
+    <string name="pc_mobile_mode_switch_title">Podszywaj się pod inne urządzenie</string>
+    <string name="pc_mobile_mode_switch_summary">Wybrane poniżej aplikacje rozpoznają ustawione urządzenie. Pozostałe nadal rozpoznają ten komputer.</string>
+    <string name="pc_mobile_mode_all_apps_title">Wszystkie aplikacje</string>
+    <string name="pc_mobile_mode_all_apps_summary">Wszystkie zainstalowane aplikacje rozpoznają ustawione urządzenie, z wyjątkiem poniższej listy. Zmiany w otwartych aplikacjach nastąpią po ich ponownym uruchomieniu.</string>
+    <string name="pc_mobile_mode_apps_mode_title">Aplikacje</string>
+    <string name="pc_mobile_mode_selected_apps_title">Wybrane aplikacje</string>
+    <string name="pc_mobile_mode_selected_apps_summary">Tylko Sklep Play i aplikacje z poniższej listy rozpoznają ustawione urządzenie.</string>
+    <string name="pc_mobile_mode_excluded_title">Aplikacje rozpoznające ten komputer</string>
+    <string name="pc_mobile_mode_system_apps">Aplikacje systemowe</string>
+    <string name="pc_mobile_mode_never_summary">Zawsze rozpoznaje ten komputer</string>
+    <string name="pc_mobile_mode_profile_title">Urządzenie</string>
+    <string name="pc_mobile_mode_profile_this_pc">Ten komputer</string>
+    <string name="pc_mobile_mode_apps_title">Aplikacje rozpoznające ustawione urządzenie</string>
+    <string name="pc_mobile_mode_fixed_summary">Zawsze uwzględniana</string>
+    <string name="pc_mobile_mode_add_app">Dodaj aplikację</string>
+    <string name="pc_mobile_mode_add_app_title">Wybierz aplikację</string>
+    <string name="pc_mobile_mode_remove_title">Usunąć %1$s?</string>
+    <string name="pc_mobile_mode_remove">Usuń</string>
+    <string name="pc_mobile_mode_extra_summary">Dotknij, aby usunąć</string>
+    <string name="pc_mobile_mode_apps_restart">Zmiany zostaną zastosowane po ponownym uruchomieniu aplikacji. Aplikacje zostaną teraz zamknięte.</string>
+    <string name="pc_mobile_mode_arm_title">Aplikacje rozpoznające procesor ARM</string>
+    <string name="pc_mobile_mode_arm_summary">Dla gier, które nie uruchamiają się na komputerze. Jeśli aplikacja przestanie się uruchamiać, usuń ją z tej listy.</string>
+    <string name="pc_mobile_mode_arm_inactive">Bez efektu, gdy aplikacja rozpoznaje ten komputer</string>
+    <string name="pc_mobile_mode_fields_title">Szczegóły urządzenia</string>
+    <string name="pc_mobile_mode_fields_note">Nieprawidłowa wartość może uniemożliwić logowanie do Google. Użyj opcji Resetuj, aby cofnąć zmiany.</string>
+    <string name="pc_mobile_mode_field_brand">Marka</string>
+    <string name="pc_mobile_mode_field_manufacturer">Producent</string>
+    <string name="pc_mobile_mode_field_model">Model</string>
+    <string name="pc_mobile_mode_field_device">Urządzenie</string>
+    <string name="pc_mobile_mode_field_product">Produkt</string>
+    <string name="pc_mobile_mode_field_fingerprint">Identyfikator kompilacji (fingerprint)</string>
+    <string name="pc_mobile_mode_field_build_id">ID kompilacji</string>
+    <string name="pc_mobile_mode_field_hardware">Sprzęt</string>
+    <string name="pc_mobile_mode_field_bootloader">Program rozruchowy</string>
+    <string name="pc_mobile_mode_field_security_patch">Poprawki zabezpieczeń</string>
+    <string name="pc_mobile_mode_field_changed">%1$s (zmieniono)</string>
+    <string name="pc_mobile_mode_reset_title">Resetuj</string>
+    <string name="pc_mobile_mode_reset_summary">Przywróć wartości urządzenia %1$s</string>
+    <string name="pc_mobile_mode_reset_confirm">Przywrócić szczegóły urządzenia %1$s?</string>
+    <string name="pc_mobile_mode_error_empty">Wprowadź wartość.</string>
+    <string name="pc_mobile_mode_error_too_long">Użyj maksymalnie %1$d znaków.</string>
+    <string name="pc_mobile_mode_error_name">Używaj tylko liter, cyfr, kropek, myślników i podkreśleń, bez spacji.</string>
+    <string name="pc_mobile_mode_error_text">Używaj tylko liter, cyfr, spacji i prostych symboli, bez znaków diakrytycznych.</string>
+    <string name="pc_mobile_mode_error_fingerprint">Użyj formatu brand/product/device:version/build/number:user/release-keys.</string>
+    <string name="pc_mobile_mode_error_date">Wprowadź prawidłową datę, np. 2026-09-01.</string>
+    <string name="pc_mobile_mode_error_field">Tego szczegółu nie można zmienić.</string>
+</resources>

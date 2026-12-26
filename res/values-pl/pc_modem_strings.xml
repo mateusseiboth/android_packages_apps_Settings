@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Mobile data of the PC's built-in modem (device/pc/pc_x86_64/modem) -->
+<resources>
+    <string name="pc_modem_title">Dane mobilne</string>
+    <string name="pc_modem_summary">Modem LTE i GPS wbudowane w komputer</string>
+    <string name="pc_modem_switch_title">Dane mobilne</string>
+    <string name="pc_modem_switch_summary">Używaj modemu, gdy Wi-Fi i Ethernet są niedostępne.</string>
+    <string name="pc_modem_apn_title">Nazwa punktu dostępu (APN)</string>
+    <string name="pc_modem_apn_automatic">Automatycznie</string>
+    <string name="pc_modem_apn_hint">Pozostaw puste, aby ustawić automatycznie</string>
+    <string name="pc_modem_apn_save">Zapisz</string>
+    <string name="pc_modem_apn_reset">Resetuj</string>
+    <string name="pc_modem_apn_user">Nazwa użytkownika</string>
+    <string name="pc_modem_apn_password">Hasło</string>
+    <string name="pc_modem_apn_auth">Typ uwierzytelniania</string>
+    <string name="pc_modem_apn_mcc_hint">Pozostaw puste dla dowolnej karty SIM</string>
+    <string name="pc_modem_apn_type">Typ APN</string>
+    <string name="pc_modem_apn_type_hint">Pozostaw puste lub wpisz default dla danych mobilnych</string>
+    <string name="pc_modem_apn_protocol">Protokół APN</string>
+    <string name="pc_modem_apn_roaming_protocol">Protokół APN w roamingu</string>
+    <string-array name="pc_modem_apn_auth_entries">
+        <item>Automatycznie</item>
+        <item>Brak</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP lub CHAP</item>
+    </string-array>
+    <string-array name="pc_modem_apn_protocol_entries">
+        <item>Automatycznie</item>
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string name="pc_modem_status_title">Stan</string>
+    <string name="pc_modem_state_absent">Nie znaleziono modemu.</string>
+    <string name="pc_modem_state_starting">Uruchamianie modemu.</string>
+    <string name="pc_modem_state_no_sim">Brak karty SIM. Włóż kartę SIM.</string>
+    <string name="pc_modem_state_sim_locked">Karta SIM jest zablokowana kodem PIN. Wyłącz blokadę PIN w telefonie, a następnie włóż kartę ponownie.</string>
+    <string name="pc_modem_state_sim_error">Karta SIM nie została zaakceptowana. Sprawdź lub wymień kartę.</string>
+    <string name="pc_modem_state_radio_off">Przełącznik łączności bezprzewodowej jest wyłączony. Włącz go.</string>
+    <string name="pc_modem_state_disabled">Dane mobilne są wyłączone.</string>
+    <string name="pc_modem_state_searching">Wyszukiwanie sieci.</string>
+    <string name="pc_modem_state_denied">Sieć odrzuciła tę kartę SIM. Skontaktuj się z operatorem.</string>
+    <string name="pc_modem_state_connecting">Łączenie.</string>
+    <string name="pc_modem_state_connected">Połączono z %1$s.</string>
+    <string name="pc_modem_state_connected_plain">Połączono.</string>
+    <string name="pc_modem_state_failed">Nie można nawiązać połączenia. Sprawdź APN.</string>
+    <string name="pc_modem_state_gps_only">Ten modem nie obsługuje danych mobilnych. GPS może nadal działać.</string>
+    <string name="pc_modem_gps_title">GPS</string>
+    <string name="pc_modem_gps_off">Bezczynny</string>
+    <string name="pc_modem_gps_starting">Uruchamianie</string>
+    <string name="pc_modem_gps_streaming">Odbieranie danych z modemu</string>
+    <string name="pc_modem_gps_failed">Brak danych z modemu.</string>
+</resources>
