@@ -167,6 +167,9 @@
     <string name="pc_tablet_mode_auto_title">Tablet mode on fold</string>
     <string name="pc_tablet_mode_auto_summary">On a 2-in-1, turn tablet mode on when you fold the screen back and off when you unfold it.</string>
 
+    <string name="pc_tablet_mode_switch_ui_title">Touch-first tablet UI</string>
+    <string name="pc_tablet_mode_switch_ui_summary">Use full-screen apps and a touch-first interface when Tablet mode is on.</string>
+
     <!-- System: the built-in touchscreen, on or off (a damaged panel can touch by itself) -->
     <string name="pc_touchscreen_title">Touchscreen</string>
     <string name="pc_touchscreen_summary">Use the built-in touchscreen. Turn it off if the screen reacts to touches you did not make.</string>
