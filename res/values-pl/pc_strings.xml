@@ -151,6 +151,12 @@
     <string name="pc_touchpad_off_with_mouse_title">Wyłącz touchpad po podłączeniu myszy</string>
     <string name="pc_touchpad_off_with_mouse_summary">Touchpad włączy się ponownie po odłączeniu myszy.</string>
     <string name="pc_pointer_style_title">Styl wskaźnika</string>
+    <string name="pc_magic_pointer_shake_title">Potrząśnij, aby otworzyć Magic Pointer</string>
+    <string name="pc_magic_pointer_shake_summary">Szybko potrząśnij wskaźnikiem, aby otworzyć Magic Pointer.</string>
+    <string name="pc_pointer_shake_sensitivity_title">Czułość potrząśnięcia</string>
+    <string name="pc_pointer_shake_sensitivity_low">Niska</string>
+    <string name="pc_pointer_shake_sensitivity_medium">Średnia</string>
+    <string name="pc_pointer_shake_sensitivity_high">Wysoka</string>
     <string name="pc_pointer_style_default">Domyślny</string>
     <string name="pc_pointer_style_default_white">Domyślny, biały</string>
     <string name="pc_pointer_style_tailed">Z ogonkiem</string>

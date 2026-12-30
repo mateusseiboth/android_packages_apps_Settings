@@ -181,6 +181,12 @@
 
     <!-- System: look of the mouse pointer -->
     <string name="pc_pointer_style_title">鼠标指针样式</string>
+    <string name="pc_magic_pointer_shake_title">晃动以打开 Magic Pointer</string>
+    <string name="pc_magic_pointer_shake_summary">快速晃动指针即可打开 Magic Pointer。</string>
+    <string name="pc_pointer_shake_sensitivity_title">晃动灵敏度</string>
+    <string name="pc_pointer_shake_sensitivity_low">低</string>
+    <string name="pc_pointer_shake_sensitivity_medium">中</string>
+    <string name="pc_pointer_shake_sensitivity_high">高</string>
     <string name="pc_pointer_style_default">默认</string>
     <string name="pc_pointer_style_default_white">默认（白色）</string>
     <string name="pc_pointer_style_tailed">带箭尾</string>

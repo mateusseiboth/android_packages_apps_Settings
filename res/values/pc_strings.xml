@@ -218,6 +218,12 @@
     <string name="pc_smart_pointer_title">Smart pointer</string>
     <string name="pc_smart_pointer_summary">Shake the pointer or press Meta+G to act on what is under it.</string>
     <string name="pc_smart_pointer_preferences">Smart pointer preferences</string>
+    <string name="pc_magic_pointer_shake_title">Shake to open Magic Pointer</string>
+    <string name="pc_magic_pointer_shake_summary">Shake the pointer quickly to open Magic Pointer.</string>
+    <string name="pc_pointer_shake_sensitivity_title">Shake sensitivity</string>
+    <string name="pc_pointer_shake_sensitivity_low">Low</string>
+    <string name="pc_pointer_shake_sensitivity_medium">Medium</string>
+    <string name="pc_pointer_shake_sensitivity_high">High</string>
 
     <!-- Connected devices: the phone link (packages/apps/CapivaConnect) -->
     <string name="capiva_connect_title" translatable="false">CapivaConnect</string>

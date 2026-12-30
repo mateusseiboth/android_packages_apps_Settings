@@ -184,6 +184,12 @@
     <string name="pc_smart_pointer_title">Ponteiro inteligente</string>
     <string name="pc_smart_pointer_summary">Sacuda o ponteiro ou aperte Meta+G para agir sobre o que está embaixo dele.</string>
     <string name="pc_smart_pointer_preferences">Preferências do ponteiro inteligente</string>
+    <string name="pc_magic_pointer_shake_title">Sacudir para abrir o Magic Pointer</string>
+    <string name="pc_magic_pointer_shake_summary">Sacuda o ponteiro rapidamente para abrir o Magic Pointer.</string>
+    <string name="pc_pointer_shake_sensitivity_title">Sensibilidade da sacudida</string>
+    <string name="pc_pointer_shake_sensitivity_low">Baixa</string>
+    <string name="pc_pointer_shake_sensitivity_medium">Média</string>
+    <string name="pc_pointer_shake_sensitivity_high">Alta</string>
 
     <!-- Tela: a fonte da interface e dos apps (PcFontSettings) -->
     <string name="pc_font_title">Fonte</string>

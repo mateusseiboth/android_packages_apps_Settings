@@ -42,6 +42,23 @@
         <intent android:action="org.lineageos.pcsmartpointer.action.SETTINGS" />
     </Preference>
 
+    <!-- LineageOS for PCs: Google's Magic Pointer (Gemini add-on), only where it is installed: the shake
+         that opens it and its sensitivity, the same keys as Smart pointer's -->
+    <SwitchPreferenceCompat
+        android:key="pc_magic_pointer_shake"
+        android:title="@string/pc_magic_pointer_shake_title"
+        android:summary="@string/pc_magic_pointer_shake_summary"
+        android:persistent="false"
+        android:order="13"
+        settings:controller="com.android.settings.system.PcMagicPointerShakePreferenceController" />
+
+    <ListPreference
+        android:key="pc_magic_pointer_shake_sensitivity"
+        android:title="@string/pc_pointer_shake_sensitivity_title"
+        android:persistent="false"
+        android:order="14"
+        settings:controller="com.android.settings.system.PcMagicPointerShakeSensitivityPreferenceController" />
+
     <SwitchPreferenceCompat
         android:key="touchpad_reverse_scrolling"
         android:title="@string/trackpad_reverse_scrolling_title"
