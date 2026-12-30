@@ -187,6 +187,12 @@
     <string name="pc_pointer_shake_sensitivity_low">低</string>
     <string name="pc_pointer_shake_sensitivity_medium">中</string>
     <string name="pc_pointer_shake_sensitivity_high">高</string>
+    <string name="pc_esc_key_title">Esc 键</string>
+    <string name="pc_esc_key_default">默认（由应用使用 Esc）</string>
+    <string name="pc_esc_key_back">返回</string>
+    <string name="pc_esc_key_home">主屏幕</string>
+    <string name="pc_esc_key_recents">最近使用的应用</string>
+    <string name="pc_esc_key_nothing">无操作</string>
     <string name="pc_pointer_style_default">默认</string>
     <string name="pc_pointer_style_default_white">默认（白色）</string>
     <string name="pc_pointer_style_tailed">带箭尾</string>

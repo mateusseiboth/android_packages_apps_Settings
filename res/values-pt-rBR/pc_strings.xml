@@ -177,6 +177,12 @@
     <string name="pc_touchpad_off_with_mouse_summary">O touchpad volta quando você desconecta o mouse.</string>
 
     <string name="pc_pointer_style_title">Estilo do ponteiro</string>
+    <string name="pc_esc_key_title">Tecla Esc</string>
+    <string name="pc_esc_key_default">Padrão (os apps usam o Esc)</string>
+    <string name="pc_esc_key_back">Voltar</string>
+    <string name="pc_esc_key_home">Tela inicial</string>
+    <string name="pc_esc_key_recents">Apps recentes</string>
+    <string name="pc_esc_key_nothing">Nada</string>
     <string name="pc_pointer_style_default">Padrão</string>
     <string name="pc_pointer_style_default_white">Padrão, branco</string>
     <string name="pc_pointer_style_tailed">Com cauda</string>

@@ -157,6 +157,12 @@
     <string name="pc_pointer_shake_sensitivity_low">Niska</string>
     <string name="pc_pointer_shake_sensitivity_medium">Średnia</string>
     <string name="pc_pointer_shake_sensitivity_high">Wysoka</string>
+    <string name="pc_esc_key_title">Klawisz Esc</string>
+    <string name="pc_esc_key_default">Domyślnie (aplikacje używają Esc)</string>
+    <string name="pc_esc_key_back">Wstecz</string>
+    <string name="pc_esc_key_home">Ekran główny</string>
+    <string name="pc_esc_key_recents">Ostatnie aplikacje</string>
+    <string name="pc_esc_key_nothing">Nic</string>
     <string name="pc_pointer_style_default">Domyślny</string>
     <string name="pc_pointer_style_default_white">Domyślny, biały</string>
     <string name="pc_pointer_style_tailed">Z ogonkiem</string>

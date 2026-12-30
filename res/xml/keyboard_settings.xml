@@ -39,6 +39,13 @@
             android:persistent="false"
             settings:controller="com.android.settings.inputmethod.ShowImeWithHardKeyboardPreferenceController"/>
 
+        <!-- LineageOS for PCs: what the Esc key does (Settings.Secure pc_esc_key_action) -->
+        <ListPreference
+            android:key="pc_esc_key_action"
+            android:title="@string/pc_esc_key_title"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcEscKeyPreferenceController"/>
+
         <SwitchPreferenceCompat
             android:key="ime_switcher_button_in_navbar_enabled"
             android:title="@string/ime_switcher_button_in_navbar_title"
