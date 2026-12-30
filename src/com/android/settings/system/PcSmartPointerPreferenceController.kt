@@ -86,14 +86,14 @@ object PcMagicPointer {
             .getOrDefault(false)
 }
 
-/** Shaking the pointer opens Magic Pointer (pc_smart_pointer_shake, on when unset). */
+/** Shaking the pointer opens Magic Pointer (pc_smart_pointer_shake, off when unset, #606). */
 class PcMagicPointerShakePreferenceController(context: Context, preferenceKey: String) :
     TogglePreferenceController(context, preferenceKey) {
 
     override fun getAvailabilityStatus(): Int = PcMagicPointer.availability(mContext)
 
     override fun isChecked(): Boolean =
-        Settings.Secure.getInt(mContext.contentResolver, SETTING, 1) != 0
+        Settings.Secure.getInt(mContext.contentResolver, SETTING, 0) != 0
 
     override fun setChecked(isChecked: Boolean): Boolean =
         Settings.Secure.putInt(mContext.contentResolver, SETTING, if (isChecked) 1 else 0)
