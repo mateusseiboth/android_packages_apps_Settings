@@ -210,6 +210,8 @@
 
     <!-- System: look of the mouse pointer -->
     <string name="pc_pointer_style_title">Pointer style</string>
+    <string name="pc_gamepad_touchpad_mouse_title">Use the controller\'s touchpad as a mouse</string>
+    <string name="pc_gamepad_touchpad_mouse_summary">The touchpad of a DualSense or DualShock 4 moves the pointer.</string>
     <string name="pc_esc_key_title">Esc key</string>
     <string name="pc_esc_key_default">Default (apps use Esc)</string>
     <string name="pc_esc_key_back">Back</string>

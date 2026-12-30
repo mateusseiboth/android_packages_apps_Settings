@@ -20,10 +20,12 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.hardware.input.InputDeviceIdentifier
 import android.os.Bundle
+import android.provider.Settings
 import android.view.View
 import androidx.lifecycle.ViewModelProvider
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
+import androidx.preference.SwitchPreferenceCompat
 import com.android.settings.R
 import com.android.settings.core.SubSettingLauncher
 import com.android.settings.dashboard.DashboardFragment
@@ -108,6 +110,34 @@ class GameControllerListFragment : DashboardFragment() {
                 }
             category.addPreference(pref)
         }
+        addPlayStationTouchpadSwitch(prefScreen, controllers)
+    }
+
+    /**
+     * PC: whether the touchpad of a PlayStation controller moves the pointer (Settings.Secure
+     * pc_gamepad_touchpad_mouse, on when unset), shown while one is connected. The input service
+     * (PcTouchpadToggleController) disables that touchpad's own device when it is off (#665).
+     */
+    private fun addPlayStationTouchpadSwitch(
+        prefScreen: androidx.preference.PreferenceScreen,
+        controllers: List<GameControllerUtils.ControllerDevice>,
+    ) {
+        if (controllers.none { it.inputDeviceIdentifier.vendorId == VENDOR_SONY }) return
+        val resolver = requireContext().contentResolver
+        val switch =
+            SwitchPreferenceCompat(prefContext).apply {
+                key = KEY_GAMEPAD_TOUCHPAD_MOUSE
+                title = getString(R.string.pc_gamepad_touchpad_mouse_title)
+                summary = getString(R.string.pc_gamepad_touchpad_mouse_summary)
+                order = 1
+                isPersistent = false
+                isChecked = Settings.Secure.getInt(resolver, SETTING_GAMEPAD_TOUCHPAD_MOUSE, 1) != 0
+                setOnPreferenceChangeListener { _, value ->
+                    Settings.Secure.putInt(
+                        resolver, SETTING_GAMEPAD_TOUCHPAD_MOUSE, if (value as Boolean) 1 else 0)
+                }
+            }
+        prefScreen.addPreference(switch)
     }
 
     private fun showGameControllerFragment(inputDeviceIdentifier: InputDeviceIdentifier) {
@@ -123,6 +153,11 @@ class GameControllerListFragment : DashboardFragment() {
     companion object {
         private val TAG = GameControllerListFragment::class.java.simpleName
         private const val EXTRA_AUTO_SELECTION = "auto_selection"
+
+        /** frameworks/base PcTouchpadToggleController: the names must match. */
+        private const val SETTING_GAMEPAD_TOUCHPAD_MOUSE = "pc_gamepad_touchpad_mouse"
+        private const val KEY_GAMEPAD_TOUCHPAD_MOUSE = "pc_gamepad_touchpad_mouse"
+        private const val VENDOR_SONY = 0x054c
 
         private fun isAutoSelection(bundle: Bundle?, identifier: InputDeviceIdentifier?): Boolean {
             if (

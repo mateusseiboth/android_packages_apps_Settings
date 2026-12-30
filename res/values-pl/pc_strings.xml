@@ -151,6 +151,8 @@
     <string name="pc_touchpad_off_with_mouse_title">Wyłącz touchpad po podłączeniu myszy</string>
     <string name="pc_touchpad_off_with_mouse_summary">Touchpad włączy się ponownie po odłączeniu myszy.</string>
     <string name="pc_pointer_style_title">Styl wskaźnika</string>
+    <string name="pc_gamepad_touchpad_mouse_title">Używaj touchpada kontrolera jako myszy</string>
+    <string name="pc_gamepad_touchpad_mouse_summary">Touchpad kontrolera DualSense lub DualShock 4 porusza wskaźnikiem.</string>
     <string name="pc_magic_pointer_shake_title">Potrząśnij, aby otworzyć Magic Pointer</string>
     <string name="pc_magic_pointer_shake_summary">Szybko potrząśnij wskaźnikiem, aby otworzyć Magic Pointer.</string>
     <string name="pc_pointer_shake_sensitivity_title">Czułość potrząśnięcia</string>

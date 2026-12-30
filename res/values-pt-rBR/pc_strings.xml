@@ -177,6 +177,8 @@
     <string name="pc_touchpad_off_with_mouse_summary">O touchpad volta quando você desconecta o mouse.</string>
 
     <string name="pc_pointer_style_title">Estilo do ponteiro</string>
+    <string name="pc_gamepad_touchpad_mouse_title">Usar o touchpad do controle como mouse</string>
+    <string name="pc_gamepad_touchpad_mouse_summary">O touchpad do DualSense ou DualShock 4 move o ponteiro.</string>
     <string name="pc_esc_key_title">Tecla Esc</string>
     <string name="pc_esc_key_default">Padrão (os apps usam o Esc)</string>
     <string name="pc_esc_key_back">Voltar</string>

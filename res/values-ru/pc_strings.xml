@@ -175,6 +175,8 @@
 
     <!-- System: look of the mouse pointer -->
     <string name="pc_pointer_style_title">Стиль указателя</string>
+    <string name="pc_gamepad_touchpad_mouse_title">Сенсорная панель геймпада как мышь</string>
+    <string name="pc_gamepad_touchpad_mouse_summary">Сенсорная панель DualSense или DualShock 4 двигает указатель.</string>
     <string name="pc_magic_pointer_shake_title">Встряхнуть, чтобы открыть Magic Pointer</string>
     <string name="pc_magic_pointer_shake_summary">Быстро встряхните указатель, чтобы открыть Magic Pointer.</string>
     <string name="pc_pointer_shake_sensitivity_title">Чувствительность встряхивания</string>
