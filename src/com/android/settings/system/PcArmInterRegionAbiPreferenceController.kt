@@ -29,16 +29,18 @@ import com.android.settings.core.TogglePreferenceController
  * The arm64 translator's optimized inter-region ABI (#700), off when unset:
  * persist.sys.pc.arm.inter_region_abi. init (device rootdir/pc-arm-cpuinfo.rc) turns it into
  * ro.berberis.flags=opt-inter-region-abi before zygote starts, so it applies from the next start on.
- * Shown only where the image has the arm64 translator (ro.dalvik.vm.isa.arm64). The switch is the
- * saved choice; while it differs from the running flags the summary asks for a restart.
+ * The switch is the saved choice; while it differs from the running flags the summary asks for a
+ * restart.
+ *
+ * Hidden: with the flag on, three PCs crashed in every arm64 app (#690 #739 #742, SEGV_ACCERR in
+ * the guest linker64), and init no longer reads the choice (device rootdir/pc-arm-cpuinfo.rc).
  */
 class PcArmInterRegionAbiPreferenceController(context: Context, preferenceKey: String) :
     TogglePreferenceController(context, preferenceKey) {
 
     private var preference: Preference? = null
 
-    override fun getAvailabilityStatus(): Int =
-        if (SystemProperties.get(PROP_ARM64_ISA).isNotEmpty()) AVAILABLE else UNSUPPORTED_ON_DEVICE
+    override fun getAvailabilityStatus(): Int = UNSUPPORTED_ON_DEVICE
 
     override fun displayPreference(screen: PreferenceScreen) {
         super.displayPreference(screen)
@@ -72,7 +74,6 @@ class PcArmInterRegionAbiPreferenceController(context: Context, preferenceKey: S
 
     private companion object {
         const val PROP_CHOICE = "persist.sys.pc.arm.inter_region_abi"
-        const val PROP_ARM64_ISA = "ro.dalvik.vm.isa.arm64"
         const val PROP_FLAGS = "ro.berberis.flags"
         const val FLAG = "opt-inter-region-abi"
     }
