@@ -424,4 +424,6 @@
     <!-- Security: USB protection while locked (persist.sys.pc.usb_lock.enabled, device usblock/) -->
     <string name="pc_usb_lock_title">Block new USB devices while locked</string>
     <string name="pc_usb_lock_summary">Keyboards and mice still work. Other devices plugged in while the screen is locked work after you unlock.</string>
+    <string name="pc_power_ideapad_dytc4_title">Lenovo power modes</string>
+    <string name="pc_power_ideapad_dytc4_summary">Lets the power profiles switch the laptop\'s own power mode. Replaces the Fn+Q choice. Applies after a restart.</string>
 </resources>

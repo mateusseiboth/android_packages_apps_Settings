@@ -377,4 +377,6 @@
 
     <string name="pc_usb_lock_title">Bloquear novos dispositivos USB com a tela bloqueada</string>
     <string name="pc_usb_lock_summary">Teclados e mouses continuam funcionando. Outros dispositivos conectados com a tela bloqueada funcionam depois do desbloqueio.</string>
+    <string name="pc_power_ideapad_dytc4_title">Modos de energia da Lenovo</string>
+    <string name="pc_power_ideapad_dytc4_summary">Deixa os perfis de energia trocarem o modo de energia do próprio notebook. Substitui a escolha pelo Fn+Q. Vale depois de reiniciar.</string>
 </resources>

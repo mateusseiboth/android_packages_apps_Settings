@@ -376,4 +376,6 @@
     <string name="pc_gpu_overlay_planes_summary">让屏幕直接显示部分窗口，可以省电。如果屏幕部分区域闪烁或消失，请关闭。</string>
     <string name="pc_gpu_hasvk_gen7_title">在 Intel HD 2500 至 5000 上使用 Vulkan</string>
     <string name="pc_gpu_hasvk_gen7_summary">为 Intel HD 2500 至 5000 显卡开启 Vulkan。开启后部分游戏可能会关闭。重启后生效。</string>
+    <string name="pc_power_ideapad_dytc4_title">联想电源模式</string>
+    <string name="pc_power_ideapad_dytc4_summary">让电源配置文件切换笔记本自身的电源模式。取代 Fn+Q 的选择。重启后生效。</string>
 </resources>

@@ -34,6 +34,13 @@
         android:persistent="false"
         settings:controller="com.android.settings.system.power.PowerProfileBatteryPreferenceController" />
 
+    <SwitchPreferenceCompat
+        android:key="pc_power_ideapad_dytc4"
+        android:title="@string/pc_power_ideapad_dytc4_title"
+        android:summary="@string/pc_power_ideapad_dytc4_summary"
+        android:persistent="false"
+        settings:controller="com.android.settings.system.power.IdeapadDytc4PreferenceController" />
+
     <ListPreference
         android:key="pc_power_button"
         android:title="@string/pc_power_button_title"

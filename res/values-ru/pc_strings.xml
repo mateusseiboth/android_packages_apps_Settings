@@ -369,5 +369,7 @@
     <string name="pc_gpu_overlay_planes_summary">Позволяет экрану показывать некоторые окна напрямую, что экономит энергию. Выключите, если части экрана мерцают или пропадают.</string>
     <string name="pc_gpu_hasvk_gen7_title">Vulkan на Intel HD 2500–5000</string>
     <string name="pc_gpu_hasvk_gen7_summary">Включает Vulkan для графики Intel HD 2500–5000. Некоторые игры могут закрываться. Вступит в силу после перезагрузки.</string>
+    <string name="pc_power_ideapad_dytc4_title">Режимы питания Lenovo</string>
+    <string name="pc_power_ideapad_dytc4_summary">Позволяет профилям питания переключать собственный режим питания ноутбука. Заменяет выбор через Fn+Q. Действует после перезагрузки.</string>
 </resources>
 
