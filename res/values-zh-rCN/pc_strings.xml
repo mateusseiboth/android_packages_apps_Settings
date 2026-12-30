@@ -372,6 +372,8 @@
     <string name="pc_gpu_dgpu_linux_summary">Linux 应用可通过 DRI_PRIME=1 使用 NVIDIA 显卡。显卡会保持开启，电池续航会缩短。重启后生效。</string>
     <string name="pc_gpu_amd_high_clocks_title">AMD 显卡全速运行</string>
     <string name="pc_gpu_amd_high_clocks_summary">让 AMD Radeon 显卡保持最高频率，提升游戏帧率。耗电和发热会增加。</string>
+    <string name="pc_gpu_overlay_planes_title">叠加平面</string>
+    <string name="pc_gpu_overlay_planes_summary">让屏幕直接显示部分窗口，可以省电。如果屏幕部分区域闪烁或消失，请关闭。</string>
     <string name="pc_gpu_hasvk_gen7_title">在 Intel HD 2500 至 5000 上使用 Vulkan</string>
     <string name="pc_gpu_hasvk_gen7_summary">为 Intel HD 2500 至 5000 显卡开启 Vulkan。开启后部分游戏可能会关闭。重启后生效。</string>
 </resources>

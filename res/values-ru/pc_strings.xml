@@ -365,6 +365,8 @@
     <string name="pc_gpu_dgpu_linux_summary">Приложения Linux могут использовать карту NVIDIA через DRI_PRIME=1. Карта остаётся включённой, и батарея садится быстрее. Вступит в силу после перезагрузки.</string>
     <string name="pc_gpu_amd_high_clocks_title">Графика AMD на полной скорости</string>
     <string name="pc_gpu_amd_high_clocks_summary">Держит графику AMD Radeon на самых высоких частотах, чтобы в играх было больше кадров. Расходует больше энергии и сильнее греется.</string>
+    <string name="pc_gpu_overlay_planes_title">Плоскости наложения</string>
+    <string name="pc_gpu_overlay_planes_summary">Позволяет экрану показывать некоторые окна напрямую, что экономит энергию. Выключите, если части экрана мерцают или пропадают.</string>
     <string name="pc_gpu_hasvk_gen7_title">Vulkan на Intel HD 2500–5000</string>
     <string name="pc_gpu_hasvk_gen7_summary">Включает Vulkan для графики Intel HD 2500–5000. Некоторые игры могут закрываться. Вступит в силу после перезагрузки.</string>
 </resources>

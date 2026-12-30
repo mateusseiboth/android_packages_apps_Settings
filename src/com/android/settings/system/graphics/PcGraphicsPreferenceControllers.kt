@@ -39,8 +39,8 @@ class PcGraphicsEntryPreferenceController(context: Context, preferenceKey: Strin
 }
 
 /**
- * A switch on the Graphics page: a boolean system property ("true" or "false", off when unset),
- * shown only while [isShown] (the GPU it is for is there). The property types and who reads them
+ * A switch on the Graphics page: a boolean system property ("true" or "false", [default] when
+ * unset), shown only while [isShown] (the GPU it is for is there). The property types and who reads them
  * are in device/pc/pc_x86_64 (sepolicy pc_gpu_settings_prop, README "NVIDIA options"). One more
  * option is a subclass below that names its property, plus its entry in pc_graphics_settings.xml.
  */
@@ -49,11 +49,12 @@ abstract class PcGpuPropertyPreferenceController(
     preferenceKey: String,
     private val property: String,
     private val isShown: () -> Boolean,
+    private val default: Boolean = false,
 ) : TogglePreferenceController(context, preferenceKey) {
 
     override fun getAvailabilityStatus(): Int = PcGpuOptions.availability(isShown())
 
-    override fun isChecked(): Boolean = SystemProperties.getBoolean(property, false)
+    override fun isChecked(): Boolean = SystemProperties.getBoolean(property, default)
 
     override fun setChecked(isChecked: Boolean): Boolean {
         SystemProperties.set(property, isChecked.toString())
@@ -104,6 +105,21 @@ class PcGpuHasvkGen7PreferenceController(context: Context, preferenceKey: String
 class PcGpuAmdHighClocksPreferenceController(context: Context, preferenceKey: String) :
     PcGpuPropertyPreferenceController(
         context, preferenceKey, "persist.sys.pc.gpu.amd_high_clocks", PcAmdGpu::isPresent)
+
+/**
+ * Overlay planes on the panel (#351, #713), on when unset: pc-gpu-power.sh turns them on for an
+ * Intel or AMD panel and sets vendor.pc.gpu.panel_planes, and init.pc.rc sets
+ * vendor.hwc.drm.use_overlay_planes to 0 or "panel" at each change, which drm_hwcomposer reads every
+ * frame. Applies at once.
+ */
+class PcGpuOverlayPlanesPreferenceController(context: Context, preferenceKey: String) :
+    PcGpuPropertyPreferenceController(
+        context,
+        preferenceKey,
+        "persist.sys.pc.gpu.overlay_planes",
+        PcGpuOptions::hasPanelPlanes,
+        default = true,
+    )
 
 /**
  * The NVIDIA card of a hybrid laptop for Linux apps (#730): pc-gpu.rc keeps the choice as
