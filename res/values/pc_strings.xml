@@ -398,6 +398,8 @@
     <string name="pc_gpu_nvk_older_summary">Turns on Vulkan for GeForce GTX 600 to GTX 10 cards. Applies after a restart.</string>
     <string name="pc_gpu_zink_title">OpenGL through Zink</string>
     <string name="pc_gpu_zink_summary">Draws OpenGL with Vulkan on GeForce RTX 20 to 40 and GTX 16 cards. Applies after a restart.</string>
+    <string name="pc_gpu_amd_high_clocks_title">AMD graphics at full speed</string>
+    <string name="pc_gpu_amd_high_clocks_summary">Keeps AMD Radeon graphics at their highest clocks for more frames in games. Uses more power and makes more heat.</string>
     <string name="pc_gpu_hasvk_gen7_title">Vulkan on Intel HD 2500 to 5000</string>
     <string name="pc_gpu_hasvk_gen7_summary">Turns on Vulkan for Intel HD 2500 to 5000 graphics. Some games may close with it on. Applies after a restart.</string>
 

@@ -24,9 +24,9 @@ import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settingslib.search.SearchIndexable
 
 /**
- * Settings > System > Graphics: the NVIDIA options for GPUs nouveau drives, and Vulkan on Intel Gen7
- * graphics when it is offered (see [PcGpuPropertyPreferenceController]). Without either the page
- * and its entry are hidden.
+ * Settings > System > Graphics: the NVIDIA options for GPUs nouveau drives, the AMD clocks for GPUs
+ * amdgpu drives (#724), and Vulkan on Intel Gen7 graphics when it is offered (see
+ * [PcGpuPropertyPreferenceController]). Without any of them the page and its entry are hidden.
  */
 @SearchIndexable
 class PcGraphicsFragment : DashboardFragment() {

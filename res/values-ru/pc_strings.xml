@@ -347,6 +347,8 @@
     <string name="pc_gpu_nvk_older_summary">Включает Vulkan для видеокарт серий GeForce GTX 600–GTX 10. Вступит в силу после перезагрузки.</string>
     <string name="pc_gpu_zink_title">OpenGL через Zink</string>
     <string name="pc_gpu_zink_summary">Отрисовка OpenGL с помощью Vulkan на видеокартах GeForce RTX 20–40 и GTX 16. Вступит в силу после перезагрузки.</string>
+    <string name="pc_gpu_amd_high_clocks_title">Графика AMD на полной скорости</string>
+    <string name="pc_gpu_amd_high_clocks_summary">Держит графику AMD Radeon на самых высоких частотах, чтобы в играх было больше кадров. Расходует больше энергии и сильнее греется.</string>
     <string name="pc_gpu_hasvk_gen7_title">Vulkan на Intel HD 2500–5000</string>
     <string name="pc_gpu_hasvk_gen7_summary">Включает Vulkan для графики Intel HD 2500–5000. Некоторые игры могут закрываться. Вступит в силу после перезагрузки.</string>
 </resources>

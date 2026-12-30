@@ -354,6 +354,8 @@
     <string name="pc_gpu_nvk_older_summary">为 GeForce GTX 600 至 GTX 10 显卡开启 Vulkan。重启后生效。</string>
     <string name="pc_gpu_zink_title">通过 Zink 运行 OpenGL</string>
     <string name="pc_gpu_zink_summary">在 GeForce RTX 20 至 40 和 GTX 16 显卡上用 Vulkan 绘制 OpenGL。重启后生效。</string>
+    <string name="pc_gpu_amd_high_clocks_title">AMD 显卡全速运行</string>
+    <string name="pc_gpu_amd_high_clocks_summary">让 AMD Radeon 显卡保持最高频率，提升游戏帧率。耗电和发热会增加。</string>
     <string name="pc_gpu_hasvk_gen7_title">在 Intel HD 2500 至 5000 上使用 Vulkan</string>
     <string name="pc_gpu_hasvk_gen7_summary">为 Intel HD 2500 至 5000 显卡开启 Vulkan。开启后部分游戏可能会关闭。重启后生效。</string>
 </resources>

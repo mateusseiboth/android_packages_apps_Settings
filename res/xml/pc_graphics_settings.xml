@@ -15,7 +15,7 @@
      limitations under the License.
 -->
 
-<!-- LineageOS for PCs: Settings > System > Graphics, the NVIDIA options and Vulkan on Intel Gen7.
+<!-- LineageOS for PCs: Settings > System > Graphics, the NVIDIA options, the AMD clocks and Vulkan on Intel Gen7.
      Every switch is a boolean system property, off when unset, shown only when its GPU is there
      (PcGpuPropertyPreferenceController). -->
 <PreferenceScreen
@@ -44,6 +44,13 @@
         android:summary="@string/pc_gpu_zink_summary"
         android:persistent="false"
         settings:controller="com.android.settings.system.graphics.PcGpuZinkPreferenceController" />
+
+    <SwitchPreferenceCompat
+        android:key="pc_gpu_amd_high_clocks"
+        android:title="@string/pc_gpu_amd_high_clocks_title"
+        android:summary="@string/pc_gpu_amd_high_clocks_summary"
+        android:persistent="false"
+        settings:controller="com.android.settings.system.graphics.PcGpuAmdHighClocksPreferenceController" />
 
     <SwitchPreferenceCompat
         android:key="pc_gpu_hasvk_gen7"

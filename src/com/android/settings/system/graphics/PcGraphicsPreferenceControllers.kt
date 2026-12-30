@@ -23,8 +23,8 @@ import com.android.settings.core.BasePreferenceController
 import com.android.settings.core.TogglePreferenceController
 
 /**
- * The System page's entry for the Graphics page: when nouveau drives a GPU or the Intel Gen7 Vulkan
- * driver is offered (#664). Its summary names the cards the page has options for.
+ * The System page's entry for the Graphics page: when nouveau or amdgpu (#724) drives a GPU or the
+ * Intel Gen7 Vulkan driver is offered (#664). Its summary names the cards the page has options for.
  */
 class PcGraphicsEntryPreferenceController(context: Context, preferenceKey: String) :
     BasePreferenceController(context, preferenceKey) {
@@ -33,7 +33,7 @@ class PcGraphicsEntryPreferenceController(context: Context, preferenceKey: Strin
 
     override fun getSummary(): CharSequence =
         mContext.getString(
-            if (PcNouveau.isPresent()) R.string.pc_graphics_summary
+            if (PcGpuOptions.hasCardOptions()) R.string.pc_graphics_summary
             else R.string.pc_graphics_summary_intel
         )
 }
@@ -94,3 +94,12 @@ class PcGpuZinkPreferenceController(context: Context, preferenceKey: String) :
 class PcGpuHasvkGen7PreferenceController(context: Context, preferenceKey: String) :
     PcGpuPropertyPreferenceController(
         context, preferenceKey, "persist.sys.pc.gpu.hasvk_gen7", PcGpuOptions::isHasvkGen7Offered)
+
+/**
+ * AMD graphics at their highest clocks (#724): init.pc.rc runs `pc-gpu-clock.sh amd` at each change
+ * and once the boot completed, which writes "high" to power_dpm_force_performance_level of every
+ * card amdgpu drives, and "auto" again when turned off. Applies at once.
+ */
+class PcGpuAmdHighClocksPreferenceController(context: Context, preferenceKey: String) :
+    PcGpuPropertyPreferenceController(
+        context, preferenceKey, "persist.sys.pc.gpu.amd_high_clocks", PcAmdGpu::isPresent)
