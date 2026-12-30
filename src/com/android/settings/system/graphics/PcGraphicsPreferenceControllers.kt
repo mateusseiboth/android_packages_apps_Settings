@@ -66,8 +66,9 @@ abstract class PcGpuPropertyPreferenceController(
 }
 
 /**
- * NVIDIA reclocking: init.pc.rc runs pc-gpu-clock.sh at each change, which sets a Kepler or
- * GeForce GT 2xx/3xx card to its fastest level, and back to its slowest when turned off.
+ * NVIDIA reclocking: init.pc.rc runs pc-gpu-clock.sh at each change, which sets a Kepler, Fermi
+ * (core and shader only, #703) or GeForce GT 2xx/3xx card to its fastest level, and back to its
+ * slowest when turned off.
  */
 class PcGpuReclockPreferenceController(context: Context, preferenceKey: String) :
     PcGpuPropertyPreferenceController(
@@ -103,3 +104,12 @@ class PcGpuHasvkGen7PreferenceController(context: Context, preferenceKey: String
 class PcGpuAmdHighClocksPreferenceController(context: Context, preferenceKey: String) :
     PcGpuPropertyPreferenceController(
         context, preferenceKey, "persist.sys.pc.gpu.amd_high_clocks", PcAmdGpu::isPresent)
+
+/**
+ * The NVIDIA card of a hybrid laptop for Linux apps (#730): pc-gpu.rc keeps the choice as
+ * /metadata/pc-dgpu-linux, and pc-drivers.sh keeps nouveau bound to the card and the card on from the
+ * next start, for DRI_PRIME=1. Shown when pc-drivers.sh found an NVIDIA 3D controller.
+ */
+class PcGpuDgpuLinuxPreferenceController(context: Context, preferenceKey: String) :
+    PcGpuPropertyPreferenceController(
+        context, preferenceKey, "persist.sys.pc.gpu.dgpu_linux", PcGpuOptions::hasNvidia3d)

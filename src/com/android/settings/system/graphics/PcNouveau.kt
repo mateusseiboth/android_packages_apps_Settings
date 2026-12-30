@@ -56,13 +56,17 @@ internal object PcAmdGpu {
 internal object PcGpuOptions {
     private const val VULKAN_OPT_IN = "vendor.pc.gpu.vulkan_opt_in"
     private const val HASVK_GEN7 = "hasvk_gen7"
+    private const val NVIDIA_3D = "vendor.pc.gpu.nvidia_3d"
 
     fun isHasvkGen7Offered(): Boolean = SystemProperties.get(VULKAN_OPT_IN) == HASVK_GEN7
+
+    /** An NVIDIA 3D controller (a hybrid laptop's card, PCI class 0x0302) is there (#730, pc-drivers.sh). */
+    fun hasNvidia3d(): Boolean = SystemProperties.getBoolean(NVIDIA_3D, false)
 
     fun hasAny(): Boolean = hasCardOptions() || isHasvkGen7Offered()
 
     /** Whether the page has options for a graphics card (NVIDIA or AMD), not only Intel's. */
-    fun hasCardOptions(): Boolean = PcNouveau.isPresent() || PcAmdGpu.isPresent()
+    fun hasCardOptions(): Boolean = PcNouveau.isPresent() || PcAmdGpu.isPresent() || hasNvidia3d()
 
     fun availability(isShown: Boolean): Int =
         if (isShown) BasePreferenceController.AVAILABLE

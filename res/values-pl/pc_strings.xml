@@ -314,11 +314,13 @@
     <string name="pc_graphics_summary">Opcje karty graficznej</string>
     <string name="pc_graphics_summary_intel">Opcje grafiki Intel</string>
     <string name="pc_gpu_reclock_title">Zmiana taktowania NVIDIA</string>
-    <string name="pc_gpu_reclock_summary">Karty GeForce GTX 600 i 700 działają z pełną szybkością. Zużywa więcej energii.</string>
+    <string name="pc_gpu_reclock_summary">Karty GeForce GTX 600 i 700 działają z pełną szybkością, a karty GeForce 400 i 500 szybciej. Zużywa więcej energii.</string>
     <string name="pc_gpu_nvk_older_title">Vulkan na starszych kartach NVIDIA</string>
     <string name="pc_gpu_nvk_older_summary">Włącza Vulkan na kartach od GeForce GTX 600 do GTX 10. Działa po ponownym uruchomieniu.</string>
     <string name="pc_gpu_zink_title">OpenGL przez Zink</string>
     <string name="pc_gpu_zink_summary">Rysuje OpenGL przez Vulkan na kartach GeForce RTX 20 do 40 i GTX 16. Działa po ponownym uruchomieniu.</string>
+    <string name="pc_gpu_dgpu_linux_title">Używaj karty NVIDIA w aplikacjach Linux</string>
+    <string name="pc_gpu_dgpu_linux_summary">Aplikacje Linux mogą używać karty NVIDIA z DRI_PRIME=1. Karta pozostaje włączona, więc bateria wystarcza na krócej. Działa po ponownym uruchomieniu.</string>
     <string name="pc_gpu_amd_high_clocks_title">Grafika AMD na pełnej prędkości</string>
     <string name="pc_gpu_amd_high_clocks_summary">Utrzymuje grafikę AMD Radeon na najwyższych taktowaniach, dla większej liczby klatek w grach. Zużywa więcej energii i bardziej się nagrzewa.</string>
     <string name="pc_gpu_hasvk_gen7_title">Vulkan na Intel HD 2500 do 5000</string>

@@ -407,11 +407,13 @@
     <string name="pc_graphics_summary">Graphics card options</string>
     <string name="pc_graphics_summary_intel">Intel graphics options</string>
     <string name="pc_gpu_reclock_title">NVIDIA reclocking</string>
-    <string name="pc_gpu_reclock_summary">Runs GeForce GTX 600 and 700 cards at full speed. Uses more power.</string>
+    <string name="pc_gpu_reclock_summary">Runs GeForce GTX 600 and 700 cards at full speed and speeds up GeForce 400 and 500 cards. Uses more power.</string>
     <string name="pc_gpu_nvk_older_title">Vulkan on older NVIDIA cards</string>
     <string name="pc_gpu_nvk_older_summary">Turns on Vulkan for GeForce GTX 600 to GTX 10 cards. Applies after a restart.</string>
     <string name="pc_gpu_zink_title">OpenGL through Zink</string>
     <string name="pc_gpu_zink_summary">Draws OpenGL with Vulkan on GeForce RTX 20 to 40 and GTX 16 cards. Applies after a restart.</string>
+    <string name="pc_gpu_dgpu_linux_title">Use the NVIDIA GPU in Linux apps</string>
+    <string name="pc_gpu_dgpu_linux_summary">Linux apps can use the NVIDIA card with DRI_PRIME=1. The card stays on, so the battery lasts less. Applies after a restart.</string>
     <string name="pc_gpu_amd_high_clocks_title">AMD graphics at full speed</string>
     <string name="pc_gpu_amd_high_clocks_summary">Keeps AMD Radeon graphics at their highest clocks for more frames in games. Uses more power and makes more heat.</string>
     <string name="pc_gpu_hasvk_gen7_title">Vulkan on Intel HD 2500 to 5000</string>
