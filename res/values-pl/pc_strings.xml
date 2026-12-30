@@ -151,6 +151,12 @@
     <string name="pc_touchpad_off_with_mouse_title">Wyłącz touchpad po podłączeniu myszy</string>
     <string name="pc_touchpad_off_with_mouse_summary">Touchpad włączy się ponownie po odłączeniu myszy.</string>
     <string name="pc_pointer_style_title">Styl wskaźnika</string>
+    <string name="pc_esc_key_title">Klawisz Esc</string>
+    <string name="pc_esc_key_default">Domyślnie (aplikacje używają Esc)</string>
+    <string name="pc_esc_key_back">Wstecz</string>
+    <string name="pc_esc_key_home">Ekran główny</string>
+    <string name="pc_esc_key_recents">Ostatnie aplikacje</string>
+    <string name="pc_esc_key_nothing">Nic</string>
     <string name="pc_pointer_style_default">Domyślny</string>
     <string name="pc_pointer_style_default_white">Domyślny, biały</string>
     <string name="pc_pointer_style_tailed">Z ogonkiem</string>

@@ -210,6 +210,12 @@
 
     <!-- System: look of the mouse pointer -->
     <string name="pc_pointer_style_title">Pointer style</string>
+    <string name="pc_esc_key_title">Esc key</string>
+    <string name="pc_esc_key_default">Default (apps use Esc)</string>
+    <string name="pc_esc_key_back">Back</string>
+    <string name="pc_esc_key_home">Home screen</string>
+    <string name="pc_esc_key_recents">Recent apps</string>
+    <string name="pc_esc_key_nothing">Nothing</string>
     <string name="pc_pointer_style_default">Default</string>
     <string name="pc_pointer_style_default_white">Default, white</string>
     <string name="pc_pointer_style_tailed">With tail</string>

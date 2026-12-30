@@ -51,3 +51,36 @@ class PcPointerStylePreferenceController(context: Context, preferenceKey: String
         )
     }
 }
+
+/**
+ * What the Esc key does (Settings.Secure pc_esc_key_action, 0 when unset), read by
+ * PhoneWindowManager at once: 0 as in Android (the app gets Esc; when the app does not use it, it
+ * goes Back), 1 Back, 2 Home, 3 Recent apps, 4 nothing. Linux windows and the Terminal keep Esc.
+ */
+class PcEscKeyPreferenceController(context: Context, preferenceKey: String) :
+    PowerListPreferenceController(context, preferenceKey) {
+
+    override fun getAvailabilityStatus(): Int = AVAILABLE
+
+    override fun choices(): Map<String, Int> = CHOICES
+
+    override fun readValue(): String =
+        Settings.Secure.getInt(mContext.contentResolver, SETTING, 0).toString()
+
+    override fun writeValue(value: String): Boolean =
+        Settings.Secure.putInt(mContext.contentResolver, SETTING, value.toInt())
+
+    override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_system
+
+    companion object {
+        /** PhoneWindowManager SETTING_ESC_KEY_ACTION and its ESC_KEY_* values: they must match. */
+        private const val SETTING = "pc_esc_key_action"
+        private val CHOICES = linkedMapOf(
+            "0" to R.string.pc_esc_key_default,
+            "1" to R.string.pc_esc_key_back,
+            "2" to R.string.pc_esc_key_home,
+            "3" to R.string.pc_esc_key_recents,
+            "4" to R.string.pc_esc_key_nothing,
+        )
+    }
+}
