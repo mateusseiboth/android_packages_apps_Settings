@@ -91,6 +91,13 @@ public final class BootBroadcastReceiver extends BroadcastReceiver {
             // Refreshes the usage source from UsageStatsManager when booting.
             DatabaseUtils.removeUsageSource(context);
 
+            // A PC rarely wakes for the hourly alarm while asleep, so the first reading after a
+            // restart can land long after the hour, and DataProcessor drops an hour whose two
+            // readings come from different boots unless the later one is within 10 minutes of it
+            // (#689: "6 min since last full charge" for days). A reading right after boot gives
+            // every boot its own baseline to interpolate from.
+            BatteryUsageDataLoader.enqueueWork(context, /* isFullChargeStart= */ false);
+
             BatteryUsageLogUtils.writeLog(context, Action.RECHECK_JOB, "delay:" + delayedTime);
         } else if (ACTION_SETUP_WIZARD_FINISHED.equals(action)) {
             ElapsedTimeUtils.storeSuwFinishedTimestamp(context, System.currentTimeMillis());
