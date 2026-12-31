@@ -266,6 +266,14 @@
     <string name="pc_external_only_summary">Turns the built-in screen off. Restart with the monitor connected to apply.</string>
     <string name="pc_vrr_title">Variable refresh rate</string>
     <string name="pc_vrr_summary">The screen refreshes when a new frame is ready, which makes games smoother.</string>
+    <string name="pc_projection_title">Multiple screens</string>
+    <string name="pc_projection_extend">Extend</string>
+    <string name="pc_projection_duplicate">Duplicate</string>
+    <string name="pc_projection_pc_only">PC screen only</string>
+    <string name="pc_projection_second_only">Second screen only</string>
+    <string name="pc_projection_restart">%1$s. Applies after a restart.</string>
+    <string name="pc_display_arrangement_title">Arrange screens</string>
+    <string name="pc_display_arrangement_summary">Place the screens as they sit on your desk, and set each one\'s resolution and size.</string>
     <string name="pc_max_bpc_title">Color depth</string>
     <string name="pc_max_bpc_automatic">Automatic</string>
     <string name="pc_max_bpc_entry">%d bits per channel</string>

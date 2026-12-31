@@ -226,11 +226,17 @@
             android:fragment="com.android.settings.display.PcRefreshRateSettings"
             settings:controller="com.android.settings.display.PcRefreshRatePreferenceController"/>
 
-        <SwitchPreferenceCompat
-            android:key="pc_external_only_display"
-            android:title="@string/pc_external_only_title"
-            android:summary="@string/pc_external_only_summary"
-            settings:controller="com.android.settings.display.PcExternalOnlyPreferenceController"/>
+        <ListPreference
+            android:key="pc_projection_mode"
+            android:title="@string/pc_projection_title"
+            android:summary="@string/summary_placeholder"
+            settings:controller="com.android.settings.display.PcProjectionModePreferenceController"/>
+
+        <Preference
+            android:key="pc_display_arrangement"
+            android:title="@string/pc_display_arrangement_title"
+            android:summary="@string/pc_display_arrangement_summary"
+            settings:controller="com.android.settings.display.PcDisplayArrangementPreferenceController"/>
 
         <SwitchPreferenceCompat
             android:key="pc_variable_refresh_rate"

@@ -221,6 +221,14 @@
     <string name="pc_external_only_summary">Отключает встроенный экран. Чтобы применить, перезагрузите ПК с подключённым монитором.</string>
     <string name="pc_vrr_title">Переменная частота обновления</string>
     <string name="pc_vrr_summary">Экран обновляется, когда готов новый кадр, что делает игры плавнее.</string>
+    <string name="pc_projection_title">Несколько экранов</string>
+    <string name="pc_projection_extend">Расширить</string>
+    <string name="pc_projection_duplicate">Дублировать</string>
+    <string name="pc_projection_pc_only">Только экран ПК</string>
+    <string name="pc_projection_second_only">Только второй экран</string>
+    <string name="pc_projection_restart">%1$s. Применится после перезагрузки.</string>
+    <string name="pc_display_arrangement_title">Расположение экранов</string>
+    <string name="pc_display_arrangement_summary">Расположите экраны так, как они стоят на столе, и задайте разрешение и размер каждого.</string>
     <string name="pc_max_bpc_title">Глубина цвета</string>
     <string name="pc_max_bpc_automatic">Автоматически</string>
     <string name="pc_max_bpc_entry">%d бит на канал</string>
