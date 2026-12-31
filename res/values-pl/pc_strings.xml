@@ -192,6 +192,10 @@
     <string name="pc_external_only_summary">Wyłącza wbudowany ekran. Uruchom ponownie urządzenie z podłączonym monitorem, aby zastosować zmianę.</string>
     <string name="pc_vrr_title">Zmienna częstotliwość odświeżania</string>
     <string name="pc_vrr_summary">Ekran odświeża się, gdy nowa klatka jest gotowa, co poprawia płynność gier.</string>
+    <string name="pc_max_bpc_title">Głębia kolorów</string>
+    <string name="pc_max_bpc_automatic">Automatyczna</string>
+    <string name="pc_max_bpc_entry">%d bitów na kanał</string>
+    <string name="pc_max_bpc_summary">%1$s. Zadziała po ponownym uruchomieniu.</string>
     <string name="pc_screen_timeout_battery_title">Czas wygaszania ekranu na baterii</string>
     <string name="pc_screen_timeout_charger_title">Czas wygaszania ekranu przy podłączonym zasilaniu</string>
     <string name="pc_usb_bit_perfect_title">Dźwięk USB bit-perfect</string>
