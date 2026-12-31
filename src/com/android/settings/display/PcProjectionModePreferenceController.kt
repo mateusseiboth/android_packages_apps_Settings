@@ -33,13 +33,13 @@ import com.android.settings.system.power.setPlainSummary
  * "Multiple screens" (#772): what a connected monitor shows, as the projection choices of a desktop
  * system.
  * - Extend (the default): the monitor is a screen of its own.
- * - Duplicate: the monitor shows the PC's screen (Settings.Secure.mirror_built_in_display,
- *   applied by DisplayManagerService at once).
- * - PC screen only: every monitor stays off (Settings.Global pc_projection_mode, applied by
- *   ExternalDisplayPolicy at once and to monitors connected later).
+ * - Duplicate: the monitor shows the PC's screen (AOSP mirroring, mirror_built_in_display).
+ * - PC screen only: every monitor stays off, also those connected later.
  * - Second screen only: the PC's own screen stays off and the monitor is the main display
  *   (persist.sys.pc.display.external_only, read by drm_hwcomposer when it starts: from the next
  *   restart, #283).
+ * The choice is Settings.Global pc_projection_mode, also set by Meta+P (Launcher3's projection
+ * switcher); DisplayManagerService applies it.
  * The row shows while a monitor is connected (also one this setting turned off), and while a mode
  * other than Extend is chosen, so it can be put back from the monitor.
  */
@@ -81,15 +81,9 @@ class PcProjectionModePreferenceController(context: Context, preferenceKey: Stri
     override fun onPreferenceChange(preference: Preference, newValue: Any): Boolean {
         val mode = newValue as String
         if (mode !in MODES) return false
+        // DisplayManagerService applies it: mirroring, the monitors, the next start's panel.
         val saved = runCatching {
             Settings.Global.putString(mContext.contentResolver, MODE_SETTING, mode)
-            Settings.Secure.putIntForUser(
-                mContext.contentResolver,
-                Settings.Secure.MIRROR_BUILT_IN_DISPLAY,
-                if (mode == DUPLICATE) 1 else 0,
-                UserHandle.USER_CURRENT,
-            )
-            SystemProperties.set(EXTERNAL_ONLY_PROPERTY, if (mode == SECOND_ONLY) "1" else "0")
         }.isSuccess
         if (saved) {
             isRestartPending = isRestartPending || mode == SECOND_ONLY
