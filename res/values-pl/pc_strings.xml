@@ -138,6 +138,8 @@
     <string name="pc_touchpad_three_finger_swipe_switch">Przełączaj pulpity</string>
     <string name="pc_bootlog_title">Dziennik rozruchu</string>
     <string name="pc_bootlog_summary">Wyświetlaj dziennik systemowy podczas uruchamiania komputera zamiast animacji rozruchu.</string>
+    <string name="pc_lineage_bootanimation_title">Użyj animacji rozruchu LineageOS</string>
+    <string name="pc_lineage_bootanimation_summary">Zadziała przy następnym uruchomieniu.</string>
     <string name="pc_allow_old_apps_title">Instalowanie starszych aplikacji</string>
     <string name="pc_allow_old_apps_summary">Zezwala na instalowanie i uruchamianie aplikacji przeznaczonych dla starszych wersji Androida. Mogą być mniej bezpieczne.</string>
     <string name="network_manager_title">Menedżer sieci</string>

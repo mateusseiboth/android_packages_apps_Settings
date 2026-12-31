@@ -155,6 +155,8 @@
     <!-- Settings > System -->
     <string name="pc_bootlog_title">Log de inicialização</string>
     <string name="pc_bootlog_summary">Mostra o log do sistema enquanto o computador inicia, no lugar da animação de inicialização.</string>
+    <string name="pc_lineage_bootanimation_title">Usar a animação de inicialização do LineageOS</string>
+    <string name="pc_lineage_bootanimation_summary">Vale a partir da próxima inicialização.</string>
     <string name="pc_allow_old_apps_title">Instalar apps antigos</string>
     <string name="pc_allow_old_apps_summary">Permite instalar e abrir apps feitos para versões antigas do Android. Eles podem ser menos seguros.</string>
     <string name="pc_arm_inter_region_abi_title">Tradução ARM mais rápida (experimental)</string>

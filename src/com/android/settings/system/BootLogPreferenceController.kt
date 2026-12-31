@@ -49,6 +49,37 @@ class BootLogPreferenceController(context: Context, preferenceKey: String) :
 }
 
 /**
+ * Use LineageOS boot animation: "lineage" in persist.sys.pc.bootanim makes pc-bootlog play LineageOS's zip, and init
+ * binds it over CapivaOS's for the stock animation (device/pc/pc_x86_64 bootlog/pc-bootlog.rc), from the next start.
+ * Off ("capivaos", or unset) keeps CapivaOS's. Hidden when the image has no CapivaOS animation
+ * (ro.product.bootanim.file unset): LineageOS's plays anyway.
+ */
+class LineageBootAnimationPreferenceController(context: Context, preferenceKey: String) :
+    TogglePreferenceController(context, preferenceKey) {
+
+    override fun getAvailabilityStatus(): Int =
+        if (SystemProperties.get(CAPIVAOS_FILE_PROPERTY).isEmpty()) UNSUPPORTED_ON_DEVICE else AVAILABLE
+
+    override fun isChecked(): Boolean = SystemProperties.get(PROPERTY) == LINEAGE
+
+    override fun setChecked(isChecked: Boolean): Boolean {
+        SystemProperties.set(PROPERTY, if (isChecked) LINEAGE else CAPIVAOS)
+        return true
+    }
+
+    override fun isSliceable(): Boolean = false
+
+    override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_system
+
+    companion object {
+        private const val PROPERTY = "persist.sys.pc.bootanim"
+        private const val CAPIVAOS_FILE_PROPERTY = "ro.product.bootanim.file"
+        private const val LINEAGE = "lineage"
+        private const val CAPIVAOS = "capivaos"
+    }
+}
+
+/**
  * Install old apps (Settings.Global pc_allow_old_apps, off when unset): the package manager
  * (InstallPackageHelper, frameworks/base pc) then installs apps that target an SDK below the minimum,
  * as adb install --bypass-low-target-sdk-block does. It is read at each install, no restart needed.

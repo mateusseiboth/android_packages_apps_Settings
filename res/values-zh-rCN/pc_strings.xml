@@ -157,6 +157,8 @@
     <!-- Settings > System -->
     <string name="pc_bootlog_title">启动日志</string>
     <string name="pc_bootlog_summary">开机时显示系统日志，取代开机动画。</string>
+    <string name="pc_lineage_bootanimation_title">使用 LineageOS 开机动画</string>
+    <string name="pc_lineage_bootanimation_summary">下次启动时生效。</string>
     <string name="pc_allow_old_apps_title">安装旧版应用</string>
     <string name="pc_allow_old_apps_summary">允许安装和运行面向旧版 Android 开发的应用，可能存在安全风险。</string>
     <!-- Settings > Network & internet and App info: per-app network manager (packages/apps/PcNetwork) -->

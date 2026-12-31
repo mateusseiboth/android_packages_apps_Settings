@@ -212,6 +212,13 @@
             settings:controller="com.android.settings.system.BootLogPreferenceController" />
 
         <SwitchPreferenceCompat
+            android:key="pc_lineage_bootanimation"
+            android:title="@string/pc_lineage_bootanimation_title"
+            android:summary="@string/pc_lineage_bootanimation_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.LineageBootAnimationPreferenceController" />
+
+        <SwitchPreferenceCompat
             android:key="pc_allow_old_apps"
             android:title="@string/pc_allow_old_apps_title"
             android:summary="@string/pc_allow_old_apps_summary"
