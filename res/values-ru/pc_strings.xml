@@ -219,6 +219,10 @@
     <string name="pc_external_only_summary">Отключает встроенный экран. Чтобы применить, перезагрузите ПК с подключённым монитором.</string>
     <string name="pc_vrr_title">Переменная частота обновления</string>
     <string name="pc_vrr_summary">Экран обновляется, когда готов новый кадр, что делает игры плавнее.</string>
+    <string name="pc_max_bpc_title">Глубина цвета</string>
+    <string name="pc_max_bpc_automatic">Автоматически</string>
+    <string name="pc_max_bpc_entry">%d бит на канал</string>
+    <string name="pc_max_bpc_summary">%1$s. Применится после перезагрузки.</string>
     <!-- Display: screen timeout on battery and when plugged in, on PCs with a battery (#511) -->
     <string name="pc_screen_timeout_battery_title">Тайм-аут экрана при работе от батареи</string>
     <string name="pc_screen_timeout_charger_title">Тайм-аут экрана при подключении к сети</string>
