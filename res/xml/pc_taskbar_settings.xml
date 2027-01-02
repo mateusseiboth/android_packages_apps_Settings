@@ -53,6 +53,13 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcBarAttachPreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_plain_windows"
+            android:title="@string/pc_plain_windows_title"
+            android:summary="@string/pc_plain_windows_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcPlainWindowsPreferenceController" />
+
         <!-- The display the size, the pinned apps and the auto hide below apply to (#486). -->
         <ListPreference
             android:key="pc_taskbar_display"
