@@ -320,6 +320,7 @@
     <string name="pc_shortcuts_add">Add another shortcut</string>
     <string name="pc_shortcuts_turn_off">Turn off</string>
     <string name="pc_shortcuts_reset_one">Reset to default</string>
+    <string name="pc_shortcuts_use_ctrl_alt_del">Use Ctrl+Alt+Del</string>
     <string name="pc_shortcuts_press">Press the new shortcut</string>
     <string name="pc_shortcuts_save">Save</string>
     <string name="pc_shortcuts_same">This is already the shortcut.</string>
@@ -358,6 +359,9 @@
     <string name="pc_shortcut_contextual_cursor">Contextual cursor</string>
     <string name="pc_shortcut_contextual_input">Contextual input</string>
     <string name="pc_shortcut_bug_report">Take a bug report</string>
+    <string name="pc_shortcut_volume_up">Volume up</string>
+    <string name="pc_shortcut_volume_down">Volume down</string>
+    <string name="pc_shortcut_power_menu">Power menu</string>
     <string name="pc_shortcut_screenshot">Take a screenshot</string>
     <string name="pc_shortcut_screenshot_area">Screenshot of an area</string>
     <string name="pc_shortcut_close_window">Close the window</string>

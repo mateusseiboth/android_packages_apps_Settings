@@ -232,6 +232,7 @@
     <string name="pc_shortcuts_add">Dodaj kolejny skrót</string>
     <string name="pc_shortcuts_turn_off">Wyłącz</string>
     <string name="pc_shortcuts_reset_one">Przywróć domyślny</string>
+    <string name="pc_shortcuts_use_ctrl_alt_del">Użyj Ctrl+Alt+Del</string>
     <string name="pc_shortcuts_press">Naciśnij nowy skrót</string>
     <string name="pc_shortcuts_save">Zapisz</string>
     <string name="pc_shortcuts_same">To już jest bieżący skrót.</string>
@@ -270,6 +271,9 @@
     <string name="pc_shortcut_contextual_cursor">Kursor kontekstowy</string>
     <string name="pc_shortcut_contextual_input">Wprowadzanie kontekstowe</string>
     <string name="pc_shortcut_bug_report">Utwórz raport o błędzie</string>
+    <string name="pc_shortcut_volume_up">Głośniej</string>
+    <string name="pc_shortcut_volume_down">Ciszej</string>
+    <string name="pc_shortcut_power_menu">Menu zasilania</string>
     <string name="pc_shortcut_screenshot">Zrób zrzut ekranu</string>
     <string name="pc_shortcut_screenshot_area">Zrób zrzut obszaru ekranu</string>
     <string name="pc_shortcut_close_window">Zamknij okno</string>

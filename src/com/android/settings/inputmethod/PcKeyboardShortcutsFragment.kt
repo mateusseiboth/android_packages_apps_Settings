@@ -118,7 +118,8 @@ class PcKeyboardShortcutsFragment : SettingsPreferenceFragment() {
                 )
             }
             .filter {
-                it.defaults.isNotEmpty() || it.fixed.isNotEmpty() || it.userGestures.isNotEmpty()
+                it.defaults.isNotEmpty() || it.fixed.isNotEmpty() || it.userGestures.isNotEmpty() ||
+                    it.action.isListedWithoutKeys
             }
             .sortedBy { it.action.category.ordinal }
     }
@@ -181,6 +182,11 @@ class PcKeyboardShortcutsFragment : SettingsPreferenceFragment() {
         val options =
             listOfNotNull(
                 R.string.pc_shortcuts_change to { record(row, replace = true) },
+                (R.string.pc_shortcuts_use_ctrl_alt_del to { useCtrlAltDel(row) })
+                    .takeIf {
+                        row.action.type == KeyGestureEvent.KEY_GESTURE_TYPE_GLOBAL_ACTIONS &&
+                            PcShortcuts.CTRL_ALT_DEL !in row.active
+                    },
                 (R.string.pc_shortcuts_add to { record(row, replace = false) })
                     .takeIf { row.active.isNotEmpty() },
                 (R.string.pc_shortcuts_turn_off to { commit { turnOff(row, except = null) } })
@@ -197,6 +203,13 @@ class PcKeyboardShortcutsFragment : SettingsPreferenceFragment() {
                 .setNegativeButton(android.R.string.cancel, null)
                 .create()
         )
+    }
+
+    /** The power menu on Ctrl+Alt+Del in one tap, asked before it takes another action's keys. */
+    private fun useCtrlAltDel(row: Row) {
+        val combo = PcShortcuts.CTRL_ALT_DEL
+        val result = check(row, combo)
+        if (result is Check.Free || result is Check.InUse) save(row, combo, result, replace = true)
     }
 
     /** What the keys just pressed would do for this action. */

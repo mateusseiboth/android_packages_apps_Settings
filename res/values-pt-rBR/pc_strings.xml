@@ -276,6 +276,7 @@
     <string name="pc_shortcuts_add">Adicionar outro atalho</string>
     <string name="pc_shortcuts_turn_off">Desativar</string>
     <string name="pc_shortcuts_reset_one">Restaurar o padrão</string>
+    <string name="pc_shortcuts_use_ctrl_alt_del">Usar Ctrl+Alt+Del</string>
     <string name="pc_shortcuts_press">Pressione o novo atalho</string>
     <string name="pc_shortcuts_save">Salvar</string>
     <string name="pc_shortcuts_same">Este já é o atalho.</string>
@@ -314,6 +315,9 @@
     <string name="pc_shortcut_contextual_cursor">Cursor contextual</string>
     <string name="pc_shortcut_contextual_input">Entrada contextual</string>
     <string name="pc_shortcut_bug_report">Gerar um relatório de bug</string>
+    <string name="pc_shortcut_volume_up">Aumentar volume</string>
+    <string name="pc_shortcut_volume_down">Diminuir volume</string>
+    <string name="pc_shortcut_power_menu">Menu de energia</string>
     <string name="pc_shortcut_screenshot">Capturar a tela</string>
     <string name="pc_shortcut_screenshot_area">Capturar uma área</string>
     <string name="pc_shortcut_close_window">Fechar a janela</string>

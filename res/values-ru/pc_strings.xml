@@ -266,6 +266,7 @@
     <string name="pc_shortcuts_add">Добавить ещё одно сочетание</string>
     <string name="pc_shortcuts_turn_off">Отключить</string>
     <string name="pc_shortcuts_reset_one">Сбросить на значение по умолчанию</string>
+    <string name="pc_shortcuts_use_ctrl_alt_del">Использовать Ctrl+Alt+Del</string>
     <string name="pc_shortcuts_press">Нажмите новое сочетание клавиш</string>
     <string name="pc_shortcuts_save">Сохранить</string>
     <string name="pc_shortcuts_same">Это уже текущее сочетание клавиш.</string>
@@ -304,6 +305,9 @@
     <string name="pc_shortcut_contextual_cursor">Контекстный курсор</string>
     <string name="pc_shortcut_contextual_input">Контекстный ввод</string>
     <string name="pc_shortcut_bug_report">Создать отчёт об ошибке</string>
+    <string name="pc_shortcut_volume_up">Громче</string>
+    <string name="pc_shortcut_volume_down">Тише</string>
+    <string name="pc_shortcut_power_menu">Меню питания</string>
     <string name="pc_shortcut_screenshot">Сделать снимок экрана</string>
     <string name="pc_shortcut_screenshot_area">Снимок области экрана</string>
     <string name="pc_shortcut_close_window">Закрыть окно</string>

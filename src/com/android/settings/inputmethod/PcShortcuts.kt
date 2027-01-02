@@ -35,11 +35,15 @@ enum class PcShortcutCategory(@StringRes val title: Int) {
     OTHER(R.string.pc_shortcuts_category_other),
 }
 
-/** One system action of the page: the key gesture type the framework runs for it. */
+/**
+ * One system action of the page: the key gesture type the framework runs for it. An action
+ * listed without keys has no default and shows as off until the person gives it keys.
+ */
 data class PcShortcutAction(
     @KeyGestureEvent.KeyGestureType val type: Int,
     @StringRes val label: Int,
     val category: PcShortcutCategory,
+    val isListedWithoutKeys: Boolean = false,
 )
 
 /** A key combination as the framework stores it: key code and META_*_ON modifiers. */
@@ -136,6 +140,10 @@ object PcShortcuts {
                 R.string.pc_shortcut_contextual_input,
             ),
             action(KeyGestureEvent.KEY_GESTURE_TYPE_TRIGGER_BUG_REPORT, R.string.pc_shortcut_bug_report),
+            // No keys by default (#787, #788): the person picks them here.
+            unset(KeyGestureEvent.KEY_GESTURE_TYPE_VOLUME_UP, R.string.pc_shortcut_volume_up),
+            unset(KeyGestureEvent.KEY_GESTURE_TYPE_VOLUME_DOWN, R.string.pc_shortcut_volume_down),
+            unset(KeyGestureEvent.KEY_GESTURE_TYPE_GLOBAL_ACTIONS, R.string.pc_shortcut_power_menu),
             action(
                 KeyGestureEvent.KEY_GESTURE_TYPE_TAKE_SCREENSHOT,
                 R.string.pc_shortcut_screenshot,
@@ -251,6 +259,10 @@ object PcShortcuts {
     fun labelOf(context: Context, action: PcShortcutAction): String =
         context.getString(if (action.label != 0) action.label else R.string.pc_shortcut_other_action)
 
+    /** The keys offered with one tap for the power menu (#788). */
+    val CTRL_ALT_DEL =
+        PcKeyCombo(KeyEvent.KEYCODE_FORWARD_DEL, KeyEvent.META_CTRL_ON or KeyEvent.META_ALT_ON)
+
     /** A combination as the keyboard shows it: Ctrl+Alt+T, Win+Space, Copilot key. */
     fun comboLabel(context: Context, combo: PcKeyCombo): String {
         if (combo == COPILOT_KEY) {
@@ -323,6 +335,9 @@ object PcShortcuts {
         @StringRes label: Int,
         category: PcShortcutCategory = PcShortcutCategory.SYSTEM,
     ) = PcShortcutAction(type, label, category)
+
+    private fun unset(type: Int, @StringRes label: Int) =
+        PcShortcutAction(type, label, PcShortcutCategory.SYSTEM, isListedWithoutKeys = true)
 
     private fun window(type: Int, @StringRes label: Int) =
         action(type, label, PcShortcutCategory.WINDOWS)

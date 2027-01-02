@@ -273,6 +273,7 @@
     <string name="pc_shortcuts_add">添加备用快捷键</string>
     <string name="pc_shortcuts_turn_off">关闭</string>
     <string name="pc_shortcuts_reset_one">恢复默认</string>
+    <string name="pc_shortcuts_use_ctrl_alt_del">使用 Ctrl+Alt+Del</string>
     <string name="pc_shortcuts_press">请按下新的快捷键</string>
     <string name="pc_shortcuts_save">保存</string>
     <string name="pc_shortcuts_same">这已经是当前快捷键。</string>
@@ -311,6 +312,9 @@
     <string name="pc_shortcut_contextual_cursor">上下文光标</string>
     <string name="pc_shortcut_contextual_input">上下文输入</string>
     <string name="pc_shortcut_bug_report">生成错误报告</string>
+    <string name="pc_shortcut_volume_up">调高音量</string>
+    <string name="pc_shortcut_volume_down">调低音量</string>
+    <string name="pc_shortcut_power_menu">电源菜单</string>
     <string name="pc_shortcut_screenshot">截取屏幕</string>
     <string name="pc_shortcut_screenshot_area">区域截屏</string>
     <string name="pc_shortcut_close_window">关闭窗口</string>
